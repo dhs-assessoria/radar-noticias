@@ -1,1038 +1,1039 @@
 {
- "atualizado_em": "2026-12-16T12:25:00-03:00",
- "janela": "24/11 a 15/12/2026",
- "proxima": "17h",
- "titulo": "Cancelar o Simples ou o Híbrido de 2027 só até domingo (20/12)",
- "destaques": [
-  {
-   "id": "esocial-6x1",
-   "pauta": "Jornada de 42 horas: o que sua empresa precisa fazer até 15 de janeiro",
-   "porque": "Atinge todo cliente com empregado, vale desde hoje (16/12) e tem prazo no eSocial."
-  },
-  {
-   "id": "rf-cancel-simples",
-   "pauta": "Simples em 2027: o prazo para mudar de ideia acaba no domingo (20/12)",
-   "porque": "Vale para todo cliente do Simples, o cancelamento não tem volta e o prazo cai num domingo."
-  },
-  {
-   "id": "sen-cbs",
-   "pauta": "CBS de 10,4% em 2027: refaça a conta do seu preço",
-   "porque": "Número oficial e novo, que mexe no preço de toda empresa fora do Simples."
-  },
-  {
-   "id": "mte-13",
-   "pauta": "13º salário: a segunda parcela vence num domingo",
-   "porque": "Pauta de serviço com data concreta: o pagamento seguro é até sexta (18/12)."
-  },
-  {
-   "id": "cgsn-196",
-   "pauta": "Faltam 15 dias: o que você não recebeu também entra no DAS de dezembro",
-   "porque": "Prazo em 31/12, e o carrossel do regime de caixa pode ser atualizado."
-  },
-  {
-   "id": "rf-nfse",
-   "pauta": "Sua nota fiscal de serviço já mudou. Seu sistema acompanhou?",
-   "porque": "Vale para todo prestador de serviço e o carrossel 4 pode ser reaproveitado."
-  }
- ],
- "itens": [
-  {
-   "id": "pgdas-2027",
-   "data": "2026-12-14",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Simples e MEI",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "PGDAS-D 2027 ganha tabelas para converter atividades e conferir enquadramentos",
-   "link": "https://www.contabeis.com.br/noticias/81759/pgdas-d-2027-ganha-tabelas-de-conversao-de-atividades/",
-   "resumo": "Segundo o portal, o CGSN publicou em 11/12 a Documentação de Apoio ao PGDAS-D 2027, com tabela de atividades, planilha De/Para e tabela de compatibilidade. A partir de janeiro de 2027 o PGDAS-D passa a trabalhar com 14 atividades tributáveis (hoje são 43), mais o código 90 para operações não tributáveis. O material é orientativo e não cria norma nova.",
-   "quem": "Todas as empresas do Simples Nacional, a partir da apuração de janeiro de 2027.",
-   "acao": "Baixar a documentação no Portal do Simples Nacional (Manuais) e conferir, cliente a cliente, para qual das 14 atividades novas cada receita vai migrar.",
-   "nota": 4,
-   "obs": "Lido no Portal Contábeis; a documentação no Portal do Simples Nacional não foi aberta nesta rodada."
-  },
-  {
-   "id": "efd-guia325",
-   "data": "2026-12-14",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Estadual (ICMS)",
-   "segmentos": [
-    "Comércio",
-    "Indústria"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Sped publica versão 3.2.5 do Guia Prático da EFD ICMS/IPI",
-   "link": "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
-   "link_oficial": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-icms-ipi/guia-pratico-efd-versao-3-2-5.pdf/@@display-file/file",
-   "fonte_oficial": "Sped (Guia Prático 3.2.5)",
-   "resumo": "A versão 3.2.5, divulgada em 11/12, muda orientações dos registros C100, C190 e E310 e o trecho sobre a reforma tributária. Deixa claro que a EFD ICMS/IPI não apura IBS, CBS nem Imposto Seletivo, e que documento só com esses tributos não entra nela.",
-   "quem": "Contribuintes do ICMS e do IPI obrigados à EFD ICMS/IPI.",
-   "acao": "Conferir com o fornecedor do sistema se o arquivo segue a versão 3.2.5, principalmente C100, C190 e E310, antes da EFD de dezembro.",
-   "nota": 3,
-   "obs": "Resumo do portal; o PDF oficial do Guia está em link_oficial."
-  },
-  {
-   "id": "cosit231",
-   "data": "2026-12-14",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Simples e MEI",
-   "segmentos": [
-    "Serviços"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Receita muda regra e exclui recursos culturais da receita bruta do Simples Nacional",
-   "link": "https://www.contabeis.com.br/noticias/81776/receita-exclui-recursos-culturais-da-receita-bruta-do-simples/",
-   "resumo": "Pela Solução de Consulta Cosit 231/2026, publicada em 14/12 segundo o portal, valores de projetos culturais incentivados (Termo de Execução Cultural e Lei Rouanet) usados na execução do projeto não entram na receita bruta do Simples. Receita da exploração econômica da atividade continua entrando.",
-   "quem": "Agentes culturais do Simples que recebem recursos de projetos incentivados.",
-   "acao": "Revisar a receita declarada no PGDAS-D desses clientes e separar os recursos do projeto do que é venda de bens ou serviços.",
-   "nota": 2,
-   "obs": "Texto oficial no DOU não conferido nesta rodada."
-  },
-  {
-   "id": "esocial-s13",
-   "data": "2026-12-14",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Trabalhista e eSocial",
-   "segmentos": [
-    "Todos",
-    "Empregador doméstico"
-   ],
-   "areas": [
-    "Departamento pessoal"
-   ],
-   "titulo": "eSocial implanta códigos de salário-paternidade, travas no S-2501 e novos afastamentos nesta segunda-feira (14)",
-   "link": "https://www.contabeis.com.br/noticias/81770/esocial-atualizacoes-da-versao-s-1-3-entram-em-producao/",
-   "resumo": "Segundo o portal, desde 14/12 estão em produção as atualizações da versão S-1.3 do eSocial: códigos de salário e licença-paternidade, novos motivos de afastamento, novos códigos de incidência no S-1010 e travas nos eventos S-2500, S-2501 e S-5001. Elas estavam em produção restrita desde 7/12.",
-   "quem": "Todo empregador e o sistema de folha usado pelo escritório.",
-   "acao": "Confirmar com o fornecedor do sistema de folha que o novo pacote do eSocial já foi instalado antes de lançar afastamentos de dezembro.",
-   "nota": 4,
-   "obs": "A matéria cita as NT S-1.3 nº 07/2026 e nº 08/2026 e a Lei 15.371/2026, sem link; o texto oficial não foi conferido nesta rodada."
-  },
-  {
-   "id": "sinief42-46",
-   "data": "2026-12-14",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Estadual (ICMS)",
-   "segmentos": [
-    "Comércio",
-    "Indústria"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Ajustes SINIEF 41 a 46/2026 alteram regras fiscais do ICMS",
-   "link": "https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/",
-   "link_oficial": "https://www.confaz.fazenda.gov.br/legislacao/despacho/2026/despacho-59-26",
-   "fonte_oficial": "Confaz (Despacho 59/2026)",
-   "resumo": "Segundo o portal, o Ajuste 42 permite corrigir erro de NF-e percebido na entrega em até 168 horas, sem circulação de mercadoria, já em vigor. O Ajuste 43 manda transmitir a NFC-e de contingência até o primeiro dia útil seguinte, a partir de 5/04/2027.",
-   "quem": "Comércio e indústria que emitem NF-e e NFC-e.",
-   "acao": "Avisar a equipe fiscal sobre a nova forma de correção de NF-e e anotar abril de 2027 para a regra da contingência da NFC-e.",
-   "nota": 3,
-   "obs": "Complementa o item do Ajuste 41. O site do Confaz não foi relido nesta rodada, então o texto dos ajustes não foi conferido na fonte oficial."
-  },
-  {
-   "id": "produtor-rural",
-   "data": "2026-12-14",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Agro e cooperativas"
-   ],
-   "areas": [
-    "Fiscal",
-    "Legal e societário"
-   ],
-   "titulo": "Nota do produtor rural: ato prevê transições diferentes até 2027 e 2028",
-   "link": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
-   "link_oficial": "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf",
-   "fonte_oficial": "Ato Conjunto RFB/CGIBS 12/2026",
-   "resumo": "Segundo o portal, o Ato Conjunto 12/2026 mantém a NF-e consolidada do produtor rural até 31/12/2027 e as dispensas de NF-e já previstas nos estados até 31/12/2028, só para os procedimentos autorizados em 31/10/2026.",
-   "quem": "Produtores rurais e quem compra deles.",
-   "acao": "Ver como cada cliente do agro emite nota hoje e se o procedimento estava autorizado pelo estado em 31/10/2026.",
-   "nota": 3,
-   "obs": "O texto do ato não foi aberto nesta rodada; o link oficial é o que o portal citou."
-  },
-  {
-   "id": "pec-ipi",
-   "data": "2026-12-14",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Legislativo",
-   "segmentos": [
-    "Indústria",
-    "Comércio"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Câmara aprova PEC que mantém IPI até fevereiro de 2027",
-   "link": "https://www.contabeis.com.br/noticias/81762/ipi-continua-em-produtos-do-seletivo-ate-fevereiro/",
-   "resumo": "Segundo o portal, a PEC 26/2026, aprovada no Senado em 10/12 e na Câmara em 11/12, mantém o IPI sobre veículos, embarcações, aeronaves, cigarros e bebidas alcoólicas e açucaradas até o início do Imposto Seletivo, em 2/02/2027. A promulgação ainda não tinha ocorrido.",
-   "quem": "Indústrias e revendas de veículos, fumo e bebidas.",
-   "acao": "Acompanhar a promulgação e avisar esses clientes que o IPI segue em janeiro de 2027 para esses produtos.",
-   "nota": 3,
-   "obs": "Proposta ainda não promulgada; o texto oficial não foi conferido."
-  },
-  {
-   "id": "rf-cashback",
-   "data": "2026-12-14",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Serviços"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
-   "resumo": "A Receita orienta os fornecedores de energia, água, esgoto, gás canalizado e telecomunicações a conceder o cashback da CBS a famílias de baixa renda nas faturas emitidas a partir de 1º/01/2027.",
-   "quem": "Só concessionárias de energia, água, esgoto, gás e telecomunicações.",
-   "acao": "Nada para a maioria dos clientes; serve para explicar o cashback em conversa ou post.",
-   "nota": 2
-  },
-  {
-   "id": "esocial-6x1",
-   "data": "2026-11-27",
-   "fonte": "eSocial",
-   "tipo": "oficial",
-   "tema": "Trabalhista e eSocial",
-   "segmentos": [
-    "Todos",
-    "Empregador doméstico"
-   ],
-   "areas": [
-    "Departamento pessoal"
-   ],
-   "titulo": "Fim da escala 6x1: empregadores devem informar as mudanças nas jornadas de trabalho no eSocial até 15 de janeiro",
-   "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
-   "resumo": "A Emenda Constitucional 141/2026 reduz a jornada máxima de 44 para 42 horas semanais e garante dois dias de repouso a partir de 16/12/2026, sem redução de salário. Todo vínculo ativo precisa de um S-2206 com a nova jornada, mesmo os que já folgam dois dias. Admissões a partir de 16/12 usam os novos códigos.",
-   "quem": "Todo empregador com empregado CLT. O empregador doméstico tem aviso próprio do eSocial para atualizar todos os contratos.",
-   "acao": "A jornada nova vale desde hoje (16/12). Conferir escalas com cada cliente e enviar o S-2206 de todos os contratos até 15/01/2027. Se o sistema de folha não estiver pronto, admitir com S-2190 e mandar o S-2200 até o dia 15 do mês seguinte.",
-   "prazo": "2027-01-15",
-   "prazo_txt": "S-2206 de todos os contratos com a nova jornada",
-   "nota": 5,
-   "obs": "A jornada nova vale desde 16/12/2026. O prazo de 15/01 é só para informar ao eSocial."
-  },
-  {
-   "id": "mte-13",
-   "data": "2026-12-02",
-   "fonte": "Ministério do Trabalho e Emprego",
-   "tipo": "oficial",
-   "tema": "Trabalhista e eSocial",
-   "segmentos": [
-    "Todos",
-    "Empregador doméstico"
-   ],
-   "areas": [
-    "Departamento pessoal",
-    "Financeiro e BPO"
-   ],
-   "titulo": "Décimo terceiro salário: saiba quem tem direito, como calcular e quando receber",
-   "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber",
-   "resumo": "A segunda parcela do 13º deve ser paga até 20 de dezembro, com desconto de INSS e IR quando aplicáveis. Para quem recebe parte variável, o ajuste final vai até 10 de janeiro.",
-   "quem": "Todo empregador com folha, inclusive o doméstico.",
-   "acao": "O dia 20/12/2026 cai num domingo, e a notícia não diz o que fazer nesse caso. O mais seguro é programar o pagamento até sexta, 18/12, e confirmar que o caixa dos clientes do BPO cobre essa saída.",
-   "prazo": "2026-12-20",
-   "prazo_txt": "2ª parcela do 13º salário",
-   "nota": 5
-  },
-  {
-   "id": "coop-ibs",
-   "data": "2026-12-04",
-   "fonte": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Agro e cooperativas",
-    "Saúde",
-    "Transporte",
-    "Financeiro e seguros"
-   ],
-   "areas": [
-    "Fiscal",
-    "Legal e societário"
-   ],
-   "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-   "resumo": "Por decisão judicial, as cooperativas têm até 15/12/2026 para optar pelo regime específico do IBS e da CBS, com efeito em todo o ano de 2027. A opção é feita no Portal de Serviços da Receita, com a relação de associados e a data de admissão de cada um.",
-   "quem": "Sociedades cooperativas de qualquer ramo: agro, crédito, saúde, transporte e outros.",
-   "acao": "O prazo terminou em 15/12. Conferir se cada cliente cooperativa fez a opção; quem não fez fica fora do regime específico em 2027.",
-   "prazo": "2026-12-15",
-   "prazo_txt": "Opção das cooperativas pelo regime específico",
-   "nota": 5,
-   "obs": "A versão 2 do sistema da CBS ainda mostra 30/11, mas o comitê informa que o prazo que vale é 15/12."
-  },
-  {
-   "id": "cgsn-196",
-   "data": "2026-11-24",
-   "fonte": "Simples Nacional (CGSN)",
-   "via": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Simples e MEI",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal",
-    "Financeiro e BPO"
-   ],
-   "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples e para a transição da reforma",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
-   "resumo": "Resolução CGSN 196: valores não recebidos até 31/12/2026, de operações feitas até essa data, entram na apuração de dezembro de 2026. O recebimento depois não gera nova tributação.",
-   "quem": "Empresas do Simples que apuram pelo regime de caixa.",
-   "acao": "Levantar o que cada cliente faturou até 31/12 e ainda não recebeu: esse valor entra no DAS de dezembro, pago em janeiro. Avisar o cliente agora para separar o dinheiro.",
-   "prazo": "2026-12-31",
-   "prazo_txt": "Valores a receber entram na apuração de dezembro",
-   "nota": 5,
-   "carrossel": "Carrossel 2 (regime de caixa)"
-  },
-  {
-   "id": "sen-cbs",
-   "data": "2026-12-11",
-   "fonte": "Senado Federal",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal",
-    "Financeiro e BPO"
-   ],
-   "titulo": "Resolução do Senado 61/2026 fixa a alíquota de referência da CBS para 2027",
-   "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176876",
-   "resumo": "O Senado aprovou em 9/12 e promulgou a alíquota de referência de 10,5% para a CBS em 2027, publicada no DOU de 11/12. Com o redutor de 0,1 ponto para o teste do IBS, a alíquota-padrão efetiva fica em 10,4% em 2027 e 2028.",
-   "quem": "Empresas do Lucro Presumido e do Lucro Real, que trocam PIS e Cofins pela CBS em 2027, e quem compra delas.",
-   "acao": "Usar 10,4% nas simulações de preço e margem de 2027 dos clientes fora do Simples, e revisar contratos de longo prazo com cláusula de tributos.",
-   "nota": 5,
-   "obs": "Notícia lida no Portal Contábeis (10/12); tramitação e promulgação conferidas na página da matéria no Senado."
-  },
-  {
-   "id": "rf-nfse",
-   "data": "2026-12-07",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Serviços",
-    "Saúde",
-    "Construção",
-    "Transporte"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
-   "resumo": "Desde 7/12 a NFS-e segue o modelo com IBS e CBS. Nota sem esses dados não é rejeitada, mas já conta como desconformidade sujeita a sanções. A parte do Simples funciona plenamente em janeiro de 2027.",
-   "quem": "Toda empresa que emite NFS-e pelo padrão nacional.",
-   "acao": "Confirmar com cada cliente, ou com o fornecedor do emissor, que as notas já saem com os campos de IBS e CBS.",
-   "nota": 5,
-   "carrossel": "Carrossel 4 (nota fiscal)"
-  },
-  {
-   "id": "rf-atodfe",
-   "data": "2026-12-14",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "resumo": "O Ato Conjunto RFB/CGIBS 12, de 9/12, reúne num só texto as regras dos 18 documentos fiscais eletrônicos do IBS e da CBS, como NF-e, NFC-e, NFS-e e CT-e, e de eventos como cancelamento e confirmação. Para nove documentos, os novos prazos de cancelamento só valem a partir de 1º/01/2028.",
-   "quem": "Todo contribuinte que emite documento fiscal eletrônico, cada um só nas partes que tocam suas operações.",
-   "acao": "Usar o ato como referência única ao revisar a emissão de notas dos clientes para 2027.",
-   "nota": 4
-  },
-  {
-   "id": "ajuste41",
-   "data": "2026-12-11",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Estadual (ICMS)",
-   "segmentos": [
-    "Comércio"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Confaz limita a R$ 200 mil uso de NF-e no lugar da NFC-e com DANFE Simplificado Tipo 2",
-   "link": "https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
-   "resumo": "Segundo o portal, o Ajuste SINIEF 41/2026, publicado no DOU de 10/12, permite emitir NF-e modelo 55 com DANFE Simplificado Tipo 2 no lugar da NFC-e em operações de até R$ 200 mil, desde 10/12. O cancelamento por substituição de nota em contingência vale a partir de 5/05/2027.",
-   "quem": "Varejistas que vendem ao consumidor e querem trocar a NFC-e pela NF-e simplificada.",
-   "acao": "Ler junto com o comunicado da SEFAZ-PB sobre o fim do CFOP 5.929 e orientar os clientes do varejo sobre o novo jeito de emitir.",
-   "nota": 4,
-   "obs": "O site do Confaz não abriu nesta rodada, então o texto do ajuste não foi conferido na fonte oficial."
-  },
-  {
-   "id": "sefaz-cfop",
-   "data": "2026-12-09",
-   "fonte": "SEFAZ-PB",
-   "tipo": "oficial",
-   "tema": "Paraíba e João Pessoa",
-   "segmentos": [
-    "Comércio"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "SEFAZ-PB comunica extinção do CFOP 5.929 a partir de 14 de dezembro",
-   "link": "https://www.sefaz.pb.gov.br/announcements/18223-sefaz-pb-comunica-extincao-do-cfop-5-929-a-partir-de-14-de-dezembro",
-   "resumo": "Desde 14/12, a NF-e com CFOP 5.929 não pode mais referenciar NFC-e, por causa do Ajuste SINIEF 29/26. Quem emitia NFC-e a cada venda e uma NF-e no fim do mês deve passar a emitir NF-e modelo 55 com DANFE simplificado tipo 2 a cada venda.",
-   "quem": "Varejistas da Paraíba que fecham o mês com NF-e de CFOP 5.929.",
-   "acao": "Avisar esses clientes e o fornecedor do emissor ainda esta semana: a nota de fechamento com esse CFOP não serve mais para referenciar NFC-e.",
-   "prazo": "2026-12-14",
-   "prazo_txt": "Fim do CFOP 5.929 para referenciar NFC-e",
-   "nota": 4
-  },
-  {
-   "id": "sefaz-refis",
-   "data": "2026-12-11",
-   "data_aprox": true,
-   "fonte": "SEFAZ-PB",
-   "tipo": "oficial",
-   "tema": "Paraíba e João Pessoa",
-   "segmentos": [
-    "Comércio",
-    "Indústria"
-   ],
-   "areas": [
-    "Fiscal",
-    "Financeiro e BPO"
-   ],
-   "titulo": "Refis do ICMS 2026 entra na última semana de adesão, com descontos de até 100%",
-   "link": "https://www.sefaz.pb.gov.br/announcements/18253-refis-do-icms-2026-entra-na-ultima-semana-de-adesao-com-descontos-de-ate-100",
-   "resumo": "Contribuintes do ICMS da Paraíba podem regularizar débitos com desconto de até 100% em multas e juros até sexta, 18/12.",
-   "quem": "Clientes com débito de ICMS na Paraíba.",
-   "acao": "Cruzar a lista de clientes com débito de ICMS e fazer a adesão até 18/12.",
-   "prazo": "2026-12-18",
-   "prazo_txt": "Adesão ao Refis do ICMS da Paraíba",
-   "nota": 4,
-   "obs": "A página não mostra a data de publicação."
-  },
-  {
-   "id": "dou-in2355",
-   "data": "2026-12-11",
-   "fonte": "Diário Oficial da União",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal",
-    "Contábil"
-   ],
-   "titulo": "IN RFB 2.355 cria pedido para usar créditos de PIS e Cofins contra débitos da CBS",
-   "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=612&pagina=1",
-   "resumo": "Edição extra de 11/12. Cria o PUC, para compensar com CBS os créditos de PIS e Cofins não cumulativos existentes em 31/12/2026, depois de transmitida a EFD-Contribuições de dezembro.",
-   "quem": "Empresas do Lucro Real com crédito de PIS e Cofins acumulado.",
-   "acao": "Levantar o saldo de créditos desses clientes no fechamento de dezembro; o pedido só pode ser feito depois da EFD-Contribuições de dezembro.",
-   "nota": 4,
-   "obs": "Em 14/12 a Receita publicou notícia própria confirmando o PUC para saldo válido em 31/12/2026, que cobre todo o saldo de cada trimestre: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs . A notícia não traz prazo final para o pedido."
-  },
-  {
-   "id": "fz-decreto",
-   "data": "2026-12-02",
-   "fonte": "Ministério da Fazenda",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Fazenda e CGIBS aperfeiçoam regulamento da CBS e do IBS para facilitar a implementação da reforma",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria",
-   "resumo": "Decreto 13.194/2026 e resolução do CGIBS criam regras para substituir nota emitida com erro, tratam de valores recebidos antecipadamente, brindes e doações. Não criam tributo.",
-   "quem": "Empresas que emitem nota com erro, recebem antes de entregar ou dão brindes e doações.",
-   "acao": "Considerar o decreto ao montar os procedimentos de 2027, sobretudo para clientes que vendem pacotes ou recebem adiantado.",
-   "nota": 4
-  },
-  {
-   "id": "rf-dere",
-   "data": "2026-12-04",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Financeiro e seguros",
-    "Saúde"
-   ],
-   "areas": [
-    "Fiscal",
-    "Contábil"
-   ],
-   "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
-   "resumo": "A DeRE recebe os eventos mensais desde 04/12. Desde 15/12, o retorno do fechamento mensal sai sem totalizadores e com o aviso MS1271, que não indica erro: em 2026 os valores são só informativos, e quem cumpre as obrigações acessórias fica dispensado de recolher IBS e CBS.",
-   "quem": "Instituições financeiras, operadoras de planos de saúde e concursos de prognósticos.",
-   "acao": "Transmitir os eventos de dezembro até 15/01/2027. Não é preciso reenviar o que foi entregue no prazo; o aviso MS1271 no fechamento pode ser ignorado.",
-   "prazo": "2027-01-15",
-   "prazo_txt": "Eventos de dezembro da DeRE",
-   "nota": 3,
-   "obs": "Ajuste do fechamento mensal lido no site do Comitê Gestor do IBS (15/12)."
-  },
-  {
-   "id": "rf-nt-nfe",
-   "data": "2026-12-04",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Comércio",
-    "Indústria",
-    "Agro e cooperativas"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Nota técnica amplia flexibilidade para implementação da reforma tributária",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
-   "resumo": "A NT 2025.002 da NF-e ganha mais exceções e tolerância para pequenas diferenças de cálculo, para usar os campos da reforma sem rejeição na transição.",
-   "quem": "Quem emite NF-e de produto.",
-   "acao": "Avisar clientes de comércio e indústria que pequenas diferenças nos campos da reforma passam a ser toleradas na transição.",
-   "nota": 3
-  },
-  {
-   "id": "dirbi",
-   "data": "2026-12-11",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Tributos federais",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Dirbi 2027 inclui 38 novos itens na declaração",
-   "link": "https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
-   "resumo": "Segundo o portal, a IN RFB 2.353/2026, de edição extra do DOU de 7/12, leva a Dirbi de 173 para 211 itens a partir de janeiro de 2027, incluindo incentivos da Sudam e da Sudene e, a partir de janeiro, renúncias de CBS. A declaração de janeiro vence em 20/03/2027.",
-   "quem": "Empresas que usam incentivo, renúncia ou benefício fiscal federal, inclusive Sudene.",
-   "acao": "Mapear os clientes com benefício fiscal, sobretudo os com projeto na Sudene, e revisar os códigos que vão informar em 2027.",
-   "nota": 3,
-   "obs": "O texto oficial da IN 2.353 não foi achado nesta rodada; conferir no DOU antes de usar os detalhes."
-  },
-  {
-   "id": "rf-dividendos",
-   "data": "2026-12-08",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Dividendos e IR",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Contábil",
-    "Financeiro e BPO"
-   ],
-   "titulo": "Receita prorroga consulta pública sobre a tributação das altas rendas e dos lucros e dividendos",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
-   "resumo": "A minuta de instrução normativa que regulamenta a Lei 15.270/2025 (IR mínimo das altas rendas e tributação de lucros e dividendos) recebia contribuições até 13/12.",
-   "quem": "Sócios que retiram lucros e pessoas de renda alta.",
-   "acao": "Acompanhar a versão final para orientar a distribuição de lucros e a retenção em 2027.",
-   "nota": 4
-  },
-  {
-   "id": "mte-port2141",
-   "data": "2026-12-04",
-   "fonte": "Ministério do Trabalho e Emprego",
-   "tipo": "oficial",
-   "tema": "Trabalhista e eSocial",
-   "segmentos": [
-    "Transporte",
-    "Serviços",
-    "Indústria"
-   ],
-   "areas": [
-    "Departamento pessoal"
-   ],
-   "titulo": "Governo Federal regulamenta jornada de trabalho e repouso semanal em regimes especiais",
-   "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais",
-   "resumo": "A Portaria MTE 2.141, publicada em 3/12, traz regras de jornada e repouso para telefonistas, telemarketing, jornalistas, radialistas, aeroviários, mineiros, artistas e quem passa mais de sete dias fora da base, como motoristas de longa distância. No telemarketing, o limite é de 36 horas semanais de 16/12/2026 a 15/12/2027.",
-   "quem": "Empresas de teleatendimento, transporte de longa distância, mineração, comunicação e espetáculos.",
-   "acao": "Para esses clientes, compensar jornada e repouso passa a depender de acordo ou convenção coletiva, e os repousos devidos e concedidos precisam ficar registrados.",
-   "nota": 4
-  },
-  {
-   "id": "mte-port2184",
-   "data": "2026-12-11",
-   "fonte": "Ministério do Trabalho e Emprego",
-   "tipo": "oficial",
-   "tema": "Trabalhista e eSocial",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Departamento pessoal"
-   ],
-   "titulo": "Portaria do MTE estende a mais categorias a compensação de folgas",
-   "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/portaria-do-mte-estende-a-mais-categorias-a-compensacao-de-folgas",
-   "resumo": "A Portaria MTE 2.184 permite que outras categorias adotem, por acordo ou convenção coletiva, a compensação de folgas quando for inviável dar dois repousos na mesma semana. Há 180 dias, contados da vigência da EC 141, para fechar esses acordos. Avulsos ganham acréscimo de 19,05% no repouso semanal até 15/12/2027.",
-   "quem": "Empresas de operação contínua que não conseguem dar duas folgas na mesma semana.",
-   "acao": "Identificar esses clientes e orientar a negociação com o sindicato dentro dos 180 dias.",
-   "nota": 3
-  },
-  {
-   "id": "paternidade",
-   "data": "2026-12-10",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Trabalhista e eSocial",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Departamento pessoal"
-   ],
-   "titulo": "Licença-paternidade terá ampliação gradual a partir de 2027",
-   "link": "https://www.contabeis.com.br/noticias/81679/licenca-paternidade-empresas-devem-se-preparar/",
-   "link_oficial": "https://www.gov.br/previdencia/pt-br/noticias/2026/marco/governo-sanciona-lei-que-amplia-licenca-paternidade-para-20-dias-e-cria-salario-paternidade",
-   "fonte_oficial": "Ministério da Previdência Social",
-   "resumo": "A lei sancionada em 31/03/2026 leva a licença-paternidade de 5 para 10 dias em 2027, 15 em 2028 e 20 em 2029, e cria o salário-paternidade, que pode ser pago pelo INSS ou pela empresa com compensação. O portal informa que o decreto de regulamentação ainda não saiu.",
-   "quem": "Todo empregador com empregados que forem pais a partir de 2027.",
-   "acao": "Ajustar a política interna e a folha dos clientes para 10 dias a partir de janeiro e acompanhar o decreto, que vai dizer como funciona a compensação.",
-   "prazo": "2027-01-01",
-   "prazo_txt": "Licença-paternidade passa a 10 dias",
-   "nota": 4
-  },
-  {
-   "id": "bc-copom",
-   "data": "2026-12-09",
-   "fonte": "Banco Central",
-   "via": "Agência Brasil",
-   "tipo": "oficial",
-   "tema": "Economia e juros",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Financeiro e BPO"
-   ],
-   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-   "resumo": "Decisão unânime na última reunião do ano. O comitê fala em cenário que pede \"serenidade e cautela\" e não sinaliza o próximo passo.",
-   "quem": "Empresas que dependem de capital de giro ou antecipação de recebíveis.",
-   "acao": "Rever com os clientes do BPO o custo de antecipar recebíveis e de manter dívida cara. Planejar o caixa sai mais barato que o crédito.",
-   "nota": 4
-  },
-  {
-   "id": "ibge-inpc",
-   "data": "2026-12-11",
-   "fonte": "IBGE",
-   "via": "Agência Brasil",
-   "tipo": "oficial",
-   "tema": "Economia e juros",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Departamento pessoal"
-   ],
-   "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
-   "resumo": "O INPC de novembro foi 0,41% e acumula 4,89% em 12 meses. O índice entra no cálculo do salário mínimo, hoje de R$ 1.621, e serve de referência em negociações salariais.",
-   "quem": "Folhas com dissídio ou piso ligado ao salário mínimo.",
-   "acao": "Usar 4,89% como referência nas conversas de reajuste. O novo mínimo de 2027 ainda depende de decreto, que não apareceu nas fontes lidas.",
-   "nota": 4
-  },
-  {
-   "id": "ibge-ipca",
-   "data": "2026-12-11",
-   "fonte": "IBGE",
-   "via": "Agência Brasil",
-   "tipo": "oficial",
-   "tema": "Economia e juros",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Financeiro e BPO",
-    "Contábil"
-   ],
-   "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
-   "resumo": "O IPCA de novembro foi de 0,36% e acumula 4,82% em 12 meses, acima do teto da meta (4,5%) pelo terceiro mês seguido. Alimentação e bebidas subiu 1,70%.",
-   "quem": "Contratos, aluguéis e honorários corrigidos pelo IPCA.",
-   "acao": "Separar os contratos dos clientes, e os próprios honorários, que reajustam pelo IPCA em janeiro, e calcular o novo valor.",
-   "nota": 3
-  },
-  {
-   "id": "bc-focus",
-   "data": "2026-12-14",
-   "fonte": "Banco Central",
-   "via": "Agência Brasil",
-   "tipo": "oficial",
-   "tema": "Economia e juros",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Financeiro e BPO"
-   ],
-   "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
-   "resumo": "No boletim Focus, a projeção do IPCA vai a 5,2% em 2026 e fica em 5,32% em 2027. O mercado vê a Selic em 13% no fim de 2027, PIB de 0,7% em 2027 e dólar a R$ 5,50.",
-   "quem": "Quem faz orçamento e preço para 2027.",
-   "acao": "Usar essas projeções no orçamento de 2027 dos clientes do BPO.",
-   "nota": 3
-  },
-  {
-   "id": "ibge-pib",
-   "data": "2026-12-02",
-   "fonte": "IBGE",
-   "tipo": "oficial",
-   "tema": "Economia e juros",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Financeiro e BPO"
-   ],
-   "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos",
-   "resumo": "O PIB caiu 0,4% frente ao 2º trimestre. Serviços recuaram 0,4%, indústria subiu 1,0% e agropecuária 0,6%. No ano até setembro, a alta é de 1,9%.",
-   "quem": "Sobretudo empresas de serviços, que puxaram a queda.",
-   "acao": "Contexto para conversar com clientes de serviços sobre vendas e caixa no começo de 2027.",
-   "nota": 3
-  },
-  {
-   "id": "senado-pl6155",
-   "data": "2026-12-11",
-   "fonte": "Senado Federal",
-   "tipo": "oficial",
-   "tema": "Legislativo",
-   "segmentos": [
-    "Todos",
-    "Financeiro e seguros"
-   ],
-   "areas": [
-    "Financeiro e BPO",
-    "Fiscal"
-   ],
-   "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
-   "resumo": "PL 6.155/2026 segue para sanção: Cide-Digital de 5%, CSLL de bancos de 20% para 25% a partir de abril de 2027 e IRRF de 5% para pessoa física em LCI, LCA e LIG. Títulos emitidos até 31/12/2026 seguem isentos.",
-   "quem": "Bancos e sócios que aplicam em LCI, LCA e LIG.",
-   "acao": "Se for sancionado, avisar os sócios dos clientes: títulos comprados até 31/12 seguem isentos e os novos terão IR de 5%.",
-   "nota": 3
-  },
-  {
-   "id": "stf-alvara",
-   "data": "2026-12-11",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Legal e societário",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Legal e societário"
-   ],
-   "titulo": "STF confirma dispensa de alvará para negócios de baixo risco; veja atividades",
-   "link": "https://www.contabeis.com.br/noticias/81732/stf-confirma-dispensa-de-alvara-para-atividades-de-baixo-risco/",
-   "link_oficial": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm",
-   "fonte_oficial": "Lei 13.874/2019 (Planalto)",
-   "resumo": "Segundo o portal, o STF julgou em 2/12 a ADI 6.528 e manteve a regra da Lei de Liberdade Econômica: atividade de baixo risco funciona sem alvará prévio. Quem define o risco é o CNAE e a classificação do estado e do município.",
-   "quem": "Empresas abertas ou por abrir com CNAE de baixo risco, de qualquer porte.",
-   "acao": "Na abertura e nas alterações, conferir a classificação de risco do CNAE no município. Bombeiros, vigilância sanitária e licença ambiental podem continuar exigidos.",
-   "nota": 3,
-   "obs": "A decisão não foi conferida na página do STF nesta rodada."
-  },
-  {
-   "id": "sefaz-ufr",
-   "data": "2026-12-14",
-   "data_aprox": true,
-   "fonte": "SEFAZ-PB",
-   "tipo": "oficial",
-   "tema": "Paraíba e João Pessoa",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Valor da UFR-PB de dezembro é atualizado para R$ 74,61",
-   "link": "https://www.sefaz.pb.gov.br/announcements/18208-valor-da-ufr-pb-de-dezembro-e-atualizado-para-r-74-61",
-   "resumo": "A Unidade Fiscal de Referência da Paraíba vale R$ 74,61 em dezembro.",
-   "quem": "Cálculos de multas, taxas e limites estaduais que usam a UFR-PB.",
-   "acao": "Usar o novo valor nos cálculos de dezembro.",
-   "nota": 2,
-   "obs": "A página não mostra a data de publicação; a data é a da leitura."
-  },
-  {
-   "id": "dec13200",
-   "data": "2026-12-11",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Tributos federais",
-   "segmentos": [
-    "Transporte",
-    "Comércio"
-   ],
-   "areas": [
-    "Fiscal",
-    "Financeiro e BPO"
-   ],
-   "titulo": "Decreto prorroga até 31 de dezembro redução de tributos sobre gasolina e etanol",
-   "link": "https://www.contabeis.com.br/noticias/81734/gasolina-e-etanol-seguem-com-tributos-federais-reduzidos/",
-   "link_oficial": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13200.htm",
-   "fonte_oficial": "Presidência da República (Decreto 13.200/2026)",
-   "resumo": "O Decreto 13.200/2026 mantém zeradas as alíquotas de PIS/Pasep, Cofins e Cide sobre a gasolina e de PIS/Pasep e Cofins sobre o etanol hidratado. Segundo o portal, a redução vale de 10 de outubro a 31 de dezembro de 2026, fora a gasolina de aviação.",
-   "quem": "Postos e revendas de combustível, e empresas com frota ou transporte, que sentem o efeito no custo.",
-   "acao": "Conferir o cadastro tributário dos combustíveis nas notas de dezembro e avisar os clientes do setor de que a redução termina em 31/12, salvo nova prorrogação.",
-   "prazo": "2026-12-31",
-   "prazo_txt": "fim da redução na gasolina e no etanol",
-   "nota": 2,
-   "obs": "Datas e valores lidos no Portal Contábeis; o link oficial do decreto foi achado no Planalto, sem conferir o texto inteiro."
-  },
-  {
-   "id": "rf-cancel-simples",
-   "data": "2026-12-15",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Simples e MEI",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal",
-    "Legal e societário"
-   ],
-   "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
-   "resumo": "Termina no domingo, 20/12/2026, o prazo para cancelar a opção pelo Simples Nacional em 2027 e a opção pelo regime regular do IBS e da CBS no 1º semestre de 2027 (Simples Híbrido). Os cancelamentos são irretratáveis. Cancelar o Híbrido não tira a empresa do Simples: IBS e CBS voltam para o DAS (Simples Puro).",
-   "quem": "Microempresas e empresas de pequeno porte que fizeram essas opções para 2027.",
-   "acao": "Rever com cada cliente do Simples se mantém as opções feitas; quem quiser manter não faz nada. Para cancelar, usar o Portal do Simples Nacional ou o serviço \"Escolher Regime de Apuração do IBS e da CBS\" no gov.br, de preferência até sexta, 18/12, como a própria Receita recomenda não deixar para o domingo.",
-   "prazo": "2026-12-20",
-   "prazo_txt": "Cancelar opção pelo Simples ou pelo Simples Híbrido em 2027",
-   "nota": 5,
-   "carrossel": "Carrossel 2 (Simples)",
-   "obs": "Prazos da Resolução CGSN 194."
-  },
-  {
-   "id": "rf-cnpj-tecnico",
-   "data": "2026-12-15",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Agro e cooperativas",
-    "Serviços",
-    "Saúde",
-    "Construção"
-   ],
-   "areas": [
-    "Fiscal",
-    "Legal e societário"
-   ],
-   "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico",
-   "resumo": "O CNPJ técnico, ou CNPJ da Pessoa Física, é uma inscrição só cadastral que identifica a pessoa e seus estabelecimentos para IBS e CBS, sem torná-la pessoa jurídica. Vale só para pessoas físicas com certas atividades econômicas previstas em lei, a partir de 1º/01/2027. A página tem o guia \"Preciso de CNPJ?\".",
-   "quem": "Pessoas físicas com atividade econômica nas hipóteses da lei, como clientes de IRPF que atuam por conta própria.",
-   "acao": "Passar o guia \"Preciso de CNPJ?\" aos clientes pessoa física com atividade própria e ver quem precisa da inscrição antes de janeiro.",
-   "prazo": "2027-01-01",
-   "prazo_txt": "Início da obrigatoriedade do CNPJ técnico",
-   "nota": 4,
-   "obs": "A notícia não lista as atividades; conferir no guia da Receita."
-  },
-  {
-   "id": "rf-api-pgdas",
-   "data": "2026-12-15",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Simples e MEI",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
-   "resumo": "A documentação técnica da nova API do PGDAS-D saiu no portal Receita Integra, para os sistemas se ajustarem à reforma. A API funciona a partir de 1º/02/2027, já para as declarações de janeiro de 2027.",
-   "quem": "Escritórios e empresas do Simples que geram o DAS por sistema integrado.",
-   "acao": "Perguntar ao fornecedor do sistema fiscal se a integração com o PGDAS-D estará pronta para a apuração de janeiro de 2027.",
-   "nota": 2
-  },
-  {
-   "id": "stf-6x1",
-   "data": "2026-12-15",
-   "fonte": "Portal Contábeis",
-   "tipo": "portal",
-   "tema": "Trabalhista e eSocial",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Departamento pessoal",
-    "Legal e societário"
-   ],
-   "titulo": "STF tem 4 votos a 0 para manter fim da escala 6x1 nesta quarta-feira (16) e iniciar transição para 5x2",
-   "link": "https://www.contabeis.com.br/noticias/81797/escala-6x1-stf-tem-4-votos-a-favor-da-transicao-ao-5x2/",
-   "resumo": "No julgamento virtual das ações contra a EC 141/2026, o relator Flávio Dino votou contra suspender ou adiar a nova jornada e foi seguido por três ministros. O voto propõe diretrizes para a transição, entre elas jornada diária padrão de 8h24 salvo outro formato em negociação coletiva.",
-   "quem": "Todo empregador com empregado CLT.",
-   "acao": "Tratar a jornada de 42 horas como valendo desde 16/12 e conferir as escalas dos clientes; acompanhar o resultado final do julgamento para as regras de transição.",
-   "nota": 4,
-   "obs": "Matéria de 15/12, com votação aberta até 23h59 desse dia. O resultado final não foi conferido em fonte oficial nesta leitura."
-  }
- ],
- "fontes": [
-  {
-   "nome": "Receita Federal",
-   "tipo": "oficial",
-   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
-   "status": "parcial",
-   "como": "Leitura direta indisponível às 12h25; busca no gov.br não achou nada novo além de 15/12 (já lançado)."
-  },
-  {
-   "nome": "Ministério da Fazenda",
-   "tipo": "oficial",
-   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "status": "parcial",
-   "como": "Leitura direta indisponível às 12h25; nada novo achado por busca."
-  },
-  {
-   "nome": "Comitê Gestor do IBS",
-   "tipo": "oficial",
-   "url": "https://www.cgibs.gov.br",
-   "status": "parcial",
-   "como": "Leitura direta indisponível às 12h25; aviso de 15/12 da DeRE já lançado."
-  },
-  {
-   "nome": "Simples Nacional (CGSN)",
-   "tipo": "oficial",
-   "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "PGFN",
-   "tipo": "oficial",
-   "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "Ministério do Trabalho e Emprego",
-   "tipo": "oficial",
-   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "eSocial",
-   "tipo": "oficial",
-   "url": "https://www.gov.br/esocial/pt-br/noticias",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "Banco Central",
-   "tipo": "oficial",
-   "url": "https://www.bcb.gov.br",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "IBGE",
-   "tipo": "oficial",
-   "url": "https://agenciadenoticias.ibge.gov.br",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "Senado Federal",
-   "tipo": "oficial",
-   "url": "https://www12.senado.leg.br/noticias",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "Câmara dos Deputados",
-   "tipo": "oficial",
-   "url": "https://www.camara.leg.br/noticias/ultimas",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "Diário Oficial da União",
-   "tipo": "oficial",
-   "url": "https://www.in.gov.br",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "Confaz",
-   "tipo": "oficial",
-   "url": "https://www.confaz.fazenda.gov.br",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "SEFAZ-PB",
-   "tipo": "oficial",
-   "url": "https://www.sefaz.pb.gov.br",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "Prefeitura de João Pessoa",
-   "tipo": "oficial",
-   "url": "https://www.joaopessoa.pb.gov.br",
-   "status": "fora",
-   "como": "Não relida nesta rodada; o site recusou a leitura em 14/12."
-  },
-  {
-   "nome": "CFC",
-   "tipo": "oficial",
-   "url": "https://cfc.org.br",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "ANS",
-   "tipo": "oficial",
-   "url": "https://www.gov.br/ans/pt-br",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  },
-  {
-   "nome": "Ministério do Empreendedorismo (MEMP)",
-   "tipo": "oficial",
-   "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
-   "status": "fora",
-   "como": "A lista de notícias só carrega com JavaScript."
-  },
-  {
-   "nome": "Portal Contábeis",
-   "tipo": "portal",
-   "url": "https://www.contabeis.com.br",
-   "status": "parcial",
-   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
-  }
- ]
+  "atualizado_em": "2026-12-16T13:55:00-03:00",
+  "janela": "24/11 a 16/12/2026",
+  "proxima": "17h",
+  "titulo": "Novo prazo de pagamento da CBS e do IBS em 2027 e Simples até domingo",
+  "destaques": [
+    {
+      "id": "esocial-6x1",
+      "pauta": "Jornada de 42 horas: o que sua empresa precisa fazer até 15 de janeiro",
+      "porque": "Atinge todo cliente com empregado, vale desde hoje (16/12) e tem prazo no eSocial."
+    },
+    {
+      "id": "rf-cancel-simples",
+      "pauta": "Simples em 2027: o prazo para mudar de ideia acaba no domingo (20/12)",
+      "porque": "Vale para todo cliente do Simples, o cancelamento não tem volta e o prazo cai num domingo."
+    },
+    {
+      "id": "rf-cbs-prazo",
+      "pauta": "CBS e IBS em 2027: o novo calendário de pagamento muda o fluxo de caixa",
+      "porque": "Ato conjunto novo e oficial, afeta todo cliente fora do Simples e dá a escolha entre pagar o saldo cheio ou o estimado."
+    },
+    {
+      "id": "sen-cbs",
+      "pauta": "CBS de 10,4% em 2027: refaça a conta do seu preço",
+      "porque": "Número oficial e novo, que mexe no preço de toda empresa fora do Simples."
+    },
+    {
+      "id": "mte-13",
+      "pauta": "13º salário: a segunda parcela vence num domingo",
+      "porque": "Pauta de serviço com data concreta: o pagamento seguro é até sexta (18/12)."
+    },
+    {
+      "id": "cgsn-196",
+      "pauta": "Faltam 15 dias: o que você não recebeu também entra no DAS de dezembro",
+      "porque": "Prazo em 31/12, e o carrossel do regime de caixa pode ser atualizado."
+    }
+  ],
+  "itens": [
+    {
+      "id": "pgdas-2027",
+      "data": "2026-12-14",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Simples e MEI",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "PGDAS-D 2027 ganha tabelas para converter atividades e conferir enquadramentos",
+      "link": "https://www.contabeis.com.br/noticias/81759/pgdas-d-2027-ganha-tabelas-de-conversao-de-atividades/",
+      "resumo": "Segundo o portal, o CGSN publicou em 11/12 a Documentação de Apoio ao PGDAS-D 2027, com tabela de atividades, planilha De/Para e tabela de compatibilidade. A partir de janeiro de 2027 o PGDAS-D passa a trabalhar com 14 atividades tributáveis (hoje são 43), mais o código 90 para operações não tributáveis. O material é orientativo e não cria norma nova.",
+      "quem": "Todas as empresas do Simples Nacional, a partir da apuração de janeiro de 2027.",
+      "acao": "Baixar a documentação no Portal do Simples Nacional (Manuais) e conferir, cliente a cliente, para qual das 14 atividades novas cada receita vai migrar.",
+      "nota": 4,
+      "obs": "Lido no Portal Contábeis; a documentação no Portal do Simples Nacional não foi aberta nesta rodada."
+    },
+    {
+      "id": "efd-guia325",
+      "data": "2026-12-14",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Estadual (ICMS)",
+      "segmentos": [
+        "Comércio",
+        "Indústria"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Sped publica versão 3.2.5 do Guia Prático da EFD ICMS/IPI",
+      "link": "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
+      "link_oficial": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-icms-ipi/guia-pratico-efd-versao-3-2-5.pdf/@@display-file/file",
+      "fonte_oficial": "Sped (Guia Prático 3.2.5)",
+      "resumo": "A versão 3.2.5, divulgada em 11/12, muda orientações dos registros C100, C190 e E310 e o trecho sobre a reforma tributária. Deixa claro que a EFD ICMS/IPI não apura IBS, CBS nem Imposto Seletivo, e que documento só com esses tributos não entra nela.",
+      "quem": "Contribuintes do ICMS e do IPI obrigados à EFD ICMS/IPI.",
+      "acao": "Conferir com o fornecedor do sistema se o arquivo segue a versão 3.2.5, principalmente C100, C190 e E310, antes da EFD de dezembro.",
+      "nota": 3,
+      "obs": "Resumo do portal; o PDF oficial do Guia está em link_oficial."
+    },
+    {
+      "id": "cosit231",
+      "data": "2026-12-14",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Simples e MEI",
+      "segmentos": [
+        "Serviços"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Receita muda regra e exclui recursos culturais da receita bruta do Simples Nacional",
+      "link": "https://www.contabeis.com.br/noticias/81776/receita-exclui-recursos-culturais-da-receita-bruta-do-simples/",
+      "resumo": "Pela Solução de Consulta Cosit 231/2026, publicada em 14/12 segundo o portal, valores de projetos culturais incentivados (Termo de Execução Cultural e Lei Rouanet) usados na execução do projeto não entram na receita bruta do Simples. Receita da exploração econômica da atividade continua entrando.",
+      "quem": "Agentes culturais do Simples que recebem recursos de projetos incentivados.",
+      "acao": "Revisar a receita declarada no PGDAS-D desses clientes e separar os recursos do projeto do que é venda de bens ou serviços.",
+      "nota": 2,
+      "obs": "Texto oficial no DOU não conferido nesta rodada."
+    },
+    {
+      "id": "esocial-s13",
+      "data": "2026-12-14",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos",
+        "Empregador doméstico"
+      ],
+      "areas": [
+        "Departamento pessoal"
+      ],
+      "titulo": "eSocial implanta códigos de salário-paternidade, travas no S-2501 e novos afastamentos nesta segunda-feira (14)",
+      "link": "https://www.contabeis.com.br/noticias/81770/esocial-atualizacoes-da-versao-s-1-3-entram-em-producao/",
+      "resumo": "Segundo o portal, desde 14/12 estão em produção as atualizações da versão S-1.3 do eSocial: códigos de salário e licença-paternidade, novos motivos de afastamento, novos códigos de incidência no S-1010 e travas nos eventos S-2500, S-2501 e S-5001. Elas estavam em produção restrita desde 7/12.",
+      "quem": "Todo empregador e o sistema de folha usado pelo escritório.",
+      "acao": "Confirmar com o fornecedor do sistema de folha que o novo pacote do eSocial já foi instalado antes de lançar afastamentos de dezembro.",
+      "nota": 4,
+      "obs": "A matéria cita as NT S-1.3 nº 07/2026 e nº 08/2026 e a Lei 15.371/2026, sem link; o texto oficial não foi conferido nesta rodada."
+    },
+    {
+      "id": "sinief42-46",
+      "data": "2026-12-14",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Estadual (ICMS)",
+      "segmentos": [
+        "Comércio",
+        "Indústria"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Ajustes SINIEF 41 a 46/2026 alteram regras fiscais do ICMS",
+      "link": "https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/",
+      "link_oficial": "https://www.confaz.fazenda.gov.br/legislacao/despacho/2026/despacho-59-26",
+      "fonte_oficial": "Confaz (Despacho 59/2026)",
+      "resumo": "Segundo o portal, o Ajuste 42 permite corrigir erro de NF-e percebido na entrega em até 168 horas, sem circulação de mercadoria, já em vigor. O Ajuste 43 manda transmitir a NFC-e de contingência até o primeiro dia útil seguinte, a partir de 5/04/2027.",
+      "quem": "Comércio e indústria que emitem NF-e e NFC-e.",
+      "acao": "Avisar a equipe fiscal sobre a nova forma de correção de NF-e e anotar abril de 2027 para a regra da contingência da NFC-e.",
+      "nota": 3,
+      "obs": "Complementa o item do Ajuste 41. O site do Confaz não foi relido nesta rodada, então o texto dos ajustes não foi conferido na fonte oficial."
+    },
+    {
+      "id": "produtor-rural",
+      "data": "2026-12-14",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Agro e cooperativas"
+      ],
+      "areas": [
+        "Fiscal",
+        "Legal e societário"
+      ],
+      "titulo": "Nota do produtor rural: ato prevê transições diferentes até 2027 e 2028",
+      "link": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
+      "link_oficial": "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf",
+      "fonte_oficial": "Ato Conjunto RFB/CGIBS 12/2026",
+      "resumo": "Segundo o portal, o Ato Conjunto 12/2026 mantém a NF-e consolidada do produtor rural até 31/12/2027 e as dispensas de NF-e já previstas nos estados até 31/12/2028, só para os procedimentos autorizados em 31/10/2026.",
+      "quem": "Produtores rurais e quem compra deles.",
+      "acao": "Ver como cada cliente do agro emite nota hoje e se o procedimento estava autorizado pelo estado em 31/10/2026.",
+      "nota": 3,
+      "obs": "O texto do ato não foi aberto nesta rodada; o link oficial é o que o portal citou."
+    },
+    {
+      "id": "pec-ipi",
+      "data": "2026-12-14",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Legislativo",
+      "segmentos": [
+        "Indústria",
+        "Comércio"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Câmara aprova PEC que mantém IPI até fevereiro de 2027",
+      "link": "https://www.contabeis.com.br/noticias/81762/ipi-continua-em-produtos-do-seletivo-ate-fevereiro/",
+      "resumo": "Segundo o portal, a PEC 26/2026, aprovada no Senado em 10/12 e na Câmara em 11/12, mantém o IPI sobre veículos, embarcações, aeronaves, cigarros e bebidas alcoólicas e açucaradas até o início do Imposto Seletivo, em 2/02/2027. A promulgação ainda não tinha ocorrido.",
+      "quem": "Indústrias e revendas de veículos, fumo e bebidas.",
+      "acao": "Acompanhar a promulgação e avisar esses clientes que o IPI segue em janeiro de 2027 para esses produtos.",
+      "nota": 3,
+      "obs": "Proposta ainda não promulgada; o texto oficial não foi conferido."
+    },
+    {
+      "id": "rf-cashback",
+      "data": "2026-12-14",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Serviços"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+      "resumo": "A Receita orienta os fornecedores de energia, água, esgoto, gás canalizado e telecomunicações a conceder o cashback da CBS a famílias de baixa renda nas faturas emitidas a partir de 1º/01/2027.",
+      "quem": "Só concessionárias de energia, água, esgoto, gás e telecomunicações.",
+      "acao": "Nada para a maioria dos clientes; serve para explicar o cashback em conversa ou post.",
+      "nota": 2
+    },
+    {
+      "id": "esocial-6x1",
+      "data": "2026-11-27",
+      "fonte": "eSocial",
+      "tipo": "oficial",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos",
+        "Empregador doméstico"
+      ],
+      "areas": [
+        "Departamento pessoal"
+      ],
+      "titulo": "Fim da escala 6x1: empregadores devem informar as mudanças nas jornadas de trabalho no eSocial até 15 de janeiro",
+      "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
+      "resumo": "A Emenda Constitucional 141/2026 reduz a jornada máxima de 44 para 42 horas semanais e garante dois dias de repouso a partir de 16/12/2026, sem redução de salário. Todo vínculo ativo precisa de um S-2206 com a nova jornada, mesmo os que já folgam dois dias. Admissões a partir de 16/12 usam os novos códigos.",
+      "quem": "Todo empregador com empregado CLT. O empregador doméstico tem aviso próprio do eSocial para atualizar todos os contratos.",
+      "acao": "A jornada nova vale desde hoje (16/12). Conferir escalas com cada cliente e enviar o S-2206 de todos os contratos até 15/01/2027. Se o sistema de folha não estiver pronto, admitir com S-2190 e mandar o S-2200 até o dia 15 do mês seguinte.",
+      "prazo": "2027-01-15",
+      "prazo_txt": "S-2206 de todos os contratos com a nova jornada",
+      "nota": 5,
+      "obs": "A jornada nova vale desde 16/12/2026. O prazo de 15/01 é só para informar ao eSocial."
+    },
+    {
+      "id": "mte-13",
+      "data": "2026-12-02",
+      "fonte": "Ministério do Trabalho e Emprego",
+      "tipo": "oficial",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos",
+        "Empregador doméstico"
+      ],
+      "areas": [
+        "Departamento pessoal",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Décimo terceiro salário: saiba quem tem direito, como calcular e quando receber",
+      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber",
+      "resumo": "A segunda parcela do 13º deve ser paga até 20 de dezembro, com desconto de INSS e IR quando aplicáveis. Para quem recebe parte variável, o ajuste final vai até 10 de janeiro.",
+      "quem": "Todo empregador com folha, inclusive o doméstico.",
+      "acao": "O dia 20/12/2026 cai num domingo, e a notícia não diz o que fazer nesse caso. O mais seguro é programar o pagamento até sexta, 18/12, e confirmar que o caixa dos clientes do BPO cobre essa saída.",
+      "prazo": "2026-12-20",
+      "prazo_txt": "2ª parcela do 13º salário",
+      "nota": 5
+    },
+    {
+      "id": "coop-ibs",
+      "data": "2026-12-04",
+      "fonte": "Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Agro e cooperativas",
+        "Saúde",
+        "Transporte",
+        "Financeiro e seguros"
+      ],
+      "areas": [
+        "Fiscal",
+        "Legal e societário"
+      ],
+      "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+      "resumo": "Por decisão judicial, as cooperativas têm até 15/12/2026 para optar pelo regime específico do IBS e da CBS, com efeito em todo o ano de 2027. A opção é feita no Portal de Serviços da Receita, com a relação de associados e a data de admissão de cada um.",
+      "quem": "Sociedades cooperativas de qualquer ramo: agro, crédito, saúde, transporte e outros.",
+      "acao": "O prazo terminou em 15/12. Conferir se cada cliente cooperativa fez a opção; quem não fez fica fora do regime específico em 2027.",
+      "prazo": "2026-12-15",
+      "prazo_txt": "Opção das cooperativas pelo regime específico",
+      "nota": 5,
+      "obs": "A versão 2 do sistema da CBS ainda mostra 30/11, mas o comitê informa que o prazo que vale é 15/12."
+    },
+    {
+      "id": "cgsn-196",
+      "data": "2026-11-24",
+      "fonte": "Simples Nacional (CGSN)",
+      "via": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Simples e MEI",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples e para a transição da reforma",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+      "resumo": "Resolução CGSN 196: valores não recebidos até 31/12/2026, de operações feitas até essa data, entram na apuração de dezembro de 2026. O recebimento depois não gera nova tributação.",
+      "quem": "Empresas do Simples que apuram pelo regime de caixa.",
+      "acao": "Levantar o que cada cliente faturou até 31/12 e ainda não recebeu: esse valor entra no DAS de dezembro, pago em janeiro. Avisar o cliente agora para separar o dinheiro.",
+      "prazo": "2026-12-31",
+      "prazo_txt": "Valores a receber entram na apuração de dezembro",
+      "nota": 5,
+      "carrossel": "Carrossel 2 (regime de caixa)"
+    },
+    {
+      "id": "sen-cbs",
+      "data": "2026-12-11",
+      "fonte": "Senado Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Resolução do Senado 61/2026 fixa a alíquota de referência da CBS para 2027",
+      "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176876",
+      "resumo": "O Senado aprovou em 9/12 e promulgou a alíquota de referência de 10,5% para a CBS em 2027, publicada no DOU de 11/12. Com o redutor de 0,1 ponto para o teste do IBS, a alíquota-padrão efetiva fica em 10,4% em 2027 e 2028.",
+      "quem": "Empresas do Lucro Presumido e do Lucro Real, que trocam PIS e Cofins pela CBS em 2027, e quem compra delas.",
+      "acao": "Usar 10,4% nas simulações de preço e margem de 2027 dos clientes fora do Simples, e revisar contratos de longo prazo com cláusula de tributos.",
+      "nota": 5,
+      "obs": "Notícia lida no Portal Contábeis (10/12); tramitação e promulgação conferidas na página da matéria no Senado."
+    },
+    {
+      "id": "rf-nfse",
+      "data": "2026-12-07",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Serviços",
+        "Saúde",
+        "Construção",
+        "Transporte"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+      "resumo": "Desde 7/12 a NFS-e segue o modelo com IBS e CBS. Nota sem esses dados não é rejeitada, mas já conta como desconformidade sujeita a sanções. A parte do Simples funciona plenamente em janeiro de 2027.",
+      "quem": "Toda empresa que emite NFS-e pelo padrão nacional.",
+      "acao": "Confirmar com cada cliente, ou com o fornecedor do emissor, que as notas já saem com os campos de IBS e CBS.",
+      "nota": 5,
+      "carrossel": "Carrossel 4 (nota fiscal)"
+    },
+    {
+      "id": "rf-atodfe",
+      "data": "2026-12-14",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "resumo": "O Ato Conjunto RFB/CGIBS 12, de 9/12, reúne num só texto as regras dos 18 documentos fiscais eletrônicos do IBS e da CBS, como NF-e, NFC-e, NFS-e e CT-e, e de eventos como cancelamento e confirmação. Para nove documentos, os novos prazos de cancelamento só valem a partir de 1º/01/2028.",
+      "quem": "Todo contribuinte que emite documento fiscal eletrônico, cada um só nas partes que tocam suas operações.",
+      "acao": "Usar o ato como referência única ao revisar a emissão de notas dos clientes para 2027.",
+      "nota": 4
+    },
+    {
+      "id": "ajuste41",
+      "data": "2026-12-11",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Estadual (ICMS)",
+      "segmentos": [
+        "Comércio"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Confaz limita a R$ 200 mil uso de NF-e no lugar da NFC-e com DANFE Simplificado Tipo 2",
+      "link": "https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
+      "resumo": "Segundo o portal, o Ajuste SINIEF 41/2026, publicado no DOU de 10/12, permite emitir NF-e modelo 55 com DANFE Simplificado Tipo 2 no lugar da NFC-e em operações de até R$ 200 mil, desde 10/12. O cancelamento por substituição de nota em contingência vale a partir de 5/05/2027.",
+      "quem": "Varejistas que vendem ao consumidor e querem trocar a NFC-e pela NF-e simplificada.",
+      "acao": "Ler junto com o comunicado da SEFAZ-PB sobre o fim do CFOP 5.929 e orientar os clientes do varejo sobre o novo jeito de emitir.",
+      "nota": 4,
+      "obs": "O site do Confaz não abriu nesta rodada, então o texto do ajuste não foi conferido na fonte oficial."
+    },
+    {
+      "id": "sefaz-refis",
+      "data": "2026-12-11",
+      "data_aprox": true,
+      "fonte": "SEFAZ-PB",
+      "tipo": "oficial",
+      "tema": "Paraíba e João Pessoa",
+      "segmentos": [
+        "Comércio",
+        "Indústria"
+      ],
+      "areas": [
+        "Fiscal",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Refis do ICMS 2026 entra na última semana de adesão, com descontos de até 100%",
+      "link": "https://www.sefaz.pb.gov.br/announcements/18253-refis-do-icms-2026-entra-na-ultima-semana-de-adesao-com-descontos-de-ate-100",
+      "resumo": "Contribuintes do ICMS da Paraíba podem regularizar débitos com desconto de até 100% em multas e juros até sexta, 18/12.",
+      "quem": "Clientes com débito de ICMS na Paraíba.",
+      "acao": "Cruzar a lista de clientes com débito de ICMS e fazer a adesão até 18/12.",
+      "prazo": "2026-12-18",
+      "prazo_txt": "Adesão ao Refis do ICMS da Paraíba",
+      "nota": 4,
+      "obs": "A página não mostra a data de publicação."
+    },
+    {
+      "id": "dou-in2355",
+      "data": "2026-12-11",
+      "fonte": "Diário Oficial da União",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Contábil"
+      ],
+      "titulo": "IN RFB 2.355 cria pedido para usar créditos de PIS e Cofins contra débitos da CBS",
+      "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=612&pagina=1",
+      "resumo": "Edição extra de 11/12. Cria o PUC, para compensar com CBS os créditos de PIS e Cofins não cumulativos existentes em 31/12/2026, depois de transmitida a EFD-Contribuições de dezembro.",
+      "quem": "Empresas do Lucro Real com crédito de PIS e Cofins acumulado.",
+      "acao": "Levantar o saldo de créditos desses clientes no fechamento de dezembro; o pedido só pode ser feito depois da EFD-Contribuições de dezembro.",
+      "nota": 4,
+      "obs": "Em 14/12 a Receita publicou notícia própria confirmando o PUC para saldo válido em 31/12/2026, que cobre todo o saldo de cada trimestre: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs . A notícia não traz prazo final para o pedido."
+    },
+    {
+      "id": "fz-decreto",
+      "data": "2026-12-02",
+      "fonte": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Fazenda e CGIBS aperfeiçoam regulamento da CBS e do IBS para facilitar a implementação da reforma",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria",
+      "resumo": "Decreto 13.194/2026 e resolução do CGIBS criam regras para substituir nota emitida com erro, tratam de valores recebidos antecipadamente, brindes e doações. Não criam tributo.",
+      "quem": "Empresas que emitem nota com erro, recebem antes de entregar ou dão brindes e doações.",
+      "acao": "Considerar o decreto ao montar os procedimentos de 2027, sobretudo para clientes que vendem pacotes ou recebem adiantado.",
+      "nota": 4
+    },
+    {
+      "id": "rf-dere",
+      "data": "2026-12-04",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Financeiro e seguros",
+        "Saúde"
+      ],
+      "areas": [
+        "Fiscal",
+        "Contábil"
+      ],
+      "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+      "resumo": "A DeRE recebe os eventos mensais desde 04/12. Desde 15/12, o retorno do fechamento mensal sai sem totalizadores e com o aviso MS1271, que não indica erro: em 2026 os valores são só informativos, e quem cumpre as obrigações acessórias fica dispensado de recolher IBS e CBS.",
+      "quem": "Instituições financeiras, operadoras de planos de saúde e concursos de prognósticos.",
+      "acao": "Transmitir os eventos de dezembro até 15/01/2027. Não é preciso reenviar o que foi entregue no prazo; o aviso MS1271 no fechamento pode ser ignorado.",
+      "prazo": "2027-01-15",
+      "prazo_txt": "Eventos de dezembro da DeRE",
+      "nota": 3,
+      "obs": "Ajuste do fechamento mensal lido no site do Comitê Gestor do IBS (15/12)."
+    },
+    {
+      "id": "rf-nt-nfe",
+      "data": "2026-12-04",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Comércio",
+        "Indústria",
+        "Agro e cooperativas"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Nota técnica amplia flexibilidade para implementação da reforma tributária",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+      "resumo": "A NT 2025.002 da NF-e ganha mais exceções e tolerância para pequenas diferenças de cálculo, para usar os campos da reforma sem rejeição na transição.",
+      "quem": "Quem emite NF-e de produto.",
+      "acao": "Avisar clientes de comércio e indústria que pequenas diferenças nos campos da reforma passam a ser toleradas na transição.",
+      "nota": 3
+    },
+    {
+      "id": "dirbi",
+      "data": "2026-12-11",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Tributos federais",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Dirbi 2027 inclui 38 novos itens na declaração",
+      "link": "https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
+      "resumo": "Segundo o portal, a IN RFB 2.353/2026, de edição extra do DOU de 7/12, leva a Dirbi de 173 para 211 itens a partir de janeiro de 2027, incluindo incentivos da Sudam e da Sudene e, a partir de janeiro, renúncias de CBS. A declaração de janeiro vence em 20/03/2027.",
+      "quem": "Empresas que usam incentivo, renúncia ou benefício fiscal federal, inclusive Sudene.",
+      "acao": "Mapear os clientes com benefício fiscal, sobretudo os com projeto na Sudene, e revisar os códigos que vão informar em 2027.",
+      "nota": 3,
+      "obs": "O texto oficial da IN 2.353 não foi achado nesta rodada; conferir no DOU antes de usar os detalhes."
+    },
+    {
+      "id": "rf-dividendos",
+      "data": "2026-12-08",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Dividendos e IR",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Contábil",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Receita prorroga consulta pública sobre a tributação das altas rendas e dos lucros e dividendos",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+      "resumo": "A minuta de instrução normativa que regulamenta a Lei 15.270/2025 (IR mínimo das altas rendas e tributação de lucros e dividendos) recebia contribuições até 13/12.",
+      "quem": "Sócios que retiram lucros e pessoas de renda alta.",
+      "acao": "Acompanhar a versão final para orientar a distribuição de lucros e a retenção em 2027.",
+      "nota": 4
+    },
+    {
+      "id": "mte-port2141",
+      "data": "2026-12-04",
+      "fonte": "Ministério do Trabalho e Emprego",
+      "tipo": "oficial",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Transporte",
+        "Serviços",
+        "Indústria"
+      ],
+      "areas": [
+        "Departamento pessoal"
+      ],
+      "titulo": "Governo Federal regulamenta jornada de trabalho e repouso semanal em regimes especiais",
+      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais",
+      "resumo": "A Portaria MTE 2.141, publicada em 3/12, traz regras de jornada e repouso para telefonistas, telemarketing, jornalistas, radialistas, aeroviários, mineiros, artistas e quem passa mais de sete dias fora da base, como motoristas de longa distância. No telemarketing, o limite é de 36 horas semanais de 16/12/2026 a 15/12/2027.",
+      "quem": "Empresas de teleatendimento, transporte de longa distância, mineração, comunicação e espetáculos.",
+      "acao": "Para esses clientes, compensar jornada e repouso passa a depender de acordo ou convenção coletiva, e os repousos devidos e concedidos precisam ficar registrados.",
+      "nota": 4
+    },
+    {
+      "id": "mte-port2184",
+      "data": "2026-12-11",
+      "fonte": "Ministério do Trabalho e Emprego",
+      "tipo": "oficial",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Departamento pessoal"
+      ],
+      "titulo": "Portaria do MTE estende a mais categorias a compensação de folgas",
+      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/portaria-do-mte-estende-a-mais-categorias-a-compensacao-de-folgas",
+      "resumo": "A Portaria MTE 2.184 permite que outras categorias adotem, por acordo ou convenção coletiva, a compensação de folgas quando for inviável dar dois repousos na mesma semana. Há 180 dias, contados da vigência da EC 141, para fechar esses acordos. Avulsos ganham acréscimo de 19,05% no repouso semanal até 15/12/2027.",
+      "quem": "Empresas de operação contínua que não conseguem dar duas folgas na mesma semana.",
+      "acao": "Identificar esses clientes e orientar a negociação com o sindicato dentro dos 180 dias.",
+      "nota": 3
+    },
+    {
+      "id": "paternidade",
+      "data": "2026-12-10",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Departamento pessoal"
+      ],
+      "titulo": "Licença-paternidade terá ampliação gradual a partir de 2027",
+      "link": "https://www.contabeis.com.br/noticias/81679/licenca-paternidade-empresas-devem-se-preparar/",
+      "link_oficial": "https://www.gov.br/previdencia/pt-br/noticias/2026/marco/governo-sanciona-lei-que-amplia-licenca-paternidade-para-20-dias-e-cria-salario-paternidade",
+      "fonte_oficial": "Ministério da Previdência Social",
+      "resumo": "A lei sancionada em 31/03/2026 leva a licença-paternidade de 5 para 10 dias em 2027, 15 em 2028 e 20 em 2029, e cria o salário-paternidade, que pode ser pago pelo INSS ou pela empresa com compensação. O portal informa que o decreto de regulamentação ainda não saiu.",
+      "quem": "Todo empregador com empregados que forem pais a partir de 2027.",
+      "acao": "Ajustar a política interna e a folha dos clientes para 10 dias a partir de janeiro e acompanhar o decreto, que vai dizer como funciona a compensação.",
+      "prazo": "2027-01-01",
+      "prazo_txt": "Licença-paternidade passa a 10 dias",
+      "nota": 4
+    },
+    {
+      "id": "bc-copom",
+      "data": "2026-12-09",
+      "fonte": "Banco Central",
+      "via": "Agência Brasil",
+      "tipo": "oficial",
+      "tema": "Economia e juros",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Financeiro e BPO"
+      ],
+      "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+      "resumo": "Decisão unânime na última reunião do ano. O comitê fala em cenário que pede \"serenidade e cautela\" e não sinaliza o próximo passo.",
+      "quem": "Empresas que dependem de capital de giro ou antecipação de recebíveis.",
+      "acao": "Rever com os clientes do BPO o custo de antecipar recebíveis e de manter dívida cara. Planejar o caixa sai mais barato que o crédito.",
+      "nota": 4
+    },
+    {
+      "id": "ibge-inpc",
+      "data": "2026-12-11",
+      "fonte": "IBGE",
+      "via": "Agência Brasil",
+      "tipo": "oficial",
+      "tema": "Economia e juros",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Departamento pessoal"
+      ],
+      "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
+      "resumo": "O INPC de novembro foi 0,41% e acumula 4,89% em 12 meses. O índice entra no cálculo do salário mínimo, hoje de R$ 1.621, e serve de referência em negociações salariais.",
+      "quem": "Folhas com dissídio ou piso ligado ao salário mínimo.",
+      "acao": "Usar 4,89% como referência nas conversas de reajuste. O novo mínimo de 2027 ainda depende de decreto, que não apareceu nas fontes lidas.",
+      "nota": 4
+    },
+    {
+      "id": "ibge-ipca",
+      "data": "2026-12-11",
+      "fonte": "IBGE",
+      "via": "Agência Brasil",
+      "tipo": "oficial",
+      "tema": "Economia e juros",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Financeiro e BPO",
+        "Contábil"
+      ],
+      "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
+      "resumo": "O IPCA de novembro foi de 0,36% e acumula 4,82% em 12 meses, acima do teto da meta (4,5%) pelo terceiro mês seguido. Alimentação e bebidas subiu 1,70%.",
+      "quem": "Contratos, aluguéis e honorários corrigidos pelo IPCA.",
+      "acao": "Separar os contratos dos clientes, e os próprios honorários, que reajustam pelo IPCA em janeiro, e calcular o novo valor.",
+      "nota": 3
+    },
+    {
+      "id": "bc-focus",
+      "data": "2026-12-14",
+      "fonte": "Banco Central",
+      "via": "Agência Brasil",
+      "tipo": "oficial",
+      "tema": "Economia e juros",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Financeiro e BPO"
+      ],
+      "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
+      "resumo": "No boletim Focus, a projeção do IPCA vai a 5,2% em 2026 e fica em 5,32% em 2027. O mercado vê a Selic em 13% no fim de 2027, PIB de 0,7% em 2027 e dólar a R$ 5,50.",
+      "quem": "Quem faz orçamento e preço para 2027.",
+      "acao": "Usar essas projeções no orçamento de 2027 dos clientes do BPO.",
+      "nota": 3
+    },
+    {
+      "id": "ibge-pib",
+      "data": "2026-12-02",
+      "fonte": "IBGE",
+      "tipo": "oficial",
+      "tema": "Economia e juros",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Financeiro e BPO"
+      ],
+      "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos",
+      "resumo": "O PIB caiu 0,4% frente ao 2º trimestre. Serviços recuaram 0,4%, indústria subiu 1,0% e agropecuária 0,6%. No ano até setembro, a alta é de 1,9%.",
+      "quem": "Sobretudo empresas de serviços, que puxaram a queda.",
+      "acao": "Contexto para conversar com clientes de serviços sobre vendas e caixa no começo de 2027.",
+      "nota": 3
+    },
+    {
+      "id": "senado-pl6155",
+      "data": "2026-12-11",
+      "fonte": "Senado Federal",
+      "tipo": "oficial",
+      "tema": "Legislativo",
+      "segmentos": [
+        "Todos",
+        "Financeiro e seguros"
+      ],
+      "areas": [
+        "Financeiro e BPO",
+        "Fiscal"
+      ],
+      "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
+      "resumo": "PL 6.155/2026 segue para sanção: Cide-Digital de 5%, CSLL de bancos de 20% para 25% a partir de abril de 2027 e IRRF de 5% para pessoa física em LCI, LCA e LIG. Títulos emitidos até 31/12/2026 seguem isentos.",
+      "quem": "Bancos e sócios que aplicam em LCI, LCA e LIG.",
+      "acao": "Se for sancionado, avisar os sócios dos clientes: títulos comprados até 31/12 seguem isentos e os novos terão IR de 5%.",
+      "nota": 3
+    },
+    {
+      "id": "stf-alvara",
+      "data": "2026-12-11",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Legal e societário",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Legal e societário"
+      ],
+      "titulo": "STF confirma dispensa de alvará para negócios de baixo risco; veja atividades",
+      "link": "https://www.contabeis.com.br/noticias/81732/stf-confirma-dispensa-de-alvara-para-atividades-de-baixo-risco/",
+      "link_oficial": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm",
+      "fonte_oficial": "Lei 13.874/2019 (Planalto)",
+      "resumo": "Segundo o portal, o STF julgou em 2/12 a ADI 6.528 e manteve a regra da Lei de Liberdade Econômica: atividade de baixo risco funciona sem alvará prévio. Quem define o risco é o CNAE e a classificação do estado e do município.",
+      "quem": "Empresas abertas ou por abrir com CNAE de baixo risco, de qualquer porte.",
+      "acao": "Na abertura e nas alterações, conferir a classificação de risco do CNAE no município. Bombeiros, vigilância sanitária e licença ambiental podem continuar exigidos.",
+      "nota": 3,
+      "obs": "A decisão não foi conferida na página do STF nesta rodada."
+    },
+    {
+      "id": "sefaz-ufr",
+      "data": "2026-12-14",
+      "data_aprox": true,
+      "fonte": "SEFAZ-PB",
+      "tipo": "oficial",
+      "tema": "Paraíba e João Pessoa",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Valor da UFR-PB de dezembro é atualizado para R$ 74,61",
+      "link": "https://www.sefaz.pb.gov.br/announcements/18208-valor-da-ufr-pb-de-dezembro-e-atualizado-para-r-74-61",
+      "resumo": "A Unidade Fiscal de Referência da Paraíba vale R$ 74,61 em dezembro.",
+      "quem": "Cálculos de multas, taxas e limites estaduais que usam a UFR-PB.",
+      "acao": "Usar o novo valor nos cálculos de dezembro.",
+      "nota": 2,
+      "obs": "A página não mostra a data de publicação; a data é a da leitura."
+    },
+    {
+      "id": "dec13200",
+      "data": "2026-12-11",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Tributos federais",
+      "segmentos": [
+        "Transporte",
+        "Comércio"
+      ],
+      "areas": [
+        "Fiscal",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Decreto prorroga até 31 de dezembro redução de tributos sobre gasolina e etanol",
+      "link": "https://www.contabeis.com.br/noticias/81734/gasolina-e-etanol-seguem-com-tributos-federais-reduzidos/",
+      "link_oficial": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13200.htm",
+      "fonte_oficial": "Presidência da República (Decreto 13.200/2026)",
+      "resumo": "O Decreto 13.200/2026 mantém zeradas as alíquotas de PIS/Pasep, Cofins e Cide sobre a gasolina e de PIS/Pasep e Cofins sobre o etanol hidratado. Segundo o portal, a redução vale de 10 de outubro a 31 de dezembro de 2026, fora a gasolina de aviação.",
+      "quem": "Postos e revendas de combustível, e empresas com frota ou transporte, que sentem o efeito no custo.",
+      "acao": "Conferir o cadastro tributário dos combustíveis nas notas de dezembro e avisar os clientes do setor de que a redução termina em 31/12, salvo nova prorrogação.",
+      "prazo": "2026-12-31",
+      "prazo_txt": "fim da redução na gasolina e no etanol",
+      "nota": 2,
+      "obs": "Datas e valores lidos no Portal Contábeis; o link oficial do decreto foi achado no Planalto, sem conferir o texto inteiro."
+    },
+    {
+      "id": "rf-cancel-simples",
+      "data": "2026-12-15",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Simples e MEI",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Legal e societário"
+      ],
+      "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+      "resumo": "Termina no domingo, 20/12/2026, o prazo para cancelar a opção pelo Simples Nacional em 2027 e a opção pelo regime regular do IBS e da CBS no 1º semestre de 2027 (Simples Híbrido). Os cancelamentos são irretratáveis. Cancelar o Híbrido não tira a empresa do Simples: IBS e CBS voltam para o DAS (Simples Puro).",
+      "quem": "Microempresas e empresas de pequeno porte que fizeram essas opções para 2027.",
+      "acao": "Rever com cada cliente do Simples se mantém as opções feitas; quem quiser manter não faz nada. Para cancelar, usar o Portal do Simples Nacional ou o serviço \"Escolher Regime de Apuração do IBS e da CBS\" no gov.br, de preferência até sexta, 18/12, como a própria Receita recomenda não deixar para o domingo.",
+      "prazo": "2026-12-20",
+      "prazo_txt": "Cancelar opção pelo Simples ou pelo Simples Híbrido em 2027",
+      "nota": 5,
+      "carrossel": "Carrossel 2 (Simples)",
+      "obs": "Prazos da Resolução CGSN 194."
+    },
+    {
+      "id": "rf-cnpj-tecnico",
+      "data": "2026-12-15",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Agro e cooperativas",
+        "Serviços",
+        "Saúde",
+        "Construção"
+      ],
+      "areas": [
+        "Fiscal",
+        "Legal e societário"
+      ],
+      "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico",
+      "resumo": "O CNPJ técnico, ou CNPJ da Pessoa Física, é uma inscrição só cadastral que identifica a pessoa e seus estabelecimentos para IBS e CBS, sem torná-la pessoa jurídica. Vale só para pessoas físicas com certas atividades econômicas previstas em lei, a partir de 1º/01/2027. A página tem o guia \"Preciso de CNPJ?\".",
+      "quem": "Pessoas físicas com atividade econômica nas hipóteses da lei, como clientes de IRPF que atuam por conta própria.",
+      "acao": "Passar o guia \"Preciso de CNPJ?\" aos clientes pessoa física com atividade própria e ver quem precisa da inscrição antes de janeiro.",
+      "prazo": "2027-01-01",
+      "prazo_txt": "Início da obrigatoriedade do CNPJ técnico",
+      "nota": 4,
+      "obs": "A notícia não lista as atividades; conferir no guia da Receita."
+    },
+    {
+      "id": "rf-api-pgdas",
+      "data": "2026-12-15",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Simples e MEI",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
+      "resumo": "A documentação técnica da nova API do PGDAS-D saiu no portal Receita Integra, para os sistemas se ajustarem à reforma. A API funciona a partir de 1º/02/2027, já para as declarações de janeiro de 2027.",
+      "quem": "Escritórios e empresas do Simples que geram o DAS por sistema integrado.",
+      "acao": "Perguntar ao fornecedor do sistema fiscal se a integração com o PGDAS-D estará pronta para a apuração de janeiro de 2027.",
+      "nota": 2
+    },
+    {
+      "id": "stf-6x1",
+      "data": "2026-12-15",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Departamento pessoal",
+        "Legal e societário"
+      ],
+      "titulo": "STF tem 4 votos a 0 para manter fim da escala 6x1 nesta quarta-feira (16) e iniciar transição para 5x2",
+      "link": "https://www.contabeis.com.br/noticias/81797/escala-6x1-stf-tem-4-votos-a-favor-da-transicao-ao-5x2/",
+      "resumo": "No julgamento virtual das ações contra a EC 141/2026, o relator Flávio Dino votou contra suspender ou adiar a nova jornada e foi seguido por três ministros. O voto propõe diretrizes para a transição, entre elas jornada diária padrão de 8h24 salvo outro formato em negociação coletiva.",
+      "quem": "Todo empregador com empregado CLT.",
+      "acao": "Tratar a jornada de 42 horas como valendo desde 16/12 e conferir as escalas dos clientes; acompanhar o resultado final do julgamento para as regras de transição.",
+      "nota": 4,
+      "obs": "Matéria de 15/12, com votação aberta até 23h59 desse dia. O resultado final não foi conferido em fonte oficial nesta leitura."
+    },
+    {
+      "id": "rf-cbs-prazo",
+      "data": "2026-12-16",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, cria regime transitório de pagamento da CBS (jan a mai/2027) e do IBS (abr e mai/2027): valor estimado até o último dia útil do mês seguinte e saldo definitivo até o último dia útil do segundo mês seguinte. De junho a outubro/2027, o saldo de CBS e IBS vai ao dia 15 do segundo mês seguinte. Quem pagar o saldo integral até o último dia útil do mês seguinte fica dispensado do valor estimado. O ato só trata de prazos e pagamento, sem mudar alíquotas nem cálculo.",
+      "quem": "Contribuintes de CBS e IBS nos períodos citados (não vale para a CBS e o IBS na importação de bens materiais).",
+      "acao": "Atualizar o calendário de vencimentos de 2027 dos clientes fora do Simples e definir, caso a caso, entre pagar o saldo cheio no mês seguinte ou recolher o estimado e acertar depois. Vencimento em dia não útil vai para o dia útil anterior.",
+      "prazo_txt": "Regime transitório vale para apurações de jan a out/2027",
+      "nota": 4,
+      "obs": "Notícia datada de 16/12/2026; o texto diz que o ato foi publicado em edição extra do DOU na terça (15/12). Texto do ato no DOU não conferido."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Receita Federal",
+      "tipo": "oficial",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+      "status": "ok",
+      "como": "Lida às 13h55 (pedido): achou o ato de pagamento de CBS/IBS de 16/12."
+    },
+    {
+      "nome": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
+      "status": "ok",
+      "como": "Lida às 13h55: nada novo além do já lançado."
+    },
+    {
+      "nome": "Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "url": "https://www.cgibs.gov.br",
+      "status": "parcial",
+      "como": "Lida às 13h55, mas a página não mostra datas; só a notícia de 16/12 foi lançada."
+    },
+    {
+      "nome": "Simples Nacional (CGSN)",
+      "tipo": "oficial",
+      "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "PGFN",
+      "tipo": "oficial",
+      "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "Ministério do Trabalho e Emprego",
+      "tipo": "oficial",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "eSocial",
+      "tipo": "oficial",
+      "url": "https://www.gov.br/esocial/pt-br/noticias",
+      "status": "ok",
+      "como": "Lida às 13h55: última notícia é de 27/11, já lançada."
+    },
+    {
+      "nome": "Banco Central",
+      "tipo": "oficial",
+      "url": "https://www.bcb.gov.br",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "IBGE",
+      "tipo": "oficial",
+      "url": "https://agenciadenoticias.ibge.gov.br",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "Senado Federal",
+      "tipo": "oficial",
+      "url": "https://www12.senado.leg.br/noticias",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "url": "https://www.camara.leg.br/noticias/ultimas",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "Diário Oficial da União",
+      "tipo": "oficial",
+      "url": "https://www.in.gov.br",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "Confaz",
+      "tipo": "oficial",
+      "url": "https://www.confaz.fazenda.gov.br",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "SEFAZ-PB",
+      "tipo": "oficial",
+      "url": "https://www.sefaz.pb.gov.br",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "Prefeitura de João Pessoa",
+      "tipo": "oficial",
+      "url": "https://www.joaopessoa.pb.gov.br",
+      "status": "fora",
+      "como": "Não relida nesta rodada; o site recusou a leitura em 14/12."
+    },
+    {
+      "nome": "CFC",
+      "tipo": "oficial",
+      "url": "https://cfc.org.br",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "ANS",
+      "tipo": "oficial",
+      "url": "https://www.gov.br/ans/pt-br",
+      "status": "parcial",
+      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+    },
+    {
+      "nome": "Ministério do Empreendedorismo (MEMP)",
+      "tipo": "oficial",
+      "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
+      "status": "fora",
+      "como": "A lista de notícias só carrega com JavaScript."
+    },
+    {
+      "nome": "Portal Contábeis",
+      "tipo": "portal",
+      "url": "https://www.contabeis.com.br",
+      "status": "parcial",
+      "como": "Página inicial lida às 13h55 sem datas; manchetes sobre 6x1/5x2 do dia 16 não lançadas além do item do STF."
+    }
+  ]
 }
