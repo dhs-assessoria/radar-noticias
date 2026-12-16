@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-16T13:55:00-03:00",
+  "atualizado_em": "2026-12-16T17:05:00-03:00",
   "janela": "24/11 a 16/12/2026",
-  "proxima": "17h",
-  "titulo": "Novo prazo de pagamento da CBS e do IBS em 2027 e Simples até domingo",
+  "proxima": "7h",
+  "titulo": "Receitas anteriores no PGDAS-D até 20/12 e 46% das convenções a ajustar",
   "destaques": [
     {
       "id": "esocial-6x1",
@@ -20,9 +20,9 @@
       "porque": "Ato conjunto novo e oficial, afeta todo cliente fora do Simples e dá a escolha entre pagar o saldo cheio ou o estimado."
     },
     {
-      "id": "sen-cbs",
-      "pauta": "CBS de 10,4% em 2027: refaça a conta do seu preço",
-      "porque": "Número oficial e novo, que mexe no preço de toda empresa fora do Simples."
+      "id": "rf-receitas-ant",
+      "pauta": "Simples em 2027: confira as receitas anteriores no PGDAS-D até domingo (20/12)",
+      "porque": "Prazo oficial novo, cai em fim de semana e dados errados mexem na alíquota efetiva."
     },
     {
       "id": "mte-13",
@@ -78,26 +78,6 @@
       "acao": "Conferir com o fornecedor do sistema se o arquivo segue a versão 3.2.5, principalmente C100, C190 e E310, antes da EFD de dezembro.",
       "nota": 3,
       "obs": "Resumo do portal; o PDF oficial do Guia está em link_oficial."
-    },
-    {
-      "id": "cosit231",
-      "data": "2026-12-14",
-      "fonte": "Portal Contábeis",
-      "tipo": "portal",
-      "tema": "Simples e MEI",
-      "segmentos": [
-        "Serviços"
-      ],
-      "areas": [
-        "Fiscal"
-      ],
-      "titulo": "Receita muda regra e exclui recursos culturais da receita bruta do Simples Nacional",
-      "link": "https://www.contabeis.com.br/noticias/81776/receita-exclui-recursos-culturais-da-receita-bruta-do-simples/",
-      "resumo": "Pela Solução de Consulta Cosit 231/2026, publicada em 14/12 segundo o portal, valores de projetos culturais incentivados (Termo de Execução Cultural e Lei Rouanet) usados na execução do projeto não entram na receita bruta do Simples. Receita da exploração econômica da atividade continua entrando.",
-      "quem": "Agentes culturais do Simples que recebem recursos de projetos incentivados.",
-      "acao": "Revisar a receita declarada no PGDAS-D desses clientes e separar os recursos do projeto do que é venda de bens ou serviços.",
-      "nota": 2,
-      "obs": "Texto oficial no DOU não conferido nesta rodada."
     },
     {
       "id": "esocial-s13",
@@ -186,25 +166,6 @@
       "acao": "Acompanhar a promulgação e avisar esses clientes que o IPI segue em janeiro de 2027 para esses produtos.",
       "nota": 3,
       "obs": "Proposta ainda não promulgada; o texto oficial não foi conferido."
-    },
-    {
-      "id": "rf-cashback",
-      "data": "2026-12-14",
-      "fonte": "Receita Federal",
-      "tipo": "oficial",
-      "tema": "Reforma tributária",
-      "segmentos": [
-        "Serviços"
-      ],
-      "areas": [
-        "Fiscal"
-      ],
-      "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
-      "resumo": "A Receita orienta os fornecedores de energia, água, esgoto, gás canalizado e telecomunicações a conceder o cashback da CBS a famílias de baixa renda nas faturas emitidas a partir de 1º/01/2027.",
-      "quem": "Só concessionárias de energia, água, esgoto, gás e telecomunicações.",
-      "acao": "Nada para a maioria dos clientes; serve para explicar o cashback em conversa ou post.",
-      "nota": 2
     },
     {
       "id": "esocial-6x1",
@@ -899,6 +860,49 @@
       "prazo_txt": "Regime transitório vale para apurações de jan a out/2027",
       "nota": 4,
       "obs": "Notícia datada de 16/12/2026; o texto diz que o ato foi publicado em edição extra do DOU na terça (15/12). Texto do ato no DOU não conferido."
+    },
+    {
+      "id": "rf-receitas-ant",
+      "data": "2026-12-16",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Simples e MEI",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Contábil"
+      ],
+      "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
+      "resumo": "Quem passa a recolher pelo Simples em 01/01/2027 deve conferir, corrigir ou complementar receita bruta e folha de salários no módulo \"Receitas Anteriores à Opção\" do PGDAS-D. Até 20/12/2026 vale para dez/2025 a nov/2026; até 20/01/2027, para dez/2026. Sem manifestação, os valores pré-preenchidos entram no cálculo da alíquota efetiva.",
+      "quem": "Empresas que entram no Simples em 2027, que não estiveram enquadradas em 2026, ficaram só parte do ano ou foram desenquadradas do Simei. Dispensadas as abertas em 2026 que ficaram no Simples desde o CNPJ.",
+      "acao": "Levantar os clientes que entram no Simples em 2027 e conferir os dados no PGDAS-D antes de domingo (20/12); como cai em fim de semana, a Receita não diz o que fazer, então vale antecipar para sexta (18/12). Dados errados podem afetar documentos fiscais e gerar diferença a pagar.",
+      "prazo": "2026-12-20",
+      "prazo_txt": "Conferir receitas anteriores à opção (dez/2025 a nov/2026)",
+      "nota": 5,
+      "carrossel": "Carrossel 2 (Simples)"
+    },
+    {
+      "id": "mte-instrumentos",
+      "data": "2026-12-16",
+      "fonte": "Ministério do Trabalho e Emprego",
+      "tipo": "oficial",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Departamento pessoal"
+      ],
+      "titulo": "Levantamento do MTE aponta que maioria dos instrumentos coletivos já está alinhada às novas regras de jornada",
+      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/levantamento-do-mte-aponta-que-maioria-dos-instrumentos-coletivos-ja-esta-alinhada-as-novas-regras-de-jornada",
+      "resumo": "Dos 37.405 acordos e convenções vigentes (dados de 15/12), 17.365 (46,4%) precisam de adequação: jornada acima de 42h, escala com um só repouso semanal, piso fixado para 44h ou hora extra só após 44h. Na transição, a Inspeção do Trabalho terá caráter orientador.",
+      "quem": "Empresas cujo acordo ou convenção coletiva tenha essas cláusulas, em especial indústria e transporte.",
+      "acao": "Conferir a convenção coletiva de cada cliente com empregados e avisar quem tem cláusula de 44h ou escala 6x1 para revisar com o sindicato.",
+      "nota": 3,
+      "obs": "Dados do levantamento do próprio MTE."
     }
   ],
   "fontes": [
@@ -907,14 +911,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 13h55 (pedido): achou o ato de pagamento de CBS/IBS de 16/12."
+      "como": "Lida às 17h05: achou o prazo das receitas anteriores do Simples (16/12)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 13h55: nada novo além do já lançado."
+      "como": "Lida às 17h05: nada novo além do já lançado."
     },
     {
       "nome": "Comitê Gestor do IBS",
@@ -934,15 +938,15 @@
       "nome": "PGFN",
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
-      "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "status": "ok",
+      "como": "Lida às 17h05: nada novo para o filtro (só notícias de 15/12 e 11/12 fora do escopo)."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
-      "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "status": "ok",
+      "como": "Lida às 17h05: achou o levantamento das convenções sobre jornada (16/12)."
     },
     {
       "nome": "eSocial",
