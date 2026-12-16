@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T07:05:00-03:00",
+ "atualizado_em": "2026-12-16T12:25:00-03:00",
  "janela": "24/11 a 15/12/2026",
  "proxima": "17h",
  "titulo": "Cancelar o Simples ou o Híbrido de 2027 só até domingo (20/12)",
@@ -905,99 +905,99 @@
    "nome": "Receita Federal",
    "tipo": "oficial",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
-   "status": "ok",
-   "como": "Lida às 7h: entraram o prazo de 20/12 para cancelar opções do Simples, o CNPJ técnico e a API do PGDAS-D."
+   "status": "parcial",
+   "como": "Leitura direta indisponível às 12h25; busca no gov.br não achou nada novo além de 15/12 (já lançado)."
   },
   {
    "nome": "Ministério da Fazenda",
    "tipo": "oficial",
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "status": "ok",
-   "como": "Lida às 7h: notícias até 14/12 repetem as da Receita; nada novo para clientes."
+   "status": "parcial",
+   "como": "Leitura direta indisponível às 12h25; nada novo achado por busca."
   },
   {
    "nome": "Comitê Gestor do IBS",
    "tipo": "oficial",
    "url": "https://www.cgibs.gov.br",
-   "status": "ok",
-   "como": "Lido às 7h: aviso de 15/12 sobre o fechamento mensal da DeRE atualizado no item da DeRE."
+   "status": "parcial",
+   "como": "Leitura direta indisponível às 12h25; aviso de 15/12 da DeRE já lançado."
   },
   {
    "nome": "Simples Nacional (CGSN)",
    "tipo": "oficial",
    "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
-   "status": "ok",
-   "como": "Prazos da Resolução CGSN 194 lidos na notícia da Receita de 15/12."
+   "status": "parcial",
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "PGFN",
    "tipo": "oficial",
    "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
-   "status": "ok",
-   "como": "Lida às 7h; notícia de 15/12 é sobre fiscalização, nada que mude a rotina dos clientes."
+   "status": "parcial",
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "Ministério do Trabalho e Emprego",
    "tipo": "oficial",
    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
-   "status": "ok",
-   "como": "Lido às 7h: notícias de 14 e 15/12 são institucionais; nada novo para a rotina."
+   "status": "parcial",
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "eSocial",
    "tipo": "oficial",
    "url": "https://www.gov.br/esocial/pt-br/noticias",
-   "status": "ok",
-   "como": "Lido às 7h: última notícia segue a de 27/11 sobre a nova jornada."
+   "status": "parcial",
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "Banco Central",
    "tipo": "oficial",
    "url": "https://www.bcb.gov.br",
    "status": "parcial",
-   "como": "O site só abre com JavaScript. Copom e Focus pela Agência Brasil; não relido nesta rodada."
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "IBGE",
    "tipo": "oficial",
    "url": "https://agenciadenoticias.ibge.gov.br",
    "status": "parcial",
-   "como": "Não relido nesta rodada; itens da leitura anterior."
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "Senado Federal",
    "tipo": "oficial",
    "url": "https://www12.senado.leg.br/noticias",
-   "status": "ok",
-   "como": "Lido às 7h: notícias de 15/12 sobre reciclagem e orçamento não mudam a rotina dos clientes."
+   "status": "parcial",
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "Câmara dos Deputados",
    "tipo": "oficial",
    "url": "https://www.camara.leg.br/noticias/ultimas",
    "status": "parcial",
-   "como": "Não relida nesta rodada; a votação do PL 6.155/2026 foi lida no Portal Contábeis."
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "Diário Oficial da União",
    "tipo": "oficial",
    "url": "https://www.in.gov.br",
    "status": "parcial",
-   "como": "Edição confirmada pelo número do ato; o texto não abre por leitura automática."
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "Confaz",
    "tipo": "oficial",
    "url": "https://www.confaz.fazenda.gov.br",
    "status": "parcial",
-   "como": "Não relido nesta rodada."
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "SEFAZ-PB",
    "tipo": "oficial",
    "url": "https://www.sefaz.pb.gov.br",
    "status": "parcial",
-   "como": "Não relida nesta rodada; avisos mantidos da leitura anterior."
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "Prefeitura de João Pessoa",
@@ -1011,14 +1011,14 @@
    "tipo": "oficial",
    "url": "https://cfc.org.br",
    "status": "parcial",
-   "como": "Não relido nesta rodada."
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "ANS",
    "tipo": "oficial",
    "url": "https://www.gov.br/ans/pt-br",
    "status": "parcial",
-   "como": "Itens da leitura de 12/12; não relida hoje."
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   },
   {
    "nome": "Ministério do Empreendedorismo (MEMP)",
@@ -1031,8 +1031,8 @@
    "nome": "Portal Contábeis",
    "tipo": "portal",
    "url": "https://www.contabeis.com.br",
-   "status": "ok",
-   "como": "Lido às 7h: entrou o julgamento do STF sobre a escala 6x1; a nova versão da ECF (12.2.9) só corrige erros."
+   "status": "parcial",
+   "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
   }
  ]
 }
