@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar DHS: contabilidade e finanças</title>
+<meta name="claude:search" content="Radar de notícias para a equipe de um escritório de contabilidade: o que saiu nas fontes oficiais brasileiras (Receita Federal, Fazenda, Comitê Gestor do IBS, eSocial, Ministério do Trabalho, Banco Central, IBGE, Senado, Diário Oficial, SEFAZ da Paraíba, CFC) e no Portal Contábeis sobre tributos, reforma tributária, folha, Simples e economia. Mostra os prazos que vencem em seguida com contagem regressiva, pautas para conteúdo e uma lista filtrável por segmento de cliente, área do escritório e tema, com quem se afeta e o que fazer. Visual azul-marinho com traço diagonal verde.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6f9,#071226);--card:light-dark(#fff,#0d1d38);--ink:light-dark(#011f4b,#e8eef6);
+--soft:light-dark(#5a6676,#a3b3c6);--line:light-dark(#d8dee6,#1f3355);--green:light-dark(#2f6e57,#9fcbb9);
+--mint:light-dark(#e2f0ea,#12352c);--sand:light-dark(#f6efe0,#3a2f17);--sandink:light-dark(#7a5410,#f0d39a);
+--navy:#011f4b;--navy2:#0c2e62}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+header{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+header svg.diag{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+header .wrap{position:relative}
+.kick{color:#9fcbb9;font-weight:600;font-size:15px;margin:0 0 14px}
+header h1{font-size:clamp(30px,4.4vw,48px);max-width:22ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 28px;color:#c9d6e6;font-size:15px}
+.meta b{color:#fff;font-weight:600}
+.refresh{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:-12px 0 28px}
+.refresh[hidden]{display:none}
+.rbtn{font:600 16px Inter,sans-serif;min-height:44px;padding:10px 20px;border-radius:99px;border:0;background:#449175;color:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.rbtn:hover{background:#347860}
+.rbtn:disabled{background:transparent;border:1.5px solid #9fcbb9;color:#c9d6e6;cursor:default}
+.rbtn:focus-visible{outline:3px solid #9fcbb9;outline-offset:3px}
+.rmsg{color:#c9d6e6;font-size:15px;max-width:60ch}
+.rmsg b{color:#fff;font-weight:600}
+h2.lbl{font-size:20px;color:#fff;margin:0 0 12px}
+.prazos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px}
+.pz{all:unset;box-sizing:border-box;cursor:pointer;background:#fff;color:#011f4b;border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;border-left:6px solid #449175}
+.pz:hover{box-shadow:0 0 0 3px #9fcbb9}
+.pz:focus-visible{outline:3px solid #9fcbb9;outline-offset:2px}
+.pz.u1{border-left-color:#c2410c}.pz.u2{border-left-color:#d9a441}
+.pz .cd{font:700 24px/1 Sora,sans-serif}
+.pz.u1 .cd{color:#b13a0b}
+.pz .dt{font-size:14px;color:#5a6676;font-weight:600}
+.pz .tx{font-size:15px;line-height:1.35}
+.pz .sg{font-size:13px;color:#2f6e57;font-weight:600}
+.pzmore{color:#c9d6e6;font-size:14px;margin:10px 0 0}
+main section{margin-bottom:clamp(36px,5vw,64px)}
+h2.sec{font-size:clamp(26px,3vw,34px);margin-bottom:8px}
+.lead{color:var(--soft);margin:0 0 18px;max-width:70ch}
+.pautas{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px}
+.pauta{flex:0 0 min(310px,82vw);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.pauta h3{font-size:20px}
+.pauta p{margin:0;font-size:15px;color:var(--soft)}
+.pauta .foot{margin-top:auto;display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:12px}
+.pauta .foot a{color:var(--green);font-weight:600}
+.nav{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.nav button{background:var(--card);border:1.5px solid var(--line);color:var(--ink);border-radius:99px;width:44px;height:44px;font-size:18px;cursor:pointer}
+.dots{display:inline-flex;gap:4px;align-items:center}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.dots i.on{background:#449175}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--mint);color:var(--green)}
+.tag.portal{background:var(--sand);color:var(--sandink)}
+.tag.seg{background:transparent;border:1px solid var(--line);color:var(--soft);font-weight:500}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:8px}
+.ctl input[type=search],.ctl select{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+.ctl input[type=search]{flex:1 1 260px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+.chip{font:inherit;font-size:15px;min-height:40px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip small{opacity:.7;margin-left:4px}
+label.chk{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
+label.chk input{width:20px;height:20px;accent-color:#449175}
+:focus-visible{outline:3px solid #449175;outline-offset:2px}
+.count{color:var(--soft);font-size:15px;margin:8px 0 0;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.count button{font:inherit;font-size:15px;background:none;border:0;color:var(--green);text-decoration:underline;cursor:pointer;padding:6px 0}
+.feed{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:6px 22px;padding:22px 0;border-bottom:1px solid var(--line)}
+.row:target,.row.flash{background:var(--mint);margin-inline:-12px;padding-inline:12px;border-radius:12px}
+.day{font-family:Sora,sans-serif;font-size:30px;font-weight:700;line-height:1}
+.day small{display:block;font:500 14px Inter,sans-serif;color:var(--soft);margin-top:4px}
+.src{font-size:14px;color:var(--soft);margin-bottom:6px;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.src b{color:var(--green);font-weight:600}
+.row h3{font-size:19px;margin-bottom:6px}
+.row h3 a{text-decoration:none}.row h3 a:hover{text-decoration:underline}
+.row p{margin:0 0 10px;max-width:72ch}
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px;max-width:900px}
+.qa div{background:var(--mint);border-radius:10px;padding:10px 14px;font-size:15px}
+.qa b{display:block;color:var(--green);font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.ext{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:10px;font-size:14px}
+.pzb{font-weight:600;padding:3px 10px;border-radius:99px;background:var(--sand);color:var(--sandink)}
+.pzb.u1{background:#c2410c;color:#fff}
+.ext a{color:var(--green);font-weight:600}
+.obs{font-size:14px;color:var(--soft);margin-top:8px;max-width:72ch}
+.segs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.score{text-align:right;font-size:13px;color:var(--soft)}
+.empty{padding:40px 0;color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 40px}
+.fonte{display:grid;grid-template-columns:14px minmax(0,1fr);gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.fonte i{width:12px;height:12px;border-radius:50%;margin-top:6px}
+.fonte i.ok{background:#449175}.fonte i.parcial{background:#d9a441}.fonte i.fora{background:#b8c2ce}
+.fonte span{grid-column:2;color:var(--soft)}
+footer{background:var(--navy);color:#c9d6e6;font-size:15px}
+footer h2{color:#fff;font-size:24px;margin-bottom:12px}
+footer p{max-width:72ch;margin:0 0 10px}
+@media(max-width:600px){.row{grid-template-columns:48px minmax(0,1fr)}.score{grid-column:2;text-align:left}.day{font-size:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band">
+<svg class="diag" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><path d="M760 640 L1240 -40" stroke="#449175" stroke-width="70" opacity=".55"/><path d="M880 640 L1300 40" stroke="#0c2e62" stroke-width="140"/></svg>
+<div class="wrap">
+<p class="kick">Radar de fontes oficiais · DHS Contabilidade</p>
+<h1 id="ttl">Radar da semana</h1>
+<div class="meta" id="meta"></div>
+<div class="refresh" id="refresh" hidden><button class="rbtn" id="rbtn" type="button"><span aria-hidden="true">↻</span> <span id="rlbl">Pedir atualização das notícias</span></button><span class="rmsg" id="rmsg" aria-live="polite"></span></div>
+<h2 class="lbl">Prazos que vêm aí</h2>
+<div class="prazos" id="prazos"></div>
+<p class="pzmore" id="pzmore"></p>
+</div>
+</header>
+
+<main class="band">
+<div class="wrap">
+<section>
+<h2 class="sec">Pautas para conteúdo</h2>
+<p class="lead">As notícias que mais rendem post ou conversa com cliente nesta rodada.</p>
+<div class="pautas" id="pautas" tabindex="0" aria-label="Pautas para conteúdo"></div>
+<div class="nav"><button id="prev" aria-label="Pauta anterior">←</button><button id="next" aria-label="Próxima pauta">→</button></div>
+</section>
+
+<section id="lista">
+<h2 class="sec">Tudo o que saiu nas fontes</h2>
+<p class="lead">Escolha o segmento do cliente para ver só o que pesa para ele. Notícias que valem para todos aparecem em qualquer segmento.</p>
+<div class="chips" id="segs" aria-label="Segmento do cliente"></div>
+<div class="ctl">
+<input type="search" id="q" placeholder="Buscar por palavra, como eSocial, CBS ou cooperativa" aria-label="Buscar">
+<select id="area" aria-label="Área do escritório"></select>
+<select id="tema" aria-label="Tema"></select>
+<select id="ordem" aria-label="Ordem"><option value="data">Mais recentes primeiro</option><option value="nota">Mais relevantes primeiro</option><option value="prazo">Prazo mais próximo primeiro</option></select>
+<label class="chk"><input type="checkbox" id="forte"> Só nota 4 ou 5</label>
+</div>
+<div class="count" id="count"></div>
+<ul class="feed" id="feed"></ul>
+</section>
+</div>
+</main>
+
+<section class="band" style="background:var(--card)">
+<div class="wrap two">
+<div>
+<h2 class="sec">Fontes monitoradas</h2>
+<p class="lead">Só entra o que foi lido na própria fonte. Notícia de portal especializado leva a marca "Portal especializado" e, quando trata de uma norma, o link do ato na fonte oficial. Resumo, "quem se afeta", "o que fazer" e nota são leitura da DHS.</p>
+<div id="fontes"></div>
+</div>
+<div>
+<h2 class="sec">Como ler a nota</h2>
+<div id="legenda"></div>
+</div>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap">
+<h2>Atualização às 7h e às 17h</h2>
+<p>Duas vezes por dia, no horário de João Pessoa, as fontes são lidas de novo, as notícias novas entram com resumo e nota, e os prazos e pautas são revistos. A contagem dos prazos é feita na hora em que você abre a página. Fora desses horários, o botão "Pedir atualização das notícias" agenda uma leitura extra, que começa na próxima conferência de pedidos (aos 52 minutos de cada hora, das 6h52 às 18h52).</p>
+<p id="upd"></p>
+</div>
+</footer>
+
+<script id="data" type="application/json">/*__DATA__*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const SEM=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const fmt=s=>{const d=parse(s);return d.getDate()+' '+MES[d.getMonth()]};
+const today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Fortaleza'});
+const diff=s=>Math.round((parse(s)-parse(today))/864e5);
+const cd=s=>{const n=diff(s);return n<0?'Já passou':n===0?'Hoje':n===1?'Amanhã':'Faltam '+n+' dias'};
+const urg=s=>{const n=diff(s);return n<=1?'u1':n<=7?'u2':''};
+const dots=n=>'<span class="dots" aria-label="Relevância '+n+' de 5">'+[1,2,3,4,5].map(i=>'<i class="'+(i<=n?'on':'')+'"></i>').join('')+'</span>';
+const byId=Object.fromEntries(D.itens.map(i=>[i.id,i]));
+const segTxt=i=>i.segmentos.includes('Todos')?'Todos os segmentos'+(i.segmentos.length>1?' · '+i.segmentos.filter(s=>s!=='Todos').join(', '):''):i.segmentos.join(', ');
+const up=new Date(D.atualizado_em);
+const upTxt=up.toLocaleString('pt-BR',{timeZone:'America/Fortaleza',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}).replace(', ',' às ');
+const nf=new Set(D.itens.map(i=>i.fonte)).size;
+
+$('ttl').textContent=D.titulo;
+$('meta').innerHTML='<span>Atualizado em <b>'+esc(upTxt)+'</b> (horário de João Pessoa)</span><span><b>'+D.itens.length+'</b> notícias de <b>'+nf+'</b> fontes</span><span>Publicadas de '+esc(D.janela)+'</span><span>Próxima leitura às '+esc(D.proxima)+'</span>';
+$('upd').textContent='Última leitura: '+upTxt+'. Próxima: '+D.proxima+'.';
+
+/* prazos */
+const PZ=D.itens.filter(i=>i.prazo&&diff(i.prazo)>=0).sort((a,b)=>a.prazo.localeCompare(b.prazo)||b.nota-a.nota);
+const SHOW=8;
+$('prazos').innerHTML=PZ.length?PZ.slice(0,SHOW).map(i=>{const d=parse(i.prazo);return '<button class="pz '+urg(i.prazo)+'" data-id="'+esc(i.id)+'"><span class="cd">'+cd(i.prazo)+'</span><span class="dt">'+SEM[d.getDay()]+', '+fmt(i.prazo)+(d.getFullYear()!==parse(today).getFullYear()?' de '+d.getFullYear():'')+'</span><span class="tx">'+esc(i.prazo_txt)+'</span><span class="sg">'+esc(segTxt(i))+'</span></button>'}).join(''):'<p style="color:#c9d6e6;margin:0">Nenhum prazo em aberto nas notícias desta rodada.</p>';
+$('pzmore').textContent=PZ.length>SHOW?'Mais '+(PZ.length-SHOW)+' prazos na lista, em "Prazo mais próximo primeiro".':'Toque num prazo para ver a notícia completa.';
+$('prazos').addEventListener('click',e=>{const b=e.target.closest('.pz');if(!b)return;st={...st,seg:'',area:'',tema:'',forte:false,q:''};$('q').value='';sync();save();draw();const el=document.getElementById('i-'+b.dataset.id);if(el){el.scrollIntoView({block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),2400);const a=el.querySelector('h3 a');if(a)a.focus({preventScroll:true})}});
+
+/* pautas */
+$('pautas').innerHTML=D.destaques.map(p=>{const i=byId[p.id];if(!i)return'';return '<article class="pauta"><div class="top">'+dots(i.nota)+(i.carrossel?'<span class="tag">Já tem: '+esc(i.carrossel)+'</span>':'<span class="tag">Pauta nova</span>')+'</div><h3>'+esc(p.pauta)+'</h3><p>'+esc(p.porque)+'</p><div class="foot"><span>'+esc(i.fonte)+' · '+esc(fmt(i.data))+'</span><a href="'+esc(i.link)+'" target="_blank" rel="noopener">Ler na fonte</a></div></article>'}).join('');
+const sc=$('pautas');
+const step=d=>{const c=sc.querySelector('.pauta');sc.scrollBy({left:d*((c?c.offsetWidth:300)+16),behavior:'smooth'})};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+sc.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+/* lista */
+const SEGS=['Comércio','Indústria','Serviços','Saúde','Agro e cooperativas','Construção','Transporte','Financeiro e seguros','Empregador doméstico'];
+const AREAS=[...new Set(D.itens.flatMap(i=>i.areas))].sort((a,b)=>a.localeCompare(b,'pt'));
+const TEMAS=[...new Set(D.itens.map(i=>i.tema))].sort((a,b)=>a.localeCompare(b,'pt'));
+let st={seg:'',area:'',tema:'',q:'',forte:false,ordem:'data'};
+try{Object.assign(st,JSON.parse(localStorage.getItem('radar-dhs')||'{}'));st.q=''}catch(e){}
+const save=()=>{try{localStorage.setItem('radar-dhs',JSON.stringify(st))}catch(e){}};
+if(!SEGS.includes(st.seg))st.seg='';if(!AREAS.includes(st.area))st.area='';if(!TEMAS.includes(st.tema))st.tema='';
+$('area').innerHTML='<option value="">Todas as áreas</option>'+AREAS.map(a=>'<option>'+esc(a)+'</option>').join('');
+$('tema').innerHTML='<option value="">Todos os temas</option>'+TEMAS.map(t=>'<option>'+esc(t)+'</option>').join('');
+const sync=()=>{$('area').value=st.area;$('tema').value=st.tema;$('ordem').value=st.ordem;$('forte').checked=st.forte};
+sync();
+const segOk=(i,s)=>!s||i.segmentos.includes('Todos')||i.segmentos.includes(s);
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+function chips(){const n=s=>D.itens.filter(i=>segOk(i,s)).length;
+$('segs').innerHTML=['',...SEGS].map(s=>'<button class="chip" data-s="'+esc(s)+'" aria-pressed="'+(st.seg===s)+'">'+esc(s||'Todos os segmentos')+'<small>'+n(s)+'</small></button>').join('')}
+function draw(){
+ chips();
+ const q=norm(st.q);
+ let L=D.itens.filter(i=>segOk(i,st.seg)&&(!st.area||i.areas.includes(st.area))&&(!st.tema||i.tema===st.tema)&&(!st.forte||i.nota>=4)&&(!q||norm([i.titulo,i.resumo,i.quem,i.acao,i.fonte,i.tema,i.obs||'',i.segmentos.join(' '),i.areas.join(' ')].join(' ')).includes(q)));
+ const pk=i=>i.prazo&&diff(i.prazo)>=0?i.prazo:'9999';
+ L.sort(st.ordem==='nota'?(a,b)=>b.nota-a.nota||b.data.localeCompare(a.data):st.ordem==='prazo'?(a,b)=>pk(a).localeCompare(pk(b))||b.nota-a.nota:(a,b)=>b.data.localeCompare(a.data)||b.nota-a.nota);
+ const filt=st.seg||st.area||st.tema||st.forte||st.q;
+ $('count').innerHTML='<span>'+L.length+(L.length===1?' notícia':' notícias')+'</span>'+(filt?'<button id="clr">Limpar filtros</button>':'');
+ if(filt)$('clr').onclick=()=>{st={...st,seg:'',area:'',tema:'',forte:false,q:''};$('q').value='';sync();save();draw()};
+ $('feed').innerHTML=L.length?L.map(i=>{const d=parse(i.data);const pz=i.prazo&&diff(i.prazo)>=0;
+ return '<li class="row" id="i-'+esc(i.id)+'"><div class="day">'+d.getDate()+'<small>'+MES[d.getMonth()]+(i.data_aprox?' (aprox.)':'')+'</small></div><div>'
+ +'<div class="src"><b>'+esc(i.fonte)+'</b>'+(i.via?'<span>via '+esc(i.via)+'</span>':'')+'<span>· '+esc(i.tema)+'</span>'+(i.tipo==='portal'?'<span class="tag portal">Portal especializado</span>':'<span class="tag">Oficial</span>')+(i.carrossel?'<span class="tag">Já tem: '+esc(i.carrossel)+'</span>':'')+'</div>'
+ +'<h3><a href="'+esc(i.link)+'" target="_blank" rel="noopener">'+esc(i.titulo)+'</a></h3><p>'+esc(i.resumo)+'</p>'
+ +'<div class="qa"><div><b>Quem se afeta</b>'+esc(i.quem)+'</div><div><b>O que fazer</b>'+esc(i.acao)+'</div></div>'
+ +((pz||i.link_oficial)?'<div class="ext">'+(pz?'<span class="pzb '+urg(i.prazo)+'">'+cd(i.prazo)+' · '+SEM[parse(i.prazo).getDay()]+', '+fmt(i.prazo)+(i.prazo_txt?': '+esc(i.prazo_txt):'')+'</span>':'')+(i.link_oficial?'<a href="'+esc(i.link_oficial)+'" target="_blank" rel="noopener">Ato na fonte oficial'+(i.fonte_oficial?' ('+esc(i.fonte_oficial)+')':'')+'</a>':'')+'</div>':'')
+ +(i.obs?'<div class="obs">'+esc(i.obs)+'</div>':'')
+ +'<div class="segs">'+i.segmentos.map(s=>'<span class="tag seg">'+esc(s==='Todos'?'Todos os segmentos':s)+'</span>').join('')+i.areas.map(a=>'<span class="tag seg">'+esc(a)+'</span>').join('')+'</div>'
+ +'</div><div class="score">'+dots(i.nota)+'<div>nota '+i.nota+'</div></div></li>'}).join(''):'<li class="empty">Nada com esses filtros. Tente outro segmento ou limpe a busca.</li>';
+}
+$('segs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st.seg=b.dataset.s;save();draw()});
+$('area').onchange=e=>{st.area=e.target.value;save();draw()};
+$('tema').onchange=e=>{st.tema=e.target.value;save();draw()};
+$('ordem').onchange=e=>{st.ordem=e.target.value;save();draw()};
+$('forte').onchange=e=>{st.forte=e.target.checked;save();draw()};
+$('q').oninput=e=>{st.q=e.target.value;draw()};
+draw();
+
+const SL={ok:'Lida',parcial:'Lida em parte',fora:'Não lida nesta rodada'};
+$('fontes').innerHTML=D.fontes.map(f=>'<div class="fonte"><i class="'+esc(f.status)+'" title="'+esc(SL[f.status]||'')+'"></i><div><a href="'+esc(f.url)+'" target="_blank" rel="noopener"><b>'+esc(f.nome)+'</b></a> · '+esc(SL[f.status]||'')+(f.tipo==='portal'?' · <span class="tag portal">Portal especializado</span>':'')+'</div><span>'+esc(f.como)+'</span></div>').join('');
+const LG=[[5,'Age já: afeta muitos clientes e tem prazo ou dinheiro envolvido.'],[4,'Importante, mas sem urgência imediata.'],[3,'Contexto útil para um segmento ou para a conversa com o cliente.'],[2,'Vale acompanhar; ainda não muda a rotina.'],[1,'Só para casos específicos.']];
+$('legenda').innerHTML=LG.map(([n,t])=>'<div class="fonte" style="grid-template-columns:70px minmax(0,1fr)"><div>'+dots(n)+'</div><div>'+esc(t)+'</div></div>').join('');
+
+/* botão de pedir atualização: grava um pedido; a rotina das HH:52 (6h52 a 18h52) lê as fontes e publica */
+(async()=>{
+ const box=$('refresh'),btn=$('rbtn'),lbl=$('rlbl'),msg=$('rmsg');
+ let db=null;try{db=await claude.use('db')}catch(e){}
+ if(!db)return;
+ const ref=db.doc('atualizacao/pedido');
+ const hm=d=>d.toLocaleTimeString('pt-BR',{timeZone:'America/Fortaleza',hour:'2-digit',minute:'2-digit'}).replace(':','h');
+ const nextRun=from=>{const f=new Date(from.getTime()-3*36e5);let h=f.getUTCHours(),m=f.getUTCMinutes(),add=0;
+  if(h<6){add=(6-h)*60+(52-m)}else if(h<18||(h===18&&m<52)){add=m<52?52-m:60-m+52}else{add=(24-h+6)*60+(52-m)}
+  return new Date(from.getTime()+add*6e4)};
+ const dayTxt=d=>{const a=d.toLocaleDateString('en-CA',{timeZone:'America/Fortaleza'});return a===today?'':' de amanhã'};
+ const upd=D.atualizado_em?new Date(D.atualizado_em):new Date(0);
+ let busy=false,cur=null;
+ const show=()=>{
+  if(busy)return;
+  const p=cur&&cur.pedido_em?new Date(cur.pedido_em):null;
+  const fresh=p&&p>upd&&(Date.now()-p.getTime())<3*36e5;
+  if(cur&&cur.estado==='lendo'&&fresh){btn.disabled=true;lbl.textContent='Lendo as fontes';msg.innerHTML='As fontes estão sendo lidas agora. A página se atualiza sozinha quando a lista nova for publicada.';return}
+  if(cur&&cur.estado==='pedido'&&fresh){const r=nextRun(p);btn.disabled=true;lbl.textContent='Atualização pedida';msg.innerHTML='Pedido feito às <b>'+esc(hm(p))+'</b>. A leitura começa às <b>'+esc(hm(r))+esc(dayTxt(r))+'</b> e a lista nova aparece uns 15 minutos depois.';return}
+  btn.disabled=false;lbl.textContent='Pedir atualização das notícias';
+  msg.textContent=p&&cur.estado==='pedido'&&!fresh&&p>upd?'O pedido das '+hm(p)+' ainda não foi atendido. Você pode pedir de novo.':'Quer ver se saiu algo novo? Peça uma leitura das fontes fora dos horários fixos.';
+ };
+ box.hidden=false;show();
+ try{ref.onSnapshot(s=>{cur=s.exists?s.data():null;show()},()=>{})}catch(e){}
+ btn.onclick=async()=>{
+  if(btn.disabled)return;busy=true;btn.disabled=true;lbl.textContent='Registrando...';
+  const now=new Date();
+  try{await ref.set({estado:'pedido',pedido_em:now.toISOString()});busy=false;cur={estado:'pedido',pedido_em:now.toISOString()};show()}
+  catch(e){busy=false;btn.disabled=false;lbl.textContent='Pedir atualização das notícias';
+   const c=String(e&&(e.code||e.message)||'');
+   msg.textContent=/grant|writer|perm|denied|auth|forbid|not.?found|40[34]/i.test(c)?'Seu acesso a este painel é só de leitura, então o pedido não foi registrado. Peça ao responsável pelo painel acesso para colaborar.':'Não deu para registrar o pedido agora. Tente de novo em alguns instantes.'}
+ };
+})();
+if(location.hash.startsWith('#i-')){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
+}
+</script>
+</body>
+</html>
