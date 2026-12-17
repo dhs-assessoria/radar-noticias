@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-17T06:52:00-03:00",
-  "janela": "24/11 a 16/12/2026",
-  "proxima": "17h",
-  "titulo": "STF rejeita adiar a jornada 5x2; regras valem desde 16/12",
+  "atualizado_em": "2026-12-17T16:52:00-03:00",
+  "janela": "24/11 a 17/12/2026",
+  "proxima": "7h",
+  "titulo": "Portal RTC fora do ar até 31/12; Senado aprova Desenrola 3.0 e PLP do produtor rural",
   "destaques": [
     {
       "id": "esocial-6x1",
@@ -212,32 +212,6 @@
       "prazo": "2026-12-20",
       "prazo_txt": "2ª parcela do 13º salário",
       "nota": 5
-    },
-    {
-      "id": "coop-ibs",
-      "data": "2026-12-04",
-      "fonte": "Comitê Gestor do IBS",
-      "tipo": "oficial",
-      "tema": "Reforma tributária",
-      "segmentos": [
-        "Agro e cooperativas",
-        "Saúde",
-        "Transporte",
-        "Financeiro e seguros"
-      ],
-      "areas": [
-        "Fiscal",
-        "Legal e societário"
-      ],
-      "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-      "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-      "resumo": "Por decisão judicial, as cooperativas têm até 15/12/2026 para optar pelo regime específico do IBS e da CBS, com efeito em todo o ano de 2027. A opção é feita no Portal de Serviços da Receita, com a relação de associados e a data de admissão de cada um.",
-      "quem": "Sociedades cooperativas de qualquer ramo: agro, crédito, saúde, transporte e outros.",
-      "acao": "O prazo terminou em 15/12. Conferir se cada cliente cooperativa fez a opção; quem não fez fica fora do regime específico em 2027.",
-      "prazo": "2026-12-15",
-      "prazo_txt": "Opção das cooperativas pelo regime específico",
-      "nota": 5,
-      "obs": "A versão 2 do sistema da CBS ainda mostra 30/11, mas o comitê informa que o prazo que vale é 15/12."
     },
     {
       "id": "cgsn-196",
@@ -703,27 +677,6 @@
       "obs": "A decisão não foi conferida na página do STF nesta rodada."
     },
     {
-      "id": "sefaz-ufr",
-      "data": "2026-12-14",
-      "data_aprox": true,
-      "fonte": "SEFAZ-PB",
-      "tipo": "oficial",
-      "tema": "Paraíba e João Pessoa",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Fiscal"
-      ],
-      "titulo": "Valor da UFR-PB de dezembro é atualizado para R$ 74,61",
-      "link": "https://www.sefaz.pb.gov.br/announcements/18208-valor-da-ufr-pb-de-dezembro-e-atualizado-para-r-74-61",
-      "resumo": "A Unidade Fiscal de Referência da Paraíba vale R$ 74,61 em dezembro.",
-      "quem": "Cálculos de multas, taxas e limites estaduais que usam a UFR-PB.",
-      "acao": "Usar o novo valor nos cálculos de dezembro.",
-      "nota": 2,
-      "obs": "A página não mostra a data de publicação; a data é a da leitura."
-    },
-    {
       "id": "dec13200",
       "data": "2026-12-11",
       "fonte": "Portal Contábeis",
@@ -798,25 +751,6 @@
       "prazo_txt": "Início da obrigatoriedade do CNPJ técnico",
       "nota": 4,
       "obs": "A notícia não lista as atividades; conferir no guia da Receita."
-    },
-    {
-      "id": "rf-api-pgdas",
-      "data": "2026-12-15",
-      "fonte": "Receita Federal",
-      "tipo": "oficial",
-      "tema": "Simples e MEI",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Fiscal"
-      ],
-      "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
-      "resumo": "A documentação técnica da nova API do PGDAS-D saiu no portal Receita Integra, para os sistemas se ajustarem à reforma. A API funciona a partir de 1º/02/2027, já para as declarações de janeiro de 2027.",
-      "quem": "Escritórios e empresas do Simples que geram o DAS por sistema integrado.",
-      "acao": "Perguntar ao fornecedor do sistema fiscal se a integração com o PGDAS-D estará pronta para a apuração de janeiro de 2027.",
-      "nota": 2
     },
     {
       "id": "stf-6x1",
@@ -903,6 +837,72 @@
       "acao": "Conferir a convenção coletiva de cada cliente com empregados e avisar quem tem cláusula de 44h ou escala 6x1 para revisar com o sindicato.",
       "nota": 3,
       "obs": "Dados do levantamento do próprio MTE."
+    },
+    {
+      "id": "rf-portal-rtc",
+      "data": "2026-12-16",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
+      "resumo": "O Portal Tributação sobre o Consumo (RTC) fica fora do ar até 31/12/2026, por causa da preparação dos sistemas para a reforma. O sistema de opção pelo Regime Regular do IBS e da CBS continua disponível para cancelar opções já feitas e consultar o histórico de solicitações.",
+      "quem": "Empresas do Simples e demais contribuintes que usam o portal RTC ou fizeram a opção pelo regime regular de IBS/CBS.",
+      "acao": "Não deixar para a última hora consultas ou cancelamentos de opção: o acesso é pelo Portal do Simples Nacional (card Opção pelo Regime Regular de IBS e CBS) ou pelo Portal de Serviços da Receita.",
+      "prazo": "2026-12-31",
+      "prazo_txt": "Portal RTC indisponível até esta data",
+      "nota": 3,
+      "obs": "A notícia não traz prazos de cancelamento da opção; diz que seguem os prazos legais de cada situação."
+    },
+    {
+      "id": "sen-desenrola",
+      "data": "2026-12-16",
+      "fonte": "Senado Federal",
+      "tipo": "oficial",
+      "tema": "Dívidas e negociação",
+      "segmentos": [
+        "Todos",
+        "Comércio",
+        "Serviços"
+      ],
+      "areas": [
+        "Financeiro e BPO"
+      ],
+      "titulo": "Desenrola 3.0 é aprovado e inclui MEIs na renegociação de dívidas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/desenrola-3-0-e-aprovado-com-inclusao-de-meis-na-renegociacao-de-dividas",
+      "resumo": "O Senado aprovou em 16/12 a MP 1.393/2026 (Desenrola Brasil 3.0): a União poderá destinar até R$ 15 bilhões à compra de dívidas em atraso de pessoas físicas e MEIs, em regra de até R$ 10 mil, em atraso entre 720 e 1.645 dias em 25/09/2026. O texto volta à Câmara, porque o Senado retirou dispositivos sobre penalidades no mercado de combustíveis.",
+      "quem": "Pessoas físicas e MEIs com dívidas antigas em atraso; credores (bancos, comércio e prestadores).",
+      "acao": "Avisar clientes MEI e sócios com dívidas antigas que o programa ainda depende de nova votação na Câmara e de sanção; as condições do parcelamento serão definidas pelo CMN.",
+      "nota": 3,
+      "obs": "Ainda não é lei: a matéria volta à Câmara; a notícia não informa data de sanção. Programa valeria até 30/06/2028."
+    },
+    {
+      "id": "sen-plp342",
+      "data": "2026-12-17",
+      "fonte": "Senado Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Agro e cooperativas",
+        "Comércio",
+        "Indústria"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+      "resumo": "O Senado aprovou na quarta (16/12), por 48 votos a 8, o PLP 342/2026, que permite ao produtor rural adiar o IBS e a CBS na venda de produtos in natura para empresas. O comprador recolhe o imposto na etapa seguinte, o vendedor mantém os créditos, e a opção é feita em cada operação e indicada na nota fiscal. O projeto segue para a Câmara.",
+      "quem": "Produtores rurais, empresas compradoras de produtos in natura e cooperativas agrícolas.",
+      "acao": "Acompanhar a tramitação na Câmara; por ora, nada muda nas regras vigentes. Conversar com clientes do agro sobre o impacto no caixa e no fluxo de créditos.",
+      "nota": 3,
+      "obs": "Projeto em tramitação, ainda não é lei."
     }
   ],
   "fontes": [
@@ -911,21 +911,21 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além do já lançado (últimas notícias são de 16/12)."
+      "como": "Lida às 16h52: itens de 16/12 lançados; as de 17/12 são aduana, transações de grandes grupos, DeCripto (só prestadores de cripto) e aviso de pauta."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além do já lançado (últimas notícias são de 16/12)."
+      "como": "Lida às 16h52: nada novo além do já lançado (17/12 sem tema de clientes)."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
       "status": "parcial",
-      "como": "Lida às 6h52, mas a página não mostra datas; nada novo além do já lançado."
+      "como": "Lida às 16h52, mas a página não mostra datas; nada novo além do já lançado."
     },
     {
       "nome": "Simples Nacional (CGSN)",
@@ -939,14 +939,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além do já lançado (últimas notícias são de 16/12)."
+      "como": "Lida às 16h52: nada novo além do já lançado (última notícia é de 16/12)."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além do já lançado (últimas notícias são de 16/12)."
+      "como": "Lida às 16h52: nada novo além do já lançado (17/12 só trata do Conselho Curador do FGTS)."
     },
     {
       "nome": "eSocial",
@@ -967,21 +967,21 @@
       "tipo": "oficial",
       "url": "https://agenciadenoticias.ibge.gov.br",
       "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "como": "Não aberta às 16h52 (acesso negado); itens anteriores mantidos."
     },
     {
       "nome": "Senado Federal",
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
-      "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "status": "ok",
+      "como": "Lida às 16h52: lançados o Desenrola 3.0 e o PLP 342/2026."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
       "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "como": "Lida às 16h52 só na primeira página (17/12); nada de tributos."
     },
     {
       "nome": "Diário Oficial da União",
