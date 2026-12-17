@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T17:05:00-03:00",
+  "atualizado_em": "2026-12-17T06:52:00-03:00",
   "janela": "24/11 a 16/12/2026",
-  "proxima": "7h",
-  "titulo": "Receitas anteriores no PGDAS-D até 20/12 e 46% das convenções a ajustar",
+  "proxima": "17h",
+  "titulo": "STF rejeita adiar a jornada 5x2; regras valem desde 16/12",
   "destaques": [
     {
       "id": "esocial-6x1",
       "pauta": "Jornada de 42 horas: o que sua empresa precisa fazer até 15 de janeiro",
-      "porque": "Atinge todo cliente com empregado, vale desde hoje (16/12) e tem prazo no eSocial."
+      "porque": "Atinge todo cliente com empregado, vale desde 16/12 e tem prazo no eSocial."
     },
     {
       "id": "rf-cancel-simples",
@@ -31,7 +31,7 @@
     },
     {
       "id": "cgsn-196",
-      "pauta": "Faltam 15 dias: o que você não recebeu também entra no DAS de dezembro",
+      "pauta": "Faltam 14 dias: o que você não recebeu também entra no DAS de dezembro",
       "porque": "Prazo em 31/12, e o carrossel do regime de caixa pode ser atualizado."
     }
   ],
@@ -820,7 +820,7 @@
     },
     {
       "id": "stf-6x1",
-      "data": "2026-12-15",
+      "data": "2026-12-16",
       "fonte": "Portal Contábeis",
       "tipo": "portal",
       "tema": "Trabalhista e eSocial",
@@ -831,13 +831,13 @@
         "Departamento pessoal",
         "Legal e societário"
       ],
-      "titulo": "STF tem 4 votos a 0 para manter fim da escala 6x1 nesta quarta-feira (16) e iniciar transição para 5x2",
-      "link": "https://www.contabeis.com.br/noticias/81797/escala-6x1-stf-tem-4-votos-a-favor-da-transicao-ao-5x2/",
-      "resumo": "No julgamento virtual das ações contra a EC 141/2026, o relator Flávio Dino votou contra suspender ou adiar a nova jornada e foi seguido por três ministros. O voto propõe diretrizes para a transição, entre elas jornada diária padrão de 8h24 salvo outro formato em negociação coletiva.",
+      "titulo": "Escala 5x2 começa a valer hoje (16): STF rejeitou adiar a transição",
+      "link": "https://www.contabeis.com.br/noticias/81838/escala-5x2-comeca-a-valer-hoje-16-o-que-muda-para-empregadores/",
+      "resumo": "Segundo o portal, o STF rejeitou, após julgamento em 14 e 15/12, os pedidos de entidades empresariais para adiar a transição. Desde 16/12 o limite é 42 horas, com dois dias de descanso remunerado; o divisor do salário-hora cai de 220 para 210. A matéria não informa o placar final.",
       "quem": "Todo empregador com empregado CLT.",
-      "acao": "Tratar a jornada de 42 horas como valendo desde 16/12 e conferir as escalas dos clientes; acompanhar o resultado final do julgamento para as regras de transição.",
+      "acao": "Conferir as escalas e o ponto dos clientes, atualizar o divisor do salário-hora e a jornada no eSocial. Os 24 minutos diários a mais (8h24) são controversos: sem norma coletiva, cinco dias de 8 horas evitam o risco.",
       "nota": 4,
-      "obs": "Matéria de 15/12, com votação aberta até 23h59 desse dia. O resultado final não foi conferido em fonte oficial nesta leitura."
+      "obs": "Fonte: Portal Contábeis (16/12). Placar final e texto da decisão do STF não conferidos em fonte oficial; a matéria cita dupla visita da fiscalização nos primeiros 90 dias."
     },
     {
       "id": "rf-cbs-prazo",
@@ -911,21 +911,21 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 17h05: achou o prazo das receitas anteriores do Simples (16/12)."
+      "como": "Lida às 6h52: nada novo além do já lançado (últimas notícias são de 16/12)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 17h05: nada novo além do já lançado."
+      "como": "Lida às 6h52: nada novo além do já lançado (últimas notícias são de 16/12)."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
       "status": "parcial",
-      "como": "Lida às 13h55, mas a página não mostra datas; só a notícia de 16/12 foi lançada."
+      "como": "Lida às 6h52, mas a página não mostra datas; nada novo além do já lançado."
     },
     {
       "nome": "Simples Nacional (CGSN)",
@@ -939,14 +939,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 17h05: nada novo para o filtro (só notícias de 15/12 e 11/12 fora do escopo)."
+      "como": "Lida às 6h52: nada novo além do já lançado (últimas notícias são de 16/12)."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 17h05: achou o levantamento das convenções sobre jornada (16/12)."
+      "como": "Lida às 6h52: nada novo além do já lançado (últimas notícias são de 16/12)."
     },
     {
       "nome": "eSocial",
@@ -1037,7 +1037,7 @@
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "parcial",
-      "como": "Página inicial lida às 13h55 sem datas; manchetes sobre 6x1/5x2 do dia 16 não lançadas além do item do STF."
+      "como": "Lida às 6h52 sem datas; matéria do 5x2 (16/12) atualizou o item do STF."
     }
   ]
 }
