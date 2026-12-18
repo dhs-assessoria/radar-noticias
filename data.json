@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-17T16:52:00-03:00",
+  "atualizado_em": "2026-12-18T06:52:00-03:00",
   "janela": "24/11 a 17/12/2026",
-  "proxima": "7h",
-  "titulo": "Portal RTC fora do ar até 31/12; Senado aprova Desenrola 3.0 e PLP do produtor rural",
+  "proxima": "17h",
+  "titulo": "Dirbi: IN 2.353 confirmada pela Receita; hoje é o último dia do Refis-PB",
   "destaques": [
     {
       "id": "esocial-6x1",
@@ -27,11 +27,11 @@
     {
       "id": "mte-13",
       "pauta": "13º salário: a segunda parcela vence num domingo",
-      "porque": "Pauta de serviço com data concreta: o pagamento seguro é até sexta (18/12)."
+      "porque": "Pauta de serviço com data concreta: o pagamento seguro é até hoje, sexta (18/12)."
     },
     {
       "id": "cgsn-196",
-      "pauta": "Faltam 14 dias: o que você não recebeu também entra no DAS de dezembro",
+      "pauta": "Faltam 13 dias: o que você não recebeu também entra no DAS de dezembro",
       "porque": "Prazo em 31/12, e o carrossel do regime de caixa pode ser atualizado."
     }
   ],
@@ -339,7 +339,7 @@
       "link": "https://www.sefaz.pb.gov.br/announcements/18253-refis-do-icms-2026-entra-na-ultima-semana-de-adesao-com-descontos-de-ate-100",
       "resumo": "Contribuintes do ICMS da Paraíba podem regularizar débitos com desconto de até 100% em multas e juros até sexta, 18/12.",
       "quem": "Clientes com débito de ICMS na Paraíba.",
-      "acao": "Cruzar a lista de clientes com débito de ICMS e fazer a adesão até 18/12.",
+      "acao": "Último dia é hoje (18/12): cruzar a lista de clientes com débito de ICMS e fazer a adesão ainda hoje, pela SEFAZ Virtual.",
       "prazo": "2026-12-18",
       "prazo_txt": "Adesão ao Refis do ICMS da Paraíba",
       "nota": 4,
@@ -432,9 +432,9 @@
     },
     {
       "id": "dirbi",
-      "data": "2026-12-11",
-      "fonte": "Portal Contábeis",
-      "tipo": "portal",
+      "data": "2026-12-17",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
       "tema": "Tributos federais",
       "segmentos": [
         "Todos"
@@ -442,13 +442,15 @@
       "areas": [
         "Fiscal"
       ],
-      "titulo": "Dirbi 2027 inclui 38 novos itens na declaração",
-      "link": "https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
-      "resumo": "Segundo o portal, a IN RFB 2.353/2026, de edição extra do DOU de 7/12, leva a Dirbi de 173 para 211 itens a partir de janeiro de 2027, incluindo incentivos da Sudam e da Sudene e, a partir de janeiro, renúncias de CBS. A declaração de janeiro vence em 20/03/2027.",
+      "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi",
+      "resumo": "A IN RFB 2.353, de 30/11/2026, leva o anexo da Dirbi de 173 para 211 itens (38 novos), inclui a CBS entre os tributos abrangidos e atualiza as informações de PIS/Pasep e Cofins, inclusive na importação. Os 38 novos itens valem a partir de janeiro de 2027; a Dirbi de janeiro vence em 20/03/2027.",
       "quem": "Empresas que usam incentivo, renúncia ou benefício fiscal federal, inclusive Sudene.",
       "acao": "Mapear os clientes com benefício fiscal, sobretudo os com projeto na Sudene, e revisar os códigos que vão informar em 2027.",
-      "nota": 3,
-      "obs": "O texto oficial da IN 2.353 não foi achado nesta rodada; conferir no DOU antes de usar os detalhes."
+      "nota": 4,
+      "obs": "Antes lançado via Portal Contábeis; agora conferido na notícia da Receita (a notícia não diz qual ato a IN substitui).",
+      "prazo": "2027-03-20",
+      "prazo_txt": "Dirbi de janeiro de 2027"
     },
     {
       "id": "rf-dividendos",
@@ -612,25 +614,6 @@
       "resumo": "No boletim Focus, a projeção do IPCA vai a 5,2% em 2026 e fica em 5,32% em 2027. O mercado vê a Selic em 13% no fim de 2027, PIB de 0,7% em 2027 e dólar a R$ 5,50.",
       "quem": "Quem faz orçamento e preço para 2027.",
       "acao": "Usar essas projeções no orçamento de 2027 dos clientes do BPO.",
-      "nota": 3
-    },
-    {
-      "id": "ibge-pib",
-      "data": "2026-12-02",
-      "fonte": "IBGE",
-      "tipo": "oficial",
-      "tema": "Economia e juros",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Financeiro e BPO"
-      ],
-      "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
-      "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos",
-      "resumo": "O PIB caiu 0,4% frente ao 2º trimestre. Serviços recuaram 0,4%, indústria subiu 1,0% e agropecuária 0,6%. No ano até setembro, a alta é de 1,9%.",
-      "quem": "Sobretudo empresas de serviços, que puxaram a queda.",
-      "acao": "Contexto para conversar com clientes de serviços sobre vendas e caixa no começo de 2027.",
       "nota": 3
     },
     {
@@ -903,6 +886,27 @@
       "acao": "Acompanhar a tramitação na Câmara; por ora, nada muda nas regras vigentes. Conversar com clientes do agro sobre o impacto no caixa e no fluxo de créditos.",
       "nota": 3,
       "obs": "Projeto em tramitação, ainda não é lei."
+    },
+    {
+      "id": "rf-produtor-cnpj",
+      "data": "2026-12-17",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Agro e cooperativas"
+      ],
+      "areas": [
+        "Fiscal",
+        "Legal e societário"
+      ],
+      "titulo": "Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas",
+      "resumo": "A inscrição no CNPJ do produtor rural pessoa física, antes só em SP e AL, passou a valer para todos os estados. Quem opta pelo regime regular de IBS e CBS usa o serviço \"Escolher Regime de Apuração IBS/CBS\" no portal nacional; a opção vale a partir do primeiro dia do mês seguinte. Já inscritos e obrigados (receita a partir de R$ 3,6 milhões) não precisam alterar o cadastro.",
+      "quem": "Produtores rurais pessoa física, obrigados ou que queiram optar pelo regime regular de IBS e CBS.",
+      "acao": "Ver quais clientes do agro têm receita perto de R$ 3,6 milhões ou querem optar pelo regime regular, e orientar a opção pelo portal.",
+      "nota": 3,
+      "obs": "A notícia não traz prazo final nem número de ato."
     }
   ],
   "fontes": [
@@ -911,14 +915,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 16h52: itens de 16/12 lançados; as de 17/12 são aduana, transações de grandes grupos, DeCripto (só prestadores de cripto) e aviso de pauta."
+      "como": "Lida às 6h52: lançados Dirbi (IN 2.353) e CNPJ do produtor rural; o resto de 17/12 é aduana, transações de grandes grupos, DeCripto e aviso de pauta."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo além do já lançado (17/12 sem tema de clientes)."
+      "como": "Lida às 6h52: nada novo além do já lançado (17/12 só trata de carbono, taxonomia e indústria)."
     },
     {
       "nome": "Comitê Gestor do IBS",
@@ -939,14 +943,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo além do já lançado (última notícia é de 16/12)."
+      "como": "Lida às 6h52: nada novo para clientes (17/12 é caso judicial; 16/12 é identidade visual do Regularize)."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo além do já lançado (17/12 só trata do Conselho Curador do FGTS)."
+      "como": "Lida às 6h52: nada novo além do já lançado (17/12 só trata de FGTS/Minha Casa Minha Vida e prêmio do salário mínimo)."
     },
     {
       "nome": "eSocial",
@@ -974,7 +978,7 @@
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: lançados o Desenrola 3.0 e o PLP 342/2026."
+      "como": "Lida às 6h52: nada novo além do já lançado; derrubada do veto ao Primeiro Emprego (PL 5.228/2019) sem detalhes e Orçamento 2027 ficaram de fora."
     },
     {
       "nome": "Câmara dos Deputados",
@@ -1002,7 +1006,7 @@
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "como": "Site não reaberto às 6h52; confirmado por WebSearch que a adesão ao Refis vai até 18/12, sem prorrogação."
     },
     {
       "nome": "Prefeitura de João Pessoa",
