@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-18T06:52:00-03:00",
-  "janela": "24/11 a 17/12/2026",
-  "proxima": "17h",
-  "titulo": "Dirbi: IN 2.353 confirmada pela Receita; hoje é o último dia do Refis-PB",
+  "atualizado_em": "2026-12-18T16:52:00-03:00",
+  "janela": "24/11 a 18/12/2026",
+  "proxima": "7h",
+  "titulo": "Restituição residual do IRPF sai em 30/12; Simples 2027 vence domingo",
   "destaques": [
     {
       "id": "esocial-6x1",
@@ -408,27 +408,6 @@
       "prazo_txt": "Eventos de dezembro da DeRE",
       "nota": 3,
       "obs": "Ajuste do fechamento mensal lido no site do Comitê Gestor do IBS (15/12)."
-    },
-    {
-      "id": "rf-nt-nfe",
-      "data": "2026-12-04",
-      "fonte": "Receita Federal",
-      "tipo": "oficial",
-      "tema": "Reforma tributária",
-      "segmentos": [
-        "Comércio",
-        "Indústria",
-        "Agro e cooperativas"
-      ],
-      "areas": [
-        "Fiscal"
-      ],
-      "titulo": "Nota técnica amplia flexibilidade para implementação da reforma tributária",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
-      "resumo": "A NT 2025.002 da NF-e ganha mais exceções e tolerância para pequenas diferenças de cálculo, para usar os campos da reforma sem rejeição na transição.",
-      "quem": "Quem emite NF-e de produto.",
-      "acao": "Avisar clientes de comércio e indústria que pequenas diferenças nos campos da reforma passam a ser toleradas na transição.",
-      "nota": 3
     },
     {
       "id": "dirbi",
@@ -907,6 +886,27 @@
       "acao": "Ver quais clientes do agro têm receita perto de R$ 3,6 milhões ou querem optar pelo regime regular, e orientar a opção pelo portal.",
       "nota": 3,
       "obs": "A notícia não traz prazo final nem número de ato."
+    },
+    {
+      "id": "rf-irpf-residual",
+      "data": "2026-12-18",
+      "fonte": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Dividendos e IR",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22",
+      "resumo": "A consulta abre às 9h de terça (22/12) e o crédito é feito ao longo de 30/12. São 141.594 restituições, somando R$ 498,5 milhões, de declarações 2026 entregues fora do prazo com pendências resolvidas e de exercícios anteriores. Consulta em \"Meu Imposto de Renda\" ou no e-CAC.",
+      "quem": "Pessoas físicas (sócios, empregados e clientes) com declaração fora do prazo ou pendências resolvidas.",
+      "acao": "Avisar clientes PF que tinham pendência para consultar a restituição na terça (22/12) e conferir os dados bancários do titular.",
+      "prazo": "2026-12-30",
+      "prazo_txt": "Crédito da restituição em 30/12",
+      "nota": 2
     }
   ],
   "fontes": [
@@ -915,14 +915,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 6h52: lançados Dirbi (IN 2.353) e CNPJ do produtor rural; o resto de 17/12 é aduana, transações de grandes grupos, DeCripto e aviso de pauta."
+      "como": "Lida às 16h52: lançado o lote residual do IRPF 2026; o resto de 18/12 é concurso, estrutura interna e aduana."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além do já lançado (17/12 só trata de carbono, taxonomia e indústria)."
+      "como": "Lida às 16h52: nada novo além do já lançado (18/12 trata de concurso, regimento interno e manual do setor público)."
     },
     {
       "nome": "Comitê Gestor do IBS",
@@ -950,7 +950,7 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além do já lançado (17/12 só trata de FGTS/Minha Casa Minha Vida e prêmio do salário mínimo)."
+      "como": "Lida às 16h52: nada novo além do já lançado (18/12 só trata de aprendizagem e FGTS/Minha Casa Minha Vida)."
     },
     {
       "nome": "eSocial",
@@ -978,14 +978,14 @@
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além do já lançado; derrubada do veto ao Primeiro Emprego (PL 5.228/2019) sem detalhes e Orçamento 2027 ficaram de fora."
+      "como": "Lida às 16h52: nada novo para clientes (Orçamento 2027 e LDO ficaram de fora)."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
       "status": "parcial",
-      "como": "Lida às 16h52 só na primeira página (17/12); nada de tributos."
+      "como": "Lida às 16h52 só na primeira página (18/12); nada de tributos."
     },
     {
       "nome": "Diário Oficial da União",
