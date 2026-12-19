@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-18T16:52:00-03:00",
+  "atualizado_em": "2026-12-19T06:52:00-03:00",
   "janela": "24/11 a 18/12/2026",
-  "proxima": "7h",
-  "titulo": "Restituição residual do IRPF sai em 30/12; Simples 2027 vence domingo",
+  "proxima": "17h",
+  "titulo": "Retenção de IR/CSLL muda em 2027 e STF mantém o calendário da CBS",
   "destaques": [
     {
       "id": "esocial-6x1",
@@ -20,22 +20,107 @@
       "porque": "Ato conjunto novo e oficial, afeta todo cliente fora do Simples e dá a escolha entre pagar o saldo cheio ou o estimado."
     },
     {
-      "id": "rf-receitas-ant",
-      "pauta": "Simples em 2027: confira as receitas anteriores no PGDAS-D até domingo (20/12)",
-      "porque": "Prazo oficial novo, cai em fim de semana e dados errados mexem na alíquota efetiva."
+      "id": "in2356",
+      "pauta": "Retenção na fonte em 2027: PIS e Cofins saem, fica só a CSLL de 1%",
+      "porque": "Muda o valor retido em nota de todo prestador de serviço fora do Simples a partir de 1º/01/2027 (texto oficial ainda a conferir)."
     },
     {
       "id": "mte-13",
-      "pauta": "13º salário: a segunda parcela vence num domingo",
-      "porque": "Pauta de serviço com data concreta: o pagamento seguro é até hoje, sexta (18/12)."
+      "pauta": "13º salário: a segunda parcela vence neste domingo (20/12)",
+      "porque": "Prazo legal cai em domingo e a data segura (sexta, 18/12) já passou: quem não pagou deve regularizar já."
     },
     {
       "id": "cgsn-196",
-      "pauta": "Faltam 13 dias: o que você não recebeu também entra no DAS de dezembro",
+      "pauta": "Faltam 12 dias: o que você não recebeu também entra no DAS de dezembro",
       "porque": "Prazo em 31/12, e o carrossel do regime de caixa pode ser atualizado."
     }
   ],
   "itens": [
+    {
+      "id": "in2356",
+      "data": "2026-12-18",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Tributos federais",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Retenção na fonte: mudanças em IRRF e CSLL começam em 2027",
+      "link": "https://www.contabeis.com.br/noticias/81924/retencao-na-fonte-mudancas-em-irrf-e-csll-comecam-em-2027/",
+      "resumo": "Segundo o portal, a IN RFB nº 2.356, de 15/12/2026, consolida as regras de retenção de IR e CSLL em pagamentos por bens e serviços e revoga 20 INs anteriores. A partir de 1º/01/2027 deixam de ser retidos PIS/Pasep e Cofins; entre empresas privadas fica só a CSLL de 1% (código 5987), enquanto o IRRF segue em 1% ou 1,5% conforme o serviço. A declaração passa para EFD-Reinf e DCTFWeb.",
+      "quem": "Empresas que contratam serviços e prestadores que sofrem retenção, principalmente fora do Simples.",
+      "acao": "Atualizar parametrização de retenções e códigos de Darf nos clientes antes de janeiro e rever o fluxo de caixa dos prestadores, já que a retenção total cai de 4,65% para 1% de CSLL.",
+      "prazo": "2027-01-01",
+      "prazo_txt": "Novas regras de retenção valem a partir de 1º/01/2027",
+      "nota": 4,
+      "obs": "Texto oficial da IN no DOU não conferido (a matéria só linka a pesquisa do DOU); datas e alíquotas conforme o portal, a confirmar na norma."
+    },
+    {
+      "id": "stf-cbs",
+      "data": "2026-12-18",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Legal e societário"
+      ],
+      "titulo": "STF mantém cronograma da CBS e do IBS para 2027",
+      "link": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
+      "resumo": "Segundo o portal, o plenário virtual do STF votou por 6 a 0 (em 17/12) para manter a liminar do ministro Toffoli nas ADIs 8.053 e 8.071, sem adiar a cobrança nem exigir a noventena. A CBS começa a ser cobrada em 1º/01/2027, em substituição a PIS e Cofins; o mérito das ações será julgado depois.",
+      "quem": "Todo cliente fora do Simples, que passa a recolher CBS em 2027.",
+      "acao": "Tratar o calendário de 2027 como mantido: seguir preparando sistemas, notas fiscais e fluxo de caixa dos clientes para a CBS.",
+      "nota": 4,
+      "carrossel": "1 CBS 25 dias",
+      "obs": "Decisão do STF não conferida em fonte oficial; dados conforme o Portal Contábeis (18/12)."
+    },
+    {
+      "id": "rf-cartilha-cbs",
+      "data": "2026-12-18",
+      "fonte": "Ministério da Fazenda",
+      "via": "Receita Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+      "resumo": "A Receita publicou cartilha de perguntas e respostas sobre a CBS, que substitui PIS e Cofins em 1º/01/2027, com alíquotas, itens com alíquota zero ou reduzida, cashback e regras para MEI, autônomos e Simples. Esclarece que a CBS não incide sobre Pix nem salário e alerta para golpes: não há cadastro para o cashback.",
+      "quem": "Clientes e público em geral com dúvidas sobre a CBS.",
+      "acao": "Usar a cartilha como material de apoio na conversa com clientes e alertar sobre golpes que pedem dados em nome da Receita.",
+      "nota": 3
+    },
+    {
+      "id": "primeiro-emprego",
+      "data": "2026-12-18",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Departamento pessoal"
+      ],
+      "titulo": "Primeiro emprego: veto derrubado prevê FGTS menor e muda o custo das contratações",
+      "link": "https://www.contabeis.com.br/noticias/81946/primeiro-emprego-tera-fgts-reduzido-e-menor-contribuicao-patronal/",
+      "resumo": "Segundo o portal, o Congresso derrubou o veto ao Contrato de Primeiro Emprego (PL 5.228/2019) para jovens de 18 a 29 anos. O FGTS cai para 2% (microempresa), 4% (pequeno porte) ou 6% (demais), e a contribuição patronal vai de 20% para 10%, sem valer para MEI e Simples. O texto segue para promulgação.",
+      "quem": "Empregadores que contratem jovens sem vínculo formal anterior, exceto MEI e optantes do Simples na parte patronal.",
+      "acao": "Acompanhar a promulgação e a regulamentação antes de orientar clientes; a lei só vale após publicação no DOU, sem data informada.",
+      "nota": 3,
+      "obs": "Fonte: Portal Contábeis (18/12); texto oficial não conferido."
+    },
     {
       "id": "pgdas-2027",
       "data": "2026-12-14",
@@ -55,29 +140,6 @@
       "acao": "Baixar a documentação no Portal do Simples Nacional (Manuais) e conferir, cliente a cliente, para qual das 14 atividades novas cada receita vai migrar.",
       "nota": 4,
       "obs": "Lido no Portal Contábeis; a documentação no Portal do Simples Nacional não foi aberta nesta rodada."
-    },
-    {
-      "id": "efd-guia325",
-      "data": "2026-12-14",
-      "fonte": "Portal Contábeis",
-      "tipo": "portal",
-      "tema": "Estadual (ICMS)",
-      "segmentos": [
-        "Comércio",
-        "Indústria"
-      ],
-      "areas": [
-        "Fiscal"
-      ],
-      "titulo": "Sped publica versão 3.2.5 do Guia Prático da EFD ICMS/IPI",
-      "link": "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
-      "link_oficial": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-icms-ipi/guia-pratico-efd-versao-3-2-5.pdf/@@display-file/file",
-      "fonte_oficial": "Sped (Guia Prático 3.2.5)",
-      "resumo": "A versão 3.2.5, divulgada em 11/12, muda orientações dos registros C100, C190 e E310 e o trecho sobre a reforma tributária. Deixa claro que a EFD ICMS/IPI não apura IBS, CBS nem Imposto Seletivo, e que documento só com esses tributos não entra nela.",
-      "quem": "Contribuintes do ICMS e do IPI obrigados à EFD ICMS/IPI.",
-      "acao": "Conferir com o fornecedor do sistema se o arquivo segue a versão 3.2.5, principalmente C100, C190 e E310, antes da EFD de dezembro.",
-      "nota": 3,
-      "obs": "Resumo do portal; o PDF oficial do Guia está em link_oficial."
     },
     {
       "id": "esocial-s13",
@@ -321,31 +383,6 @@
       "obs": "O site do Confaz não abriu nesta rodada, então o texto do ajuste não foi conferido na fonte oficial."
     },
     {
-      "id": "sefaz-refis",
-      "data": "2026-12-11",
-      "data_aprox": true,
-      "fonte": "SEFAZ-PB",
-      "tipo": "oficial",
-      "tema": "Paraíba e João Pessoa",
-      "segmentos": [
-        "Comércio",
-        "Indústria"
-      ],
-      "areas": [
-        "Fiscal",
-        "Financeiro e BPO"
-      ],
-      "titulo": "Refis do ICMS 2026 entra na última semana de adesão, com descontos de até 100%",
-      "link": "https://www.sefaz.pb.gov.br/announcements/18253-refis-do-icms-2026-entra-na-ultima-semana-de-adesao-com-descontos-de-ate-100",
-      "resumo": "Contribuintes do ICMS da Paraíba podem regularizar débitos com desconto de até 100% em multas e juros até sexta, 18/12.",
-      "quem": "Clientes com débito de ICMS na Paraíba.",
-      "acao": "Último dia é hoje (18/12): cruzar a lista de clientes com débito de ICMS e fazer a adesão ainda hoje, pela SEFAZ Virtual.",
-      "prazo": "2026-12-18",
-      "prazo_txt": "Adesão ao Refis do ICMS da Paraíba",
-      "nota": 4,
-      "obs": "A página não mostra a data de publicação."
-    },
-    {
       "id": "dou-in2355",
       "data": "2026-12-11",
       "fonte": "Diário Oficial da União",
@@ -576,26 +613,6 @@
       "nota": 3
     },
     {
-      "id": "bc-focus",
-      "data": "2026-12-14",
-      "fonte": "Banco Central",
-      "via": "Agência Brasil",
-      "tipo": "oficial",
-      "tema": "Economia e juros",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Financeiro e BPO"
-      ],
-      "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
-      "resumo": "No boletim Focus, a projeção do IPCA vai a 5,2% em 2026 e fica em 5,32% em 2027. O mercado vê a Selic em 13% no fim de 2027, PIB de 0,7% em 2027 e dólar a R$ 5,50.",
-      "quem": "Quem faz orçamento e preço para 2027.",
-      "acao": "Usar essas projeções no orçamento de 2027 dos clientes do BPO.",
-      "nota": 3
-    },
-    {
       "id": "senado-pl6155",
       "data": "2026-12-11",
       "fonte": "Senado Federal",
@@ -781,26 +798,6 @@
       "carrossel": "Carrossel 2 (Simples)"
     },
     {
-      "id": "mte-instrumentos",
-      "data": "2026-12-16",
-      "fonte": "Ministério do Trabalho e Emprego",
-      "tipo": "oficial",
-      "tema": "Trabalhista e eSocial",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Departamento pessoal"
-      ],
-      "titulo": "Levantamento do MTE aponta que maioria dos instrumentos coletivos já está alinhada às novas regras de jornada",
-      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/levantamento-do-mte-aponta-que-maioria-dos-instrumentos-coletivos-ja-esta-alinhada-as-novas-regras-de-jornada",
-      "resumo": "Dos 37.405 acordos e convenções vigentes (dados de 15/12), 17.365 (46,4%) precisam de adequação: jornada acima de 42h, escala com um só repouso semanal, piso fixado para 44h ou hora extra só após 44h. Na transição, a Inspeção do Trabalho terá caráter orientador.",
-      "quem": "Empresas cujo acordo ou convenção coletiva tenha essas cláusulas, em especial indústria e transporte.",
-      "acao": "Conferir a convenção coletiva de cada cliente com empregados e avisar quem tem cláusula de 44h ou escala 6x1 para revisar com o sindicato.",
-      "nota": 3,
-      "obs": "Dados do levantamento do próprio MTE."
-    },
-    {
       "id": "rf-portal-rtc",
       "data": "2026-12-16",
       "fonte": "Receita Federal",
@@ -915,21 +912,21 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 16h52: lançado o lote residual do IRPF 2026; o resto de 18/12 é concurso, estrutura interna e aduana."
+      "como": "Lida às 6h52: nada novo desde 18/12 16h52 além do já lançado."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo além do já lançado (18/12 trata de concurso, regimento interno e manual do setor público)."
+      "como": "Lida às 6h52: lançada a cartilha da CBS (18/12); o resto é concurso, Tesouro e regimento."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
       "status": "parcial",
-      "como": "Lida às 16h52, mas a página não mostra datas; nada novo além do já lançado."
+      "como": "Lida às 6h52, mas a página não mostra datas; nada novo além do já lançado."
     },
     {
       "nome": "Simples Nacional (CGSN)",
@@ -943,14 +940,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo para clientes (17/12 é caso judicial; 16/12 é identidade visual do Regularize)."
+      "como": "Lida às 6h52: única notícia nova (17/12) é caso judicial de pejotização esportiva; nada para clientes."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo além do já lançado (18/12 só trata de aprendizagem e FGTS/Minha Casa Minha Vida)."
+      "como": "Lida às 6h52: nada novo para clientes (18/12 trata de aprendizagem e Camaçari)."
     },
     {
       "nome": "eSocial",
@@ -978,7 +975,7 @@
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo para clientes (Orçamento 2027 e LDO ficaram de fora)."
+      "como": "Lida às 6h52: nada novo de tributos (18/12 trata de outros temas)."
     },
     {
       "nome": "Câmara dos Deputados",
@@ -1041,7 +1038,7 @@
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "parcial",
-      "como": "Lida às 6h52 sem datas; matéria do 5x2 (16/12) atualizou o item do STF."
+      "como": "Lida às 6h52 sem datas na lista; abertas as matérias da IN 2.356, STF/CBS e primeiro emprego (18/12)."
     }
   ]
 }
