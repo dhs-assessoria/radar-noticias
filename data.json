@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-19T06:52:00-03:00",
+  "atualizado_em": "2026-12-19T16:52:00-03:00",
   "janela": "24/11 a 18/12/2026",
-  "proxima": "17h",
-  "titulo": "Retenção de IR/CSLL muda em 2027 e STF mantém o calendário da CBS",
+  "proxima": "7h",
+  "titulo": "Drawback sem habilitação até jun/2027 e teto do Simples em disputa",
   "destaques": [
     {
       "id": "esocial-6x1",
@@ -404,25 +404,6 @@
       "obs": "Em 14/12 a Receita publicou notícia própria confirmando o PUC para saldo válido em 31/12/2026, que cobre todo o saldo de cada trimestre: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs . A notícia não traz prazo final para o pedido."
     },
     {
-      "id": "fz-decreto",
-      "data": "2026-12-02",
-      "fonte": "Ministério da Fazenda",
-      "tipo": "oficial",
-      "tema": "Reforma tributária",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Fiscal"
-      ],
-      "titulo": "Fazenda e CGIBS aperfeiçoam regulamento da CBS e do IBS para facilitar a implementação da reforma",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria",
-      "resumo": "Decreto 13.194/2026 e resolução do CGIBS criam regras para substituir nota emitida com erro, tratam de valores recebidos antecipadamente, brindes e doações. Não criam tributo.",
-      "quem": "Empresas que emitem nota com erro, recebem antes de entregar ou dão brindes e doações.",
-      "acao": "Considerar o decreto ao montar os procedimentos de 2027, sobretudo para clientes que vendem pacotes ou recebem adiantado.",
-      "nota": 4
-    },
-    {
       "id": "rf-dere",
       "data": "2026-12-04",
       "fonte": "Receita Federal",
@@ -486,27 +467,6 @@
       "resumo": "A minuta de instrução normativa que regulamenta a Lei 15.270/2025 (IR mínimo das altas rendas e tributação de lucros e dividendos) recebia contribuições até 13/12.",
       "quem": "Sócios que retiram lucros e pessoas de renda alta.",
       "acao": "Acompanhar a versão final para orientar a distribuição de lucros e a retenção em 2027.",
-      "nota": 4
-    },
-    {
-      "id": "mte-port2141",
-      "data": "2026-12-04",
-      "fonte": "Ministério do Trabalho e Emprego",
-      "tipo": "oficial",
-      "tema": "Trabalhista e eSocial",
-      "segmentos": [
-        "Transporte",
-        "Serviços",
-        "Indústria"
-      ],
-      "areas": [
-        "Departamento pessoal"
-      ],
-      "titulo": "Governo Federal regulamenta jornada de trabalho e repouso semanal em regimes especiais",
-      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais",
-      "resumo": "A Portaria MTE 2.141, publicada em 3/12, traz regras de jornada e repouso para telefonistas, telemarketing, jornalistas, radialistas, aeroviários, mineiros, artistas e quem passa mais de sete dias fora da base, como motoristas de longa distância. No telemarketing, o limite é de 36 horas semanais de 16/12/2026 a 15/12/2027.",
-      "quem": "Empresas de teleatendimento, transporte de longa distância, mineração, comunicação e espetáculos.",
-      "acao": "Para esses clientes, compensar jornada e repouso passa a depender de acordo ou convenção coletiva, e os repousos devidos e concedidos precisam ficar registrados.",
       "nota": 4
     },
     {
@@ -904,6 +864,50 @@
       "prazo": "2026-12-30",
       "prazo_txt": "Crédito da restituição em 30/12",
       "nota": 2
+    },
+    {
+      "id": "ato17-drawback",
+      "data": "2026-12-18",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Indústria",
+        "Comércio"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Drawback: ato dispensa habilitação adicional ao IBS e à CBS até junho de 2027",
+      "link": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 17/2026, publicado em edição extra do DOU em 17/12, dispensa as empresas em drawback (suspensão) de habilitação específica para suspender IBS e CBS; o ato concessório válido comprova o enquadramento. A dispensa vale até 30/06/2027.",
+      "quem": "Clientes exportadores ou fornecedores com drawback suspensão.",
+      "acao": "Conferir quais clientes têm ato concessório de drawback válido e lembrar que, a partir de 01/07/2027, valem os procedimentos de habilitação, salvo nova regra.",
+      "prazo": "2027-06-30",
+      "prazo_txt": "fim da dispensa de habilitação",
+      "nota": 3,
+      "obs": "Texto do ato no DOU não conferido; dados vêm da matéria do portal."
+    },
+    {
+      "id": "pl-teto-simples",
+      "data": "2026-12-18",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Legislativo",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Contábil"
+      ],
+      "titulo": "Governo tenta adiar votação sobre novo teto do Simples Nacional",
+      "link": "https://www.contabeis.com.br/noticias/81934/simples-nacional-governo-tenta-adiar-votacao-do-teto/",
+      "resumo": "Projeto na Câmara eleva o limite do Simples de R$ 4,8 milhões para R$ 7 milhões, de forma gradual em três anos. O relator ainda não apresentou parecer; o governo tenta adiar a votação, estima impacto de R$ 50 bilhões e diz que vetaria sem compensação.",
+      "quem": "Clientes do Simples perto do teto e empresas planejando enquadramento.",
+      "acao": "Acompanhar; nada muda até a lei ser aprovada e sancionada. Não prometer ao cliente o novo teto.",
+      "nota": 3,
+      "obs": "Matéria do portal; tramitação não conferida no site da Câmara."
     }
   ],
   "fontes": [
@@ -912,14 +916,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo desde 18/12 16h52 além do já lançado."
+      "como": "Lida às 16h52: nada novo além do já lançado (até 18/12)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: lançada a cartilha da CBS (18/12); o resto é concurso, Tesouro e regimento."
+      "como": "Lida às 16h52: nada novo para clientes além do já lançado."
     },
     {
       "nome": "Comitê Gestor do IBS",
@@ -940,14 +944,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: única notícia nova (17/12) é caso judicial de pejotização esportiva; nada para clientes."
+      "como": "Lida às 16h52: nada novo para clientes."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo para clientes (18/12 trata de aprendizagem e Camaçari)."
+      "como": "Lida às 16h52: nada novo para clientes (FGTS/MCMV e aprendizagem ficam de fora)."
     },
     {
       "nome": "eSocial",
@@ -1038,7 +1042,7 @@
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "parcial",
-      "como": "Lida às 6h52 sem datas na lista; abertas as matérias da IN 2.356, STF/CBS e primeiro emprego (18/12)."
+      "como": "Lida às 16h52 sem datas na lista; abertas as matérias do drawback e do teto do Simples (18/12)."
     }
   ]
 }
