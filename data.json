@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-19T16:52:00-03:00",
+  "atualizado_em": "2026-12-20T06:52:00-03:00",
   "janela": "24/11 a 18/12/2026",
-  "proxima": "7h",
-  "titulo": "Drawback sem habilitação até jun/2027 e teto do Simples em disputa",
+  "proxima": "17h",
+  "titulo": "Prazo do Simples e 13º vencem hoje; NR-1 segue sem multa até março",
   "destaques": [
     {
       "id": "esocial-6x1",
@@ -11,7 +11,7 @@
     },
     {
       "id": "rf-cancel-simples",
-      "pauta": "Simples em 2027: o prazo para mudar de ideia acaba no domingo (20/12)",
+      "pauta": "Simples em 2027: o prazo para mudar de ideia termina hoje (20/12)",
       "porque": "Vale para todo cliente do Simples, o cancelamento não tem volta e o prazo cai num domingo."
     },
     {
@@ -26,16 +26,37 @@
     },
     {
       "id": "mte-13",
-      "pauta": "13º salário: a segunda parcela vence neste domingo (20/12)",
+      "pauta": "13º salário: a segunda parcela vence hoje (20/12), domingo",
       "porque": "Prazo legal cai em domingo e a data segura (sexta, 18/12) já passou: quem não pagou deve regularizar já."
     },
     {
       "id": "cgsn-196",
-      "pauta": "Faltam 12 dias: o que você não recebeu também entra no DAS de dezembro",
+      "pauta": "Faltam 11 dias: o que você não recebeu também entra no DAS de dezembro",
       "porque": "Prazo em 31/12, e o carrossel do regime de caixa pode ser atualizado."
     }
   ],
   "itens": [
+    {
+      "id": "nr1-stf",
+      "data": "2026-12-18",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Departamento pessoal",
+        "Legal e societário"
+      ],
+      "titulo": "Ministro prorroga suspensão de multas por descumprimento de norma sobre saúde mental",
+      "link": "https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/",
+      "resumo": "Segundo o portal, o ministro André Mendonça (STF), relator de três ADPFs, prorrogou por mais 90 dias, a partir de 23/12/2026 e até março de 2027, a suspensão dos cinco dispositivos da NR-1 sobre riscos psicossociais como base para autuações e multas. A decisão é de 17/12. A NR-1 não foi suspensa como um todo.",
+      "quem": "Todo cliente com empregados, sujeito ao gerenciamento de riscos ocupacionais (NR-1).",
+      "acao": "Avisar os clientes de que não há multa por esses dispositivos no período, mas que a obrigação de identificar e gerenciar os riscos psicossociais continua; seguir com o inventário de riscos.",
+      "nota": 3,
+      "obs": "Decisão do STF não conferida em fonte oficial; o portal não cita o dia exato do fim da suspensão (só \"março de 2027\"). Dados conforme o Portal Contábeis (18/12)."
+    },
     {
       "id": "in2356",
       "data": "2026-12-18",
@@ -552,27 +573,6 @@
       "nota": 4
     },
     {
-      "id": "ibge-ipca",
-      "data": "2026-12-11",
-      "fonte": "IBGE",
-      "via": "Agência Brasil",
-      "tipo": "oficial",
-      "tema": "Economia e juros",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Financeiro e BPO",
-        "Contábil"
-      ],
-      "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
-      "resumo": "O IPCA de novembro foi de 0,36% e acumula 4,82% em 12 meses, acima do teto da meta (4,5%) pelo terceiro mês seguido. Alimentação e bebidas subiu 1,70%.",
-      "quem": "Contratos, aluguéis e honorários corrigidos pelo IPCA.",
-      "acao": "Separar os contratos dos clientes, e os próprios honorários, que reajustam pelo IPCA em janeiro, e calcular o novo valor.",
-      "nota": 3
-    },
-    {
       "id": "senado-pl6155",
       "data": "2026-12-11",
       "fonte": "Senado Federal",
@@ -916,98 +916,98 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo além do já lançado (até 18/12)."
+      "como": "Lida às 6h52: nada novo além do já lançado (até 18/12)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo para clientes além do já lançado."
+      "como": "Lida às 6h52: nada novo para clientes além do já lançado."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
       "status": "parcial",
-      "como": "Lida às 6h52, mas a página não mostra datas; nada novo além do já lançado."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Simples Nacional (CGSN)",
       "tipo": "oficial",
       "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
       "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "PGFN",
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo para clientes."
+      "como": "Lida às 6h52: nada novo para clientes."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo para clientes (FGTS/MCMV e aprendizagem ficam de fora)."
+      "como": "Lida às 6h52: nada novo para clientes (FGTS/MCMV e aprendizagem ficam de fora)."
     },
     {
       "nome": "eSocial",
       "tipo": "oficial",
       "url": "https://www.gov.br/esocial/pt-br/noticias",
       "status": "ok",
-      "como": "Lida às 13h55: última notícia é de 27/11, já lançada."
+      "como": "Lida às 6h52: última notícia é de 27/11, já lançada."
     },
     {
       "nome": "Banco Central",
       "tipo": "oficial",
       "url": "https://www.bcb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "IBGE",
       "tipo": "oficial",
       "url": "https://agenciadenoticias.ibge.gov.br",
       "status": "parcial",
-      "como": "Não aberta às 16h52 (acesso negado); itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Senado Federal",
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo de tributos (18/12 trata de outros temas)."
+      "como": "Lida às 6h52: nada novo de tributos."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
       "status": "parcial",
-      "como": "Lida às 16h52 só na primeira página (18/12); nada de tributos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Diário Oficial da União",
       "tipo": "oficial",
       "url": "https://www.in.gov.br",
       "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Confaz",
       "tipo": "oficial",
       "url": "https://www.confaz.fazenda.gov.br",
       "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "SEFAZ-PB",
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
       "status": "parcial",
-      "como": "Site não reaberto às 6h52; confirmado por WebSearch que a adesão ao Refis vai até 18/12, sem prorrogação."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Prefeitura de João Pessoa",
@@ -1021,14 +1021,14 @@
       "tipo": "oficial",
       "url": "https://cfc.org.br",
       "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "ANS",
       "tipo": "oficial",
       "url": "https://www.gov.br/ans/pt-br",
       "status": "parcial",
-      "como": "Não relida às 12h25 (site fora da rede da tarefa); itens da leitura das 7h mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Ministério do Empreendedorismo (MEMP)",
@@ -1042,7 +1042,7 @@
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "parcial",
-      "como": "Lida às 16h52 sem datas na lista; abertas as matérias do drawback e do teto do Simples (18/12)."
+      "como": "Lida às 6h52 sem datas na lista; aberta a matéria da NR-1 (18/12)."
     }
   ]
 }
