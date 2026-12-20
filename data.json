@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-20T06:52:00-03:00",
-  "janela": "24/11 a 18/12/2026",
-  "proxima": "17h",
-  "titulo": "Prazo do Simples e 13º vencem hoje; NR-1 segue sem multa até março",
+  "atualizado_em": "2026-12-20T16:55:00-03:00",
+  "janela": "24/11 a 20/12/2026",
+  "proxima": "7h",
+  "titulo": "Refis do ICMS da Paraíba vai até terça (22/12); prazos de hoje seguem",
   "destaques": [
     {
       "id": "esocial-6x1",
@@ -20,6 +20,11 @@
       "porque": "Ato conjunto novo e oficial, afeta todo cliente fora do Simples e dá a escolha entre pagar o saldo cheio ou o estimado."
     },
     {
+      "id": "sefaz-pb-refis",
+      "pauta": "Refis do ICMS da Paraíba prorrogado: adesão até terça (22/12)",
+      "porque": "Perdão de multas e juros para ICMS vencido até 30/06/2026, com prazo curto e clientes paraibanos."
+    },
+    {
       "id": "in2356",
       "pauta": "Retenção na fonte em 2027: PIS e Cofins saem, fica só a CSLL de 1%",
       "porque": "Muda o valor retido em nota de todo prestador de serviço fora do Simples a partir de 1º/01/2027 (texto oficial ainda a conferir)."
@@ -28,14 +33,35 @@
       "id": "mte-13",
       "pauta": "13º salário: a segunda parcela vence hoje (20/12), domingo",
       "porque": "Prazo legal cai em domingo e a data segura (sexta, 18/12) já passou: quem não pagou deve regularizar já."
-    },
-    {
-      "id": "cgsn-196",
-      "pauta": "Faltam 11 dias: o que você não recebeu também entra no DAS de dezembro",
-      "porque": "Prazo em 31/12, e o carrossel do regime de caixa pode ser atualizado."
     }
   ],
   "itens": [
+    {
+      "id": "sefaz-pb-refis",
+      "data": "2026-12-20",
+      "data_aprox": true,
+      "fonte": "SEFAZ-PB",
+      "tipo": "oficial",
+      "tema": "Paraíba e João Pessoa",
+      "segmentos": [
+        "Todos",
+        "Comércio",
+        "Indústria"
+      ],
+      "areas": [
+        "Fiscal",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Refis do ICMS 2026: prazo de adesão prorrogado para 22 de dezembro",
+      "link": "https://www.sefaz.pb.gov.br/",
+      "resumo": "Aviso no site da SEFAZ-PB informa que, por decreto de 18/12/2026, o prazo de adesão ao Refis 2026 foi prorrogado até 22/12/2026. O programa alcança débitos de ICMS vencidos até 30/06/2026, inscritos ou não em dívida ativa, inclusive em cobrança judicial (Convênio ICMS 92/2026). Segundo o Portal Contábeis (18/12), há redução de 100% em multas e juros de mora e de 95% em multas por obrigações acessórias.",
+      "quem": "Empresas inscritas na Paraíba com ICMS vencido até 30/06/2026 em aberto.",
+      "acao": "Listar os clientes paraibanos com ICMS em atraso e decidir hoje quem adere; a adesão é pelo SEFAZ Virtual. Como 22/12 é terça-feira, não há fim de semana no meio, mas convém aderir antes.",
+      "prazo": "2026-12-22",
+      "prazo_txt": "Adesão ao Refis do ICMS da Paraíba",
+      "nota": 5,
+      "obs": "A página da SEFAZ-PB não traz data na lista (data da leitura); o número do decreto não aparece. O Portal Contábeis, antes da prorrogação, falava em pagamento em cota única até 23/12: conferir as condições no SEFAZ Virtual."
+    },
     {
       "id": "nr1-stf",
       "data": "2026-12-18",
@@ -471,26 +497,6 @@
       "prazo_txt": "Dirbi de janeiro de 2027"
     },
     {
-      "id": "rf-dividendos",
-      "data": "2026-12-08",
-      "fonte": "Receita Federal",
-      "tipo": "oficial",
-      "tema": "Dividendos e IR",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Contábil",
-        "Financeiro e BPO"
-      ],
-      "titulo": "Receita prorroga consulta pública sobre a tributação das altas rendas e dos lucros e dividendos",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
-      "resumo": "A minuta de instrução normativa que regulamenta a Lei 15.270/2025 (IR mínimo das altas rendas e tributação de lucros e dividendos) recebia contribuições até 13/12.",
-      "quem": "Sócios que retiram lucros e pessoas de renda alta.",
-      "acao": "Acompanhar a versão final para orientar a distribuição de lucros e a retenção em 2027.",
-      "nota": 4
-    },
-    {
       "id": "mte-port2184",
       "data": "2026-12-11",
       "fonte": "Ministério do Trabalho e Emprego",
@@ -916,21 +922,21 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além do já lançado (até 18/12)."
+      "como": "Lida às 16h52: nada novo para clientes além do já lançado (até 18/12)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo para clientes além do já lançado."
+      "como": "Lida às 16h52: nada novo para clientes além do já lançado."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
-      "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "status": "ok",
+      "como": "Lida às 16h52: só itens já lançados; uma manchete sobre acordo de adiamento da reforma não abriu e ficou de fora."
     },
     {
       "nome": "Simples Nacional (CGSN)",
@@ -944,14 +950,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo para clientes."
+      "como": "Lida às 16h52: nada novo para clientes."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo para clientes (FGTS/MCMV e aprendizagem ficam de fora)."
+      "como": "Lida às 16h52: nada novo para clientes."
     },
     {
       "nome": "eSocial",
@@ -979,14 +985,14 @@
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo de tributos."
+      "como": "Lida às 16h52: Orçamento 2027 e LDO aprovados, sem efeito direto para clientes."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
-      "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "status": "ok",
+      "como": "Lida às 16h52: nada novo de tributos na primeira página."
     },
     {
       "nome": "Diário Oficial da União",
@@ -1006,8 +1012,8 @@
       "nome": "SEFAZ-PB",
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
-      "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "status": "ok",
+      "como": "Lida às 16h52: Refis do ICMS prorrogado até 22/12 (lançado)."
     },
     {
       "nome": "Prefeitura de João Pessoa",
@@ -1041,8 +1047,8 @@
       "nome": "Portal Contábeis",
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
-      "status": "parcial",
-      "como": "Lida às 6h52 sem datas na lista; aberta a matéria da NR-1 (18/12)."
+      "status": "ok",
+      "como": "Lida às 16h52 sem datas na lista; nada novo além do já lançado."
     }
   ]
 }
