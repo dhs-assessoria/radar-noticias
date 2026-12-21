@@ -1,9 +1,14 @@
 {
-  "atualizado_em": "2026-12-21T06:55:00-03:00",
-  "janela": "24/11 a 20/12/2026",
-  "proxima": "17h",
-  "titulo": "Refis do ICMS da Paraíba vence amanhã (22/12); fim do CFOP 5.929 na NF-e",
+  "atualizado_em": "2026-12-21T16:55:00-03:00",
+  "janela": "24/11 a 21/12/2026",
+  "proxima": "7h",
+  "titulo": "STF adia CBS para 1º/03/2027; Refis do ICMS da Paraíba vence amanhã",
   "destaques": [
+    {
+      "id": "cbs-adiamento",
+      "pauta": "CBS só começa em 1º de março: o que muda em janeiro e fevereiro",
+      "porque": "Decisão do STF de hoje muda o calendário de todo cliente fora do Simples; PIS e Cofins seguem até fevereiro (Plenário ainda vai referendar)."
+    },
     {
       "id": "sefaz-pb-refis",
       "pauta": "Refis do ICMS da Paraíba: adesão vence amanhã (22/12)",
@@ -16,16 +21,65 @@
     },
     {
       "id": "rf-cbs-prazo",
-      "pauta": "CBS e IBS em 2027: o novo calendário de pagamento muda o fluxo de caixa",
-      "porque": "Ato conjunto novo e oficial, afeta todo cliente fora do Simples e dá a escolha entre pagar o saldo cheio ou o estimado."
+      "pauta": "CBS e IBS em 2027: calendário de pagamento e o adiamento para março",
+      "porque": "Ato conjunto oficial muda o fluxo de caixa de clientes fora do Simples; o novo início em 1º/03 pode reajustar a conta."
     },
     {
       "id": "in2356",
       "pauta": "Retenção na fonte em 2027: PIS e Cofins saem, fica só a CSLL de 1%",
-      "porque": "Muda o valor retido em nota de todo prestador de serviço fora do Simples a partir de 1º/01/2027 (texto oficial ainda a conferir)."
+      "porque": "Muda o valor retido em nota de todo prestador fora do Simples (texto oficial a conferir e data pode acompanhar o adiamento)."
     }
   ],
   "itens": [
+    {
+      "id": "cbs-adiamento",
+      "data": "2026-12-21",
+      "fonte": "Supremo Tribunal Federal",
+      "via": "Agência Brasil",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Contábil",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+      "resumo": "Em 21/12, o ministro Dias Toffoli (STF) homologou acordo entre a União, o Comitê Gestor do IBS e confederações do setor produtivo (ADIs 8.053 e 8.071): a cobrança efetiva da CBS, as novas alíquotas do IBS e o Imposto Seletivo passam de 1º/01 para 1º/03/2027. Em janeiro e fevereiro seguem as regras de 31/12/2026 (PIS/Pasep, Cofins, IPI, IOF sobre seguros, ICMS e ISS). A decisão vale desde já, mas ainda será analisada pelo Plenário do STF em sessão virtual extraordinária.",
+      "quem": "Todo cliente fora do Simples, que recolheria CBS em janeiro, e quem emite documentos fiscais com CBS e IBS.",
+      "acao": "Manter PIS e Cofins na apuração de janeiro e fevereiro de 2027 e rever o calendário e a parametrização de CBS para março. Esperar o referendo do Plenário e as orientações da Receita e do Comitê Gestor antes de mudar sistemas e avisar clientes por escrito.",
+      "prazo": "2027-03-01",
+      "prazo_txt": "Nova data de início da CBS, das novas alíquotas do IBS e do Imposto Seletivo",
+      "nota": 5,
+      "carrossel": "1 CBS 25 dias",
+      "obs": "Lido na Agência Brasil e no Portal Contábeis (21/12); a data de 28/02 para PIS/Cofins vem do Portal Contábeis. Texto da decisão e do acordo no STF não conferido; o Plenário ainda vai referendar. Os itens que citam CBS em 1º/01/2027 devem ser lidos à luz desta decisão."
+    },
+    {
+      "id": "lc242",
+      "data": "2026-12-21",
+      "fonte": "Senado Federal",
+      "tipo": "oficial",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Serviços",
+        "Transporte"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "Lei muda tributação de bens culturais e passagens aéreas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
+      "resumo": "A Lei Complementar 242/2026, publicada em edição extra do DOU em 18/12, fixa que no transporte aéreo regular a passagem leva as alíquotas de IBS e CBS da data da emissão. Recursos de projetos culturais ficam isentos de IR e CSLL e fora da receita bruta do Simples, a partir de 1º/01/2027.",
+      "quem": "Companhias aéreas e agências, e empresas e proponentes de projetos culturais, audiovisuais e esportivos.",
+      "acao": "Avisar clientes com projetos culturais que a isenção vale a partir de 1º/01/2027; a remuneração dos responsáveis continua tributada.",
+      "prazo": "2027-01-01",
+      "prazo_txt": "Isenção de IR e CSLL sobre recursos de projetos culturais",
+      "nota": 3,
+      "obs": "A notícia não informa a vigência das regras de passagens aéreas, e a data de 1º/03/2027 do acordo do STF pode mudar o efeito prático."
+    },
     {
       "id": "sefaz-pb-refis",
       "data": "2026-12-20",
@@ -114,7 +168,7 @@
       "prazo": "2027-01-01",
       "prazo_txt": "Novas regras de retenção valem a partir de 1º/01/2027",
       "nota": 4,
-      "obs": "Texto oficial da IN no DOU não conferido (a matéria só linka a pesquisa do DOU); datas e alíquotas conforme o portal, a confirmar na norma."
+      "obs": "Texto oficial da IN no DOU não conferido (a matéria só linka a pesquisa do DOU); datas e alíquotas conforme o portal, a confirmar na norma. Em 21/12 o STF adiou a CBS para 1º/03/2027; conferir se a mudança nas retenções acompanha o adiamento."
     },
     {
       "id": "stf-cbs",
@@ -133,10 +187,10 @@
       "link": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
       "resumo": "Segundo o portal, o plenário virtual do STF votou por 6 a 0 (em 17/12) para manter a liminar do ministro Toffoli nas ADIs 8.053 e 8.071, sem adiar a cobrança nem exigir a noventena. A CBS começa a ser cobrada em 1º/01/2027, em substituição a PIS e Cofins; o mérito das ações será julgado depois.",
       "quem": "Todo cliente fora do Simples, que passa a recolher CBS em 2027.",
-      "acao": "Tratar o calendário de 2027 como mantido: seguir preparando sistemas, notas fiscais e fluxo de caixa dos clientes para a CBS.",
+      "acao": "Atenção: em 21/12 o STF homologou acordo que adia a cobrança da CBS para 1º/03/2027 (ver item acima). Seguir preparando sistemas e notas fiscais, mas com a nova data.",
       "nota": 4,
       "carrossel": "1 CBS 25 dias",
-      "obs": "Decisão do STF não conferida em fonte oficial; dados conforme o Portal Contábeis (18/12)."
+      "obs": "Decisão do STF não conferida em fonte oficial; dados conforme o Portal Contábeis (18/12). Superado em parte pela homologação de 21/12 (adiamento para 1º/03/2027)."
     },
     {
       "id": "rf-cartilha-cbs",
@@ -701,7 +755,7 @@
       "acao": "Atualizar o calendário de vencimentos de 2027 dos clientes fora do Simples e definir, caso a caso, entre pagar o saldo cheio no mês seguinte ou recolher o estimado e acertar depois. Vencimento em dia não útil vai para o dia útil anterior.",
       "prazo_txt": "Regime transitório vale para apurações de jan a out/2027",
       "nota": 4,
-      "obs": "Notícia datada de 16/12/2026; o texto diz que o ato foi publicado em edição extra do DOU na terça (15/12). Texto do ato no DOU não conferido."
+      "obs": "Notícia datada de 16/12/2026; o texto diz que o ato foi publicado em edição extra do DOU na terça (15/12). Texto do ato no DOU não conferido. Em 21/12 o STF homologou adiamento do início da CBS para 1º/03/2027; conferir se os prazos deste ato serão reajustados."
     },
     {
       "id": "rf-portal-rtc",
@@ -836,9 +890,9 @@
     },
     {
       "id": "pl-teto-simples",
-      "data": "2026-12-18",
-      "fonte": "Portal Contábeis",
-      "tipo": "portal",
+      "data": "2026-12-21",
+      "fonte": "Câmara dos Deputados",
+      "tipo": "oficial",
       "tema": "Legislativo",
       "segmentos": [
         "Todos"
@@ -847,13 +901,13 @@
         "Fiscal",
         "Contábil"
       ],
-      "titulo": "Governo tenta adiar votação sobre novo teto do Simples Nacional",
-      "link": "https://www.contabeis.com.br/noticias/81934/simples-nacional-governo-tenta-adiar-votacao-do-teto/",
-      "resumo": "Projeto na Câmara eleva o limite do Simples de R$ 4,8 milhões para R$ 7 milhões, de forma gradual em três anos. O relator ainda não apresentou parecer; o governo tenta adiar a votação, estima impacto de R$ 50 bilhões e diz que vetaria sem compensação.",
+      "titulo": "Câmara deixa para 2027 a votação sobre atualização do Simples Nacional",
+      "link": "https://www.camara.leg.br/noticias/1331940-projetos-sobre-simples-misoginia-e-reducao-da-maioridade-penal-ficam-para-2027-diz-motta",
+      "resumo": "Segundo o presidente da Câmara, Hugo Motta (21/12), a votação da atualização do Simples Nacional fica para 2027; ele quer aprovar sem impacto fiscal. O trabalho do relator Jorge Goetten no PLP 108/21 e em outras propostas servirá de base. Antes, o portal informava projeto para elevar o teto de R$ 4,8 milhões a R$ 7 milhões, com governo tentando adiar.",
       "quem": "Clientes do Simples perto do teto e empresas planejando enquadramento.",
-      "acao": "Acompanhar; nada muda até a lei ser aprovada e sancionada. Não prometer ao cliente o novo teto.",
+      "acao": "Nada muda em 2027 no teto do Simples por ora. Não prometer ao cliente novo teto.",
       "nota": 3,
-      "obs": "Matéria do portal; tramitação não conferida no site da Câmara."
+      "obs": "Valor do teto não consta na reportagem da Câmara; o de R$ 7 milhões vem do Portal Contábeis (18/12)."
     }
   ],
   "fontes": [
@@ -862,14 +916,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo para clientes além do já lançado (até 18/12)."
+      "como": "Lida às 16h52: nada novo para clientes (últimas notícias de 21/12 são aduana e concurso)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além do já lançado (até 18/12)."
+      "como": "Lida às 16h52: nada novo além do já lançado (até 21/12)."
     },
     {
       "nome": "Comitê Gestor do IBS",
@@ -911,7 +965,7 @@
       "tipo": "oficial",
       "url": "https://www.bcb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Agência Brasil lida às 16h52 só sobre o adiamento da CBS; itens anteriores mantidos."
     },
     {
       "nome": "IBGE",
@@ -925,14 +979,14 @@
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo de tributos ou trabalho."
+      "como": "Lida às 16h52: LC 242/2026 lançada; Orçamento e LDO fora do filtro."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo de tributos na primeira página."
+      "como": "Lida às 16h52: Simples fica para 2027 (lançado)."
     },
     {
       "nome": "Diário Oficial da União",
@@ -953,7 +1007,7 @@
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
       "status": "ok",
-      "como": "Lida às 6h52: Refis do ICMS (lançado) e aviso do CFOP 5.929 (novo)."
+      "como": "Lida às 16h52: nada novo além do Refis e do CFOP 5.929; IPVA 2027 fora do filtro."
     },
     {
       "nome": "Prefeitura de João Pessoa",
@@ -988,7 +1042,7 @@
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "ok",
-      "como": "Lida às 16h52 sem datas na lista; nada novo além do já lançado."
+      "como": "Lida às 16h52 sem datas na lista; adiamento da CBS conferido na Agência Brasil."
     }
   ]
 }
