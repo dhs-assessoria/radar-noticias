@@ -1,18 +1,18 @@
 {
-  "atualizado_em": "2026-12-20T16:55:00-03:00",
+  "atualizado_em": "2026-12-21T06:55:00-03:00",
   "janela": "24/11 a 20/12/2026",
-  "proxima": "7h",
-  "titulo": "Refis do ICMS da Paraíba vai até terça (22/12); prazos de hoje seguem",
+  "proxima": "17h",
+  "titulo": "Refis do ICMS da Paraíba vence amanhã (22/12); fim do CFOP 5.929 na NF-e",
   "destaques": [
+    {
+      "id": "sefaz-pb-refis",
+      "pauta": "Refis do ICMS da Paraíba: adesão vence amanhã (22/12)",
+      "porque": "Perdão de multas e juros para ICMS vencido até 30/06/2026, prazo de um dia e clientes paraibanos."
+    },
     {
       "id": "esocial-6x1",
       "pauta": "Jornada de 42 horas: o que sua empresa precisa fazer até 15 de janeiro",
       "porque": "Atinge todo cliente com empregado, vale desde 16/12 e tem prazo no eSocial."
-    },
-    {
-      "id": "rf-cancel-simples",
-      "pauta": "Simples em 2027: o prazo para mudar de ideia termina hoje (20/12)",
-      "porque": "Vale para todo cliente do Simples, o cancelamento não tem volta e o prazo cai num domingo."
     },
     {
       "id": "rf-cbs-prazo",
@@ -20,19 +20,9 @@
       "porque": "Ato conjunto novo e oficial, afeta todo cliente fora do Simples e dá a escolha entre pagar o saldo cheio ou o estimado."
     },
     {
-      "id": "sefaz-pb-refis",
-      "pauta": "Refis do ICMS da Paraíba prorrogado: adesão até terça (22/12)",
-      "porque": "Perdão de multas e juros para ICMS vencido até 30/06/2026, com prazo curto e clientes paraibanos."
-    },
-    {
       "id": "in2356",
       "pauta": "Retenção na fonte em 2027: PIS e Cofins saem, fica só a CSLL de 1%",
       "porque": "Muda o valor retido em nota de todo prestador de serviço fora do Simples a partir de 1º/01/2027 (texto oficial ainda a conferir)."
-    },
-    {
-      "id": "mte-13",
-      "pauta": "13º salário: a segunda parcela vence hoje (20/12), domingo",
-      "porque": "Prazo legal cai em domingo e a data segura (sexta, 18/12) já passou: quem não pagou deve regularizar já."
     }
   ],
   "itens": [
@@ -61,6 +51,26 @@
       "prazo_txt": "Adesão ao Refis do ICMS da Paraíba",
       "nota": 5,
       "obs": "A página da SEFAZ-PB não traz data na lista (data da leitura); o número do decreto não aparece. O Portal Contábeis, antes da prorrogação, falava em pagamento em cota única até 23/12: conferir as condições no SEFAZ Virtual."
+    },
+    {
+      "id": "sefaz-pb-cfop5929",
+      "data": "2026-12-09",
+      "fonte": "SEFAZ-PB",
+      "tipo": "oficial",
+      "tema": "Paraíba e João Pessoa",
+      "segmentos": [
+        "Comércio"
+      ],
+      "areas": [
+        "Fiscal"
+      ],
+      "titulo": "SEFAZ-PB comunica extinção do CFOP 5.929 a partir de 14 de dezembro",
+      "link": "https://www.sefaz.pb.gov.br/announcements/18223-sefaz-pb-comunica-extincao-do-cfop-5-929-a-partir-de-14-de-dezembro",
+      "resumo": "Pelo Ajuste SINIEF 29/26, o CFOP 5.929 não pode mais referenciar NFC-e (modelo 65) em NF-e. Quem emitia NFC-e a cada venda e, no fim do mês, uma NF-e modelo 55 com esse CFOP deve emitir NF-e modelo 55 com DANFE simplificado tipo 2 por venda.",
+      "quem": "Clientes do comércio na Paraíba que lançam NF-e mensal com CFOP 5.929 sobre vendas na NFC-e.",
+      "acao": "Identificar clientes que usam o procedimento e orientar a mudança de emissão no sistema de notas.",
+      "nota": 3,
+      "obs": "Aviso publicado em 09/12/2026; lançado na leitura de 21/12."
     },
     {
       "id": "nr1-stf",
@@ -298,29 +308,6 @@
       "prazo_txt": "S-2206 de todos os contratos com a nova jornada",
       "nota": 5,
       "obs": "A jornada nova vale desde 16/12/2026. O prazo de 15/01 é só para informar ao eSocial."
-    },
-    {
-      "id": "mte-13",
-      "data": "2026-12-02",
-      "fonte": "Ministério do Trabalho e Emprego",
-      "tipo": "oficial",
-      "tema": "Trabalhista e eSocial",
-      "segmentos": [
-        "Todos",
-        "Empregador doméstico"
-      ],
-      "areas": [
-        "Departamento pessoal",
-        "Financeiro e BPO"
-      ],
-      "titulo": "Décimo terceiro salário: saiba quem tem direito, como calcular e quando receber",
-      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber",
-      "resumo": "A segunda parcela do 13º deve ser paga até 20 de dezembro, com desconto de INSS e IR quando aplicáveis. Para quem recebe parte variável, o ajuste final vai até 10 de janeiro.",
-      "quem": "Todo empregador com folha, inclusive o doméstico.",
-      "acao": "O dia 20/12/2026 cai num domingo, e a notícia não diz o que fazer nesse caso. O mais seguro é programar o pagamento até sexta, 18/12, e confirmar que o caixa dos clientes do BPO cobre essa saída.",
-      "prazo": "2026-12-20",
-      "prazo_txt": "2ª parcela do 13º salário",
-      "nota": 5
     },
     {
       "id": "cgsn-196",
@@ -648,30 +635,6 @@
       "obs": "Datas e valores lidos no Portal Contábeis; o link oficial do decreto foi achado no Planalto, sem conferir o texto inteiro."
     },
     {
-      "id": "rf-cancel-simples",
-      "data": "2026-12-15",
-      "fonte": "Receita Federal",
-      "tipo": "oficial",
-      "tema": "Simples e MEI",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Fiscal",
-        "Legal e societário"
-      ],
-      "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
-      "resumo": "Termina no domingo, 20/12/2026, o prazo para cancelar a opção pelo Simples Nacional em 2027 e a opção pelo regime regular do IBS e da CBS no 1º semestre de 2027 (Simples Híbrido). Os cancelamentos são irretratáveis. Cancelar o Híbrido não tira a empresa do Simples: IBS e CBS voltam para o DAS (Simples Puro).",
-      "quem": "Microempresas e empresas de pequeno porte que fizeram essas opções para 2027.",
-      "acao": "Rever com cada cliente do Simples se mantém as opções feitas; quem quiser manter não faz nada. Para cancelar, usar o Portal do Simples Nacional ou o serviço \"Escolher Regime de Apuração do IBS e da CBS\" no gov.br, de preferência até sexta, 18/12, como a própria Receita recomenda não deixar para o domingo.",
-      "prazo": "2026-12-20",
-      "prazo_txt": "Cancelar opção pelo Simples ou pelo Simples Híbrido em 2027",
-      "nota": 5,
-      "carrossel": "Carrossel 2 (Simples)",
-      "obs": "Prazos da Resolução CGSN 194."
-    },
-    {
       "id": "rf-cnpj-tecnico",
       "data": "2026-12-15",
       "fonte": "Receita Federal",
@@ -739,29 +702,6 @@
       "prazo_txt": "Regime transitório vale para apurações de jan a out/2027",
       "nota": 4,
       "obs": "Notícia datada de 16/12/2026; o texto diz que o ato foi publicado em edição extra do DOU na terça (15/12). Texto do ato no DOU não conferido."
-    },
-    {
-      "id": "rf-receitas-ant",
-      "data": "2026-12-16",
-      "fonte": "Receita Federal",
-      "tipo": "oficial",
-      "tema": "Simples e MEI",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Fiscal",
-        "Contábil"
-      ],
-      "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
-      "resumo": "Quem passa a recolher pelo Simples em 01/01/2027 deve conferir, corrigir ou complementar receita bruta e folha de salários no módulo \"Receitas Anteriores à Opção\" do PGDAS-D. Até 20/12/2026 vale para dez/2025 a nov/2026; até 20/01/2027, para dez/2026. Sem manifestação, os valores pré-preenchidos entram no cálculo da alíquota efetiva.",
-      "quem": "Empresas que entram no Simples em 2027, que não estiveram enquadradas em 2026, ficaram só parte do ano ou foram desenquadradas do Simei. Dispensadas as abertas em 2026 que ficaram no Simples desde o CNPJ.",
-      "acao": "Levantar os clientes que entram no Simples em 2027 e conferir os dados no PGDAS-D antes de domingo (20/12); como cai em fim de semana, a Receita não diz o que fazer, então vale antecipar para sexta (18/12). Dados errados podem afetar documentos fiscais e gerar diferença a pagar.",
-      "prazo": "2026-12-20",
-      "prazo_txt": "Conferir receitas anteriores à opção (dez/2025 a nov/2026)",
-      "nota": 5,
-      "carrossel": "Carrossel 2 (Simples)"
     },
     {
       "id": "rf-portal-rtc",
@@ -922,21 +862,21 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo para clientes além do já lançado (até 18/12)."
+      "como": "Lida às 6h52: nada novo para clientes além do já lançado (até 18/12)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo para clientes além do já lançado."
+      "como": "Lida às 6h52: nada novo além do já lançado (até 18/12)."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
-      "status": "ok",
-      "como": "Lida às 16h52: só itens já lançados; uma manchete sobre acordo de adiamento da reforma não abriu e ficou de fora."
+      "status": "parcial",
+      "como": "Lida às 6h52 sem datas na lista; só itens já lançados."
     },
     {
       "nome": "Simples Nacional (CGSN)",
@@ -957,7 +897,7 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo para clientes."
+      "como": "Lida às 6h52: nada novo para clientes."
     },
     {
       "nome": "eSocial",
@@ -985,7 +925,7 @@
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: Orçamento 2027 e LDO aprovados, sem efeito direto para clientes."
+      "como": "Lida às 6h52: nada novo de tributos ou trabalho."
     },
     {
       "nome": "Câmara dos Deputados",
@@ -1013,7 +953,7 @@
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
       "status": "ok",
-      "como": "Lida às 16h52: Refis do ICMS prorrogado até 22/12 (lançado)."
+      "como": "Lida às 6h52: Refis do ICMS (lançado) e aviso do CFOP 5.929 (novo)."
     },
     {
       "nome": "Prefeitura de João Pessoa",
