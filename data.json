@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-22T06:52:00-03:00",
+  "atualizado_em": "2026-12-22T16:52:00-03:00",
   "janela": "24/11 a 22/12/2026",
-  "proxima": "17h",
-  "titulo": "Refis do ICMS da Paraíba vence hoje; PGFN suspende prazos até 20/01",
+  "proxima": "7h",
+  "titulo": "Perdão automático das dívidas do MEI com a PGFN começa em 1º de janeiro",
   "destaques": [
     {
       "id": "cbs-adiamento",
@@ -18,6 +18,11 @@
       "id": "esocial-6x1",
       "pauta": "Jornada de 42 horas: o que sua empresa precisa fazer até 15 de janeiro",
       "porque": "Atinge todo cliente com empregado, vale desde 16/12 e tem prazo no eSocial."
+    },
+    {
+      "id": "pgfn-mei-perdao",
+      "pauta": "Perdão das dívidas do MEI: automático, sem taxa, e só vale se o DAS de 2027 estiver em dia",
+      "porque": "Atinge todo cliente MEI com DAS atrasado e abre risco de golpe; vale desde 1º/01/2027 e exige DAS em dia de janeiro a junho."
     },
     {
       "id": "rf-cbs-prazo",
@@ -798,27 +803,6 @@
       "obs": "Projeto em tramitação, ainda não é lei."
     },
     {
-      "id": "rf-produtor-cnpj",
-      "data": "2026-12-17",
-      "fonte": "Receita Federal",
-      "tipo": "oficial",
-      "tema": "Reforma tributária",
-      "segmentos": [
-        "Agro e cooperativas"
-      ],
-      "areas": [
-        "Fiscal",
-        "Legal e societário"
-      ],
-      "titulo": "Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas",
-      "resumo": "A inscrição no CNPJ do produtor rural pessoa física, antes só em SP e AL, passou a valer para todos os estados. Quem opta pelo regime regular de IBS e CBS usa o serviço \"Escolher Regime de Apuração IBS/CBS\" no portal nacional; a opção vale a partir do primeiro dia do mês seguinte. Já inscritos e obrigados (receita a partir de R$ 3,6 milhões) não precisam alterar o cadastro.",
-      "quem": "Produtores rurais pessoa física, obrigados ou que queiram optar pelo regime regular de IBS e CBS.",
-      "acao": "Ver quais clientes do agro têm receita perto de R$ 3,6 milhões ou querem optar pelo regime regular, e orientar a opção pelo portal.",
-      "nota": 3,
-      "obs": "A notícia não traz prazo final nem número de ato."
-    },
-    {
       "id": "rf-irpf-residual",
       "data": "2026-12-18",
       "fonte": "Receita Federal",
@@ -905,6 +889,29 @@
       "prazo_txt": "Fim da suspensão dos prazos na PGFN",
       "nota": 3,
       "obs": "Texto lido na notícia da PGFN; a portaria em si (DOU) não foi aberta."
+    },
+    {
+      "id": "pgfn-mei-perdao",
+      "data": "2026-12-22",
+      "fonte": "PGFN",
+      "tipo": "oficial",
+      "tema": "Simples e MEI",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+      "resumo": "Dívidas de contribuição previdenciária do MEI (código 1573) vencidas até 13/10/2026, na dívida ativa ou na Receita, serão perdoadas automaticamente a partir de 1º/01/2027 (LC 238/2026 e Portaria Conjunta PGFN/RFB 740/2026). Quem discute a dívida na Justiça precisa desistir da ação, sem honorários; valores já pagos não são devolvidos.",
+      "quem": "MEIs com DAS em atraso até 13/10/2026 (a PGFN estima cerca de 4 milhões).",
+      "acao": "Avisar os clientes MEI de que não há taxa nem pedido e conferir o extrato zerado no Regularize a partir de 10/01/2027. Para manter o perdão, o DAS-MEI de janeiro a junho de 2027 deve ser pago em dia, entre 20/02 e 20/07/2027.",
+      "prazo": "2027-01-10",
+      "prazo_txt": "Conferir o extrato no Regularize (a partir de 10/01)",
+      "nota": 4,
+      "obs": "Texto lido na página da PGFN; a mesma notícia saiu no site do Ministério da Fazenda."
     }
   ],
   "fontes": [
@@ -913,14 +920,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 6h52: últimas notícias de 21/12 são aduana e concurso; nada novo para clientes."
+      "como": "Lida às 16h52: última de 21/12 é o lote residual do IRPF (já lançado); nada novo."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: arrecadação de novembro e Tesouro fora do filtro; resto já lançado."
+      "como": "Lida às 16h52: perdão do MEI (lançado); arrecadação e Tesouro fora do filtro."
     },
     {
       "nome": "Comitê Gestor do IBS",
@@ -941,14 +948,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: Portaria 3.759 lançada."
+      "como": "Lida às 16h52: perdão do MEI lançado; Portaria 3.759 já lançada."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo para clientes."
+      "como": "Lida às 16h52: nada novo para clientes (leitura parcial, páginas até 18/12)."
     },
     {
       "nome": "eSocial",
@@ -976,14 +983,14 @@
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: notícias de 21/12 sobre trabalho no serviço público e carne fora do filtro."
+      "como": "Lida às 16h52: nada novo no filtro (serviço público, brigadista e BRB fora)."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
       "status": "ok",
-      "como": "Lida às 6h52: Simples fica para 2027 (já lançado)."
+      "como": "Lida às 16h52: nada novo no filtro."
     },
     {
       "nome": "Diário Oficial da União",
@@ -1004,7 +1011,7 @@
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além do Refis e do CFOP 5.929; IPVA 2027 fora do filtro."
+      "como": "Lida às 16h52: nada novo além do Refis (prazo vence hoje) e do CFOP 5.929."
     },
     {
       "nome": "Prefeitura de João Pessoa",
