@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-23T06:52:00-03:00",
+  "atualizado_em": "2026-12-23T16:52:00-03:00",
   "janela": "24/11 a 22/12/2026",
-  "proxima": "17h",
-  "titulo": "Lei das big techs é sancionada: Cide-Digital de 5% e CSLL maior para bancos",
+  "proxima": "7h",
+  "titulo": "CGSN 199 define ajuste de IBS e CBS no Simples a partir de 2027",
   "destaques": [
     {
       "id": "cbs-adiamento",
@@ -10,9 +10,9 @@
       "porque": "Decisão do STF (21/12) muda o calendário de todo cliente fora do Simples; PIS e Cofins seguem até fevereiro (Plenário ainda vai referendar)."
     },
     {
-      "id": "sefaz-pb-refis",
-      "pauta": "Refis do ICMS da Paraíba: adesão vence hoje (22/12)",
-      "porque": "Perdão de multas e juros para ICMS vencido até 30/06/2026, prazo de um dia e clientes paraibanos."
+      "id": "cgsn-199",
+      "pauta": "Simples em 2027: como ajustar IBS e CBS quando a nota não traz os dados",
+      "porque": "Resolução CGSN 199 (segundo o portal; texto oficial a conferir) atinge todo cliente do Simples e vale desde 1º/01/2027."
     },
     {
       "id": "esocial-6x1",
@@ -84,32 +84,6 @@
       "prazo_txt": "Isenção de IR e CSLL sobre recursos de projetos culturais",
       "nota": 3,
       "obs": "A notícia não informa a vigência das regras de passagens aéreas, e a data de 1º/03/2027 do acordo do STF pode mudar o efeito prático."
-    },
-    {
-      "id": "sefaz-pb-refis",
-      "data": "2026-12-20",
-      "data_aprox": true,
-      "fonte": "SEFAZ-PB",
-      "tipo": "oficial",
-      "tema": "Paraíba e João Pessoa",
-      "segmentos": [
-        "Todos",
-        "Comércio",
-        "Indústria"
-      ],
-      "areas": [
-        "Fiscal",
-        "Financeiro e BPO"
-      ],
-      "titulo": "Refis do ICMS 2026: prazo de adesão prorrogado para 22 de dezembro",
-      "link": "https://www.sefaz.pb.gov.br/",
-      "resumo": "Aviso no site da SEFAZ-PB informa que, por decreto de 18/12/2026, o prazo de adesão ao Refis 2026 foi prorrogado até 22/12/2026. O programa alcança débitos de ICMS vencidos até 30/06/2026, inscritos ou não em dívida ativa, inclusive em cobrança judicial (Convênio ICMS 92/2026). Segundo o Portal Contábeis (18/12), há redução de 100% em multas e juros de mora e de 95% em multas por obrigações acessórias.",
-      "quem": "Empresas inscritas na Paraíba com ICMS vencido até 30/06/2026 em aberto.",
-      "acao": "Listar os clientes paraibanos com ICMS em atraso e decidir hoje, último dia, quem adere; a adesão é pelo SEFAZ Virtual. Como 22/12 é terça-feira, não há fim de semana no meio, mas convém aderir antes.",
-      "prazo": "2026-12-22",
-      "prazo_txt": "Adesão ao Refis do ICMS da Paraíba",
-      "nota": 5,
-      "obs": "A página da SEFAZ-PB não traz data na lista (data da leitura); o número do decreto não aparece. O Portal Contábeis, antes da prorrogação, falava em pagamento em cota única até 23/12: conferir as condições no SEFAZ Virtual."
     },
     {
       "id": "sefaz-pb-cfop5929",
@@ -915,6 +889,29 @@
       "prazo_txt": "Conferir o extrato no Regularize (a partir de 10/01)",
       "nota": 4,
       "obs": "Texto lido na página da PGFN; a mesma notícia saiu no site do Ministério da Fazenda."
+    },
+    {
+      "id": "cgsn-199",
+      "data": "2026-12-22",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Simples e MEI",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Contábil"
+      ],
+      "titulo": "Empresas do Simples deverão corrigir apuração de IBS e CBS quando faltarem dados fiscais",
+      "link": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
+      "resumo": "Segundo o portal, a Resolução CGSN nº 199 (de 18/12, publicada em edição extra do DOU em 22/12) manda o optante ajustar a apuração assistida de IBS e CBS quando o documento fiscal eletrônico não permitir o cálculo correto. Enquanto faltarem dados de receita e folha de 12 meses, vale a primeira faixa do anexo e fator r de 0,28.",
+      "quem": "Microempresas e empresas de pequeno porte do Simples, inclusive quem sair do MEI em 2027.",
+      "acao": "Conferir se as notas de cada operação trazem os dados para calcular IBS e CBS e separar os períodos que precisarão de ajuste no PGDAS-D.",
+      "prazo": "2027-01-01",
+      "prazo_txt": "Efeitos da resolução a partir de 1º/01/2027",
+      "nota": 4,
+      "obs": "Texto oficial da Resolução CGSN 199 não foi conferido (não localizado nas fontes oficiais nesta leitura)."
     }
   ],
   "fontes": [
@@ -923,133 +920,133 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
+      "como": "Lida às 16h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
+      "como": "Lida às 16h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Simples Nacional (CGSN)",
       "tipo": "oficial",
       "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "PGFN",
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
+      "como": "Lida às 16h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "eSocial",
       "tipo": "oficial",
       "url": "https://www.gov.br/esocial/pt-br/noticias",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Banco Central",
       "tipo": "oficial",
       "url": "https://www.bcb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "IBGE",
       "tipo": "oficial",
       "url": "https://agenciadenoticias.ibge.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Senado Federal",
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
+      "como": "Lida às 16h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Diário Oficial da União",
       "tipo": "oficial",
       "url": "https://www.in.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Confaz",
       "tipo": "oficial",
       "url": "https://www.confaz.fazenda.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "SEFAZ-PB",
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Prefeitura de João Pessoa",
       "tipo": "oficial",
       "url": "https://www.joaopessoa.pb.gov.br",
       "status": "fora",
-      "como": "Não relida nesta rodada; o site recusou a leitura em 14/12."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "CFC",
       "tipo": "oficial",
       "url": "https://cfc.org.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "ANS",
       "tipo": "oficial",
       "url": "https://www.gov.br/ans/pt-br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Ministério do Empreendedorismo (MEMP)",
       "tipo": "oficial",
       "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
       "status": "fora",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Portal Contábeis",
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "ok",
-      "como": "Lida às 6h52 sem datas na lista; só a sanção da lei das big techs mudou um item."
+      "como": "Lida às 16h52 sem datas na lista; entrou a Resolução CGSN 199 (texto oficial não conferido)."
     }
   ]
 }
