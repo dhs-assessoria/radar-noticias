@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-22T16:52:00-03:00",
+  "atualizado_em": "2026-12-23T06:52:00-03:00",
   "janela": "24/11 a 22/12/2026",
-  "proxima": "7h",
-  "titulo": "Perdão automático das dívidas do MEI com a PGFN começa em 1º de janeiro",
+  "proxima": "17h",
+  "titulo": "Lei das big techs é sancionada: Cide-Digital de 5% e CSLL maior para bancos",
   "destaques": [
     {
       "id": "cbs-adiamento",
@@ -626,9 +626,9 @@
     },
     {
       "id": "senado-pl6155",
-      "data": "2026-12-11",
-      "fonte": "Senado Federal",
-      "tipo": "oficial",
+      "data": "2026-12-16",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
       "tema": "Legislativo",
       "segmentos": [
         "Todos",
@@ -638,12 +638,15 @@
         "Financeiro e BPO",
         "Fiscal"
       ],
-      "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
-      "resumo": "PL 6.155/2026 segue para sanção: Cide-Digital de 5%, CSLL de bancos de 20% para 25% a partir de abril de 2027 e IRRF de 5% para pessoa física em LCI, LCA e LIG. Títulos emitidos até 31/12/2026 seguem isentos.",
+      "titulo": "Sancionada a lei do ajuste fiscal que taxa big techs (Lei 15.588/2026)",
+      "link": "https://www.contabeis.com.br/noticias/81895/taxacao-das-big-techs-entenda-os-efeitos-para-consumidores/",
+      "resumo": "A Lei 15.588/2026 foi sancionada sem vetos e publicada em 16/12: Cide-Digital de 5% para grandes plataformas (cobrança a partir de 1º/04/2027), CSLL de bancos de 20% para 25% e IRRF de 5% para pessoa física em LCI, LCA e LIG. Títulos emitidos e integralizados até 31/12/2026 mantêm a isenção.",
       "quem": "Bancos e sócios que aplicam em LCI, LCA e LIG.",
-      "acao": "Se for sancionado, avisar os sócios dos clientes: títulos comprados até 31/12 seguem isentos e os novos terão IR de 5%.",
-      "nota": 3
+      "acao": "Avisar os sócios dos clientes: títulos de LCI, LCA e LIG adquiridos até 31/12 seguem isentos; os novos terão IR de 5%.",
+      "nota": 3,
+      "link_oficial": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
+      "fonte_oficial": "Senado Federal",
+      "obs": "Sanção lida no Portal Contábeis e em outros veículos; o texto da lei no DOU não foi conferido. Fontes divergem sobre o início da cobrança de bancos e investimentos (abril de 2027 ou 1º/01/2027)."
     },
     {
       "id": "stf-alvara",
@@ -920,21 +923,21 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 16h52: última de 21/12 é o lote residual do IRPF (já lançado); nada novo."
+      "como": "Lida às 6h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: perdão do MEI (lançado); arrecadação e Tesouro fora do filtro."
+      "como": "Lida às 6h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
       "status": "parcial",
-      "como": "Lida às 6h52 sem datas na lista; só itens já lançados."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Simples Nacional (CGSN)",
@@ -948,28 +951,28 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: perdão do MEI lançado; Portaria 3.759 já lançada."
+      "como": "Lida às 6h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
-      "status": "ok",
-      "como": "Lida às 16h52: nada novo para clientes (leitura parcial, páginas até 18/12)."
+      "status": "parcial",
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "eSocial",
       "tipo": "oficial",
       "url": "https://www.gov.br/esocial/pt-br/noticias",
-      "status": "ok",
-      "como": "Lida às 6h52: última notícia é de 27/11, já lançada."
+      "status": "parcial",
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Banco Central",
       "tipo": "oficial",
       "url": "https://www.bcb.gov.br",
       "status": "parcial",
-      "como": "Agência Brasil lida às 16h52 só sobre o adiamento da CBS; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "IBGE",
@@ -983,14 +986,14 @@
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo no filtro (serviço público, brigadista e BRB fora)."
+      "como": "Lida às 6h52: nada novo no filtro (aduana, arrecadação e itens já lançados ficam de fora)."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
-      "status": "ok",
-      "como": "Lida às 16h52: nada novo no filtro."
+      "status": "parcial",
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Diário Oficial da União",
@@ -1010,8 +1013,8 @@
       "nome": "SEFAZ-PB",
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
-      "status": "ok",
-      "como": "Lida às 16h52: nada novo além do Refis (prazo vence hoje) e do CFOP 5.929."
+      "status": "parcial",
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Prefeitura de João Pessoa",
@@ -1039,14 +1042,14 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
       "status": "fora",
-      "como": "A lista de notícias só carrega com JavaScript."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Portal Contábeis",
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "ok",
-      "como": "Lida às 6h52 sem datas na lista; nada novo além do já lançado."
+      "como": "Lida às 6h52 sem datas na lista; só a sanção da lei das big techs mudou um item."
     }
   ]
 }
