@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-24T16:52:00-03:00",
+  "atualizado_em": "2026-12-25T06:52:00-03:00",
   "janela": "24/11 a 24/12/2026",
-  "proxima": "7h",
-  "titulo": "Receita e Comitê Gestor confirmam CBS e IBS só em 1º/03/2027",
+  "proxima": "17h",
+  "titulo": "Salário mínimo de 2027 fixado em R$ 1.743; Beta da CBS reabre em 4/01",
   "destaques": [
     {
       "id": "rf-comunicado-cbs",
@@ -30,12 +30,58 @@
       "porque": "Atinge todo cliente MEI com DAS atrasado e abre risco de golpe; vale desde 1º/01/2027 e exige DAS em dia de janeiro a junho."
     },
     {
-      "id": "rf-cbs-prazo",
-      "pauta": "CBS e IBS em 2027: calendário de pagamento e o adiamento para março",
-      "porque": "Ato conjunto oficial muda o fluxo de caixa de clientes fora do Simples; o novo início em 1º/03 pode reajustar a conta."
+      "id": "salmin-2027",
+      "pauta": "Salário mínimo de 2027: R$ 1.743 e dois valores por hora",
+      "porque": "Atinge todo cliente com empregado e vale desde 1º/01/2027; o valor-hora muda de novo em 16/12/2027."
     }
   ],
   "itens": [
+    {
+      "id": "salmin-2027",
+      "data": "2026-12-24",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Departamento pessoal",
+        "Financeiro e BPO"
+      ],
+      "titulo": "Decreto nº 13.219 fixa salário mínimo de 2027 em R$ 1.743 e define dois valores por hora",
+      "link": "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/",
+      "resumo": "Segundo o portal, o decreto de 23/12/2026, publicado em edição extra do DOU, fixa o salário mínimo em R$ 1.743 por mês (R$ 58,10 por dia) a partir de 1º/01/2027. O valor por hora é R$ 8,30 (divisor 210, 42 horas semanais) de 1º/01 a 15/12/2027 e R$ 8,72 (divisor 200, 40 horas semanais) a partir de 16/12/2027.",
+      "quem": "Todo cliente com empregado, além de quem paga benefícios, pisos e contribuições atrelados ao salário mínimo.",
+      "acao": "Atualizar o salário mínimo e o valor-hora na folha de janeiro/2027 e rever pisos e contribuições vinculados ao mínimo.",
+      "prazo": "2027-01-01",
+      "prazo_txt": "Novo salário mínimo vale a partir de 1º/01/2027",
+      "nota": 5,
+      "obs": "Texto oficial do decreto (planalto.gov.br) não conferido nesta rodada: o site não abriu na sessão. Valores conforme o portal; o valor de R$ 1.743 já havia sido anunciado pelo governo."
+    },
+    {
+      "id": "cbs-beta-jan",
+      "data": "2026-12-24",
+      "fonte": "Portal Contábeis",
+      "tipo": "portal",
+      "tema": "Reforma tributária",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Fiscal",
+        "Contábil"
+      ],
+      "titulo": "Receita reabre ambiente beta da CBS em 4 de janeiro de 2027 para testes com documentos reais",
+      "link": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
+      "resumo": "Segundo o portal, que cita o comunicado conjunto da Receita e do Comitê Gestor do IBS, o ambiente Beta reabre em 4/01/2027 para consultas e testes de apuração com documentos fiscais reais; em janeiro e fevereiro são simulações. O Piloto segue disponível com documentos simulados. O Beta deve fechar de novo em meados de fevereiro; a operação definitiva começa em 1º/03/2027 e o módulo de ajuste simplificado em 16/04.",
+      "quem": "Empresas que vão apurar CBS e IBS, principalmente fora do Simples.",
+      "acao": "Reservar tempo em janeiro e fevereiro para testar a apuração no Beta com as notas reais dos clientes mais expostos.",
+      "prazo": "2027-01-04",
+      "prazo_txt": "Beta reabre em 4/01/2027",
+      "nota": 4,
+      "obs": "Comunicado conjunto oficial já lançado no item rf-comunicado-cbs; datas do Beta, Piloto e ajuste simplificado conforme o portal."
+    },
     {
       "id": "rf-comunicado-cbs",
       "data": "2026-12-24",
@@ -719,28 +765,6 @@
       "obs": "Notícia datada de 16/12/2026; o texto diz que o ato foi publicado em edição extra do DOU na terça (15/12). Texto do ato no DOU não conferido. Em 21/12 o STF homologou adiamento do início da CBS para 1º/03/2027; conferir se os prazos deste ato serão reajustados. Comunicado conjunto de 24/12 diz que os atos publicados serão ajustados nos próximos dias."
     },
     {
-      "id": "rf-portal-rtc",
-      "data": "2026-12-16",
-      "fonte": "Receita Federal",
-      "tipo": "oficial",
-      "tema": "Reforma tributária",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Fiscal"
-      ],
-      "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
-      "resumo": "O Portal Tributação sobre o Consumo (RTC) fica fora do ar até 31/12/2026, por causa da preparação dos sistemas para a reforma. O sistema de opção pelo Regime Regular do IBS e da CBS continua disponível para cancelar opções já feitas e consultar o histórico de solicitações.",
-      "quem": "Empresas do Simples e demais contribuintes que usam o portal RTC ou fizeram a opção pelo regime regular de IBS/CBS.",
-      "acao": "Não deixar para a última hora consultas ou cancelamentos de opção: o acesso é pelo Portal do Simples Nacional (card Opção pelo Regime Regular de IBS e CBS) ou pelo Portal de Serviços da Receita.",
-      "prazo": "2026-12-31",
-      "prazo_txt": "Portal RTC indisponível até esta data",
-      "nota": 3,
-      "obs": "A notícia não traz prazos de cancelamento da opção; diz que seguem os prazos legais de cada situação."
-    },
-    {
       "id": "sen-desenrola",
       "data": "2026-12-16",
       "fonte": "Senado Federal",
@@ -783,27 +807,6 @@
       "acao": "Acompanhar a tramitação na Câmara; por ora, nada muda nas regras vigentes. Conversar com clientes do agro sobre o impacto no caixa e no fluxo de créditos.",
       "nota": 3,
       "obs": "Projeto em tramitação, ainda não é lei."
-    },
-    {
-      "id": "rf-irpf-residual",
-      "data": "2026-12-18",
-      "fonte": "Receita Federal",
-      "tipo": "oficial",
-      "tema": "Dividendos e IR",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Fiscal"
-      ],
-      "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22",
-      "resumo": "A consulta abre às 9h de terça (22/12) e o crédito é feito ao longo de 30/12. São 141.594 restituições, somando R$ 498,5 milhões, de declarações 2026 entregues fora do prazo com pendências resolvidas e de exercícios anteriores. Consulta em \"Meu Imposto de Renda\" ou no e-CAC.",
-      "quem": "Pessoas físicas (sócios, empregados e clientes) com declaração fora do prazo ou pendências resolvidas.",
-      "acao": "Avisar clientes PF que tinham pendência para consultar a restituição na terça (22/12) e conferir os dados bancários do titular.",
-      "prazo": "2026-12-30",
-      "prazo_txt": "Crédito da restituição em 30/12",
-      "nota": 2
     },
     {
       "id": "ato17-drawback",
@@ -925,133 +928,133 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 16h52: comunicado conjunto com o CGIBS (item novo); demais notícias são aduana, PNCT e institucional, fora do filtro."
+      "como": "Lida às 6h52: nada novo no filtro (PNCT, papel imune e apreensões ficam fora)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo no filtro (itens da PGFN já lançados; anúncio de equipe fora do filtro)."
+      "como": "Lida às 6h52: nada novo no filtro (itens da PGFN já lançados)."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
       "status": "ok",
-      "como": "Lida às 16h52: só nota institucional (Comissão de Ética); o comunicado conjunto saiu pela Receita."
+      "como": "Lida às 6h52: só nota institucional (Comissão de Ética)."
     },
     {
       "nome": "Simples Nacional (CGSN)",
       "tipo": "oficial",
       "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "PGFN",
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo além da nota de 23/12 já lançada."
+      "como": "Lida às 6h52: nada novo além das notas de 22 e 23/12 já lançadas."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
-      "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "status": "ok",
+      "como": "Lida às 6h52: só PAT piloto, abono e concurso de fotografia, fora do filtro."
     },
     {
       "nome": "eSocial",
       "tipo": "oficial",
       "url": "https://www.gov.br/esocial/pt-br/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: sem notícia nova (última de 27/11)."
+      "como": "Lida às 6h52: sem notícia nova (última de 27/11)."
     },
     {
       "nome": "Banco Central",
       "tipo": "oficial",
       "url": "https://www.bcb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "IBGE",
       "tipo": "oficial",
       "url": "https://agenciadenoticias.ibge.gov.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Senado Federal",
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
-      "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "status": "ok",
+      "como": "Lida às 6h52: nada novo no filtro."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Diário Oficial da União",
       "tipo": "oficial",
       "url": "https://www.in.gov.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Confaz",
       "tipo": "oficial",
       "url": "https://www.confaz.fazenda.gov.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "SEFAZ-PB",
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Prefeitura de João Pessoa",
       "tipo": "oficial",
       "url": "https://www.joaopessoa.pb.gov.br",
       "status": "fora",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "CFC",
       "tipo": "oficial",
       "url": "https://cfc.org.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "ANS",
       "tipo": "oficial",
       "url": "https://www.gov.br/ans/pt-br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Ministério do Empreendedorismo (MEMP)",
       "tipo": "oficial",
       "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
       "status": "fora",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Portal Contábeis",
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "ok",
-      "como": "Busca às 16h52 sem matéria nova além do que já está lançado."
+      "como": "Lida às 6h52: duas matérias novas lançadas (salário mínimo e Beta da CBS)."
     }
   ]
 }
