@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-25T06:52:00-03:00",
-  "janela": "24/11 a 24/12/2026",
-  "proxima": "17h",
+  "atualizado_em": "2026-12-25T16:52:00-03:00",
+  "janela": "04/12 a 24/12/2026",
+  "proxima": "7h",
   "titulo": "Salário mínimo de 2027 fixado em R$ 1.743; Beta da CBS reabre em 4/01",
   "destaques": [
     {
@@ -392,30 +392,6 @@
       "prazo_txt": "S-2206 de todos os contratos com a nova jornada",
       "nota": 5,
       "obs": "A jornada nova vale desde 16/12/2026. O prazo de 15/01 é só para informar ao eSocial."
-    },
-    {
-      "id": "cgsn-196",
-      "data": "2026-11-24",
-      "fonte": "Simples Nacional (CGSN)",
-      "via": "Receita Federal",
-      "tipo": "oficial",
-      "tema": "Simples e MEI",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Fiscal",
-        "Financeiro e BPO"
-      ],
-      "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples e para a transição da reforma",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
-      "resumo": "Resolução CGSN 196: valores não recebidos até 31/12/2026, de operações feitas até essa data, entram na apuração de dezembro de 2026. O recebimento depois não gera nova tributação.",
-      "quem": "Empresas do Simples que apuram pelo regime de caixa.",
-      "acao": "Levantar o que cada cliente faturou até 31/12 e ainda não recebeu: esse valor entra no DAS de dezembro, pago em janeiro. Avisar o cliente agora para separar o dinheiro.",
-      "prazo": "2026-12-31",
-      "prazo_txt": "Valores a receber entram na apuração de dezembro",
-      "nota": 5,
-      "carrossel": "Carrossel 2 (regime de caixa)"
     },
     {
       "id": "sen-cbs",
@@ -920,6 +896,27 @@
       "prazo_txt": "Efeitos da resolução a partir de 1º/01/2027",
       "nota": 4,
       "obs": "Texto oficial da Resolução CGSN 199 não foi conferido (não localizado nas fontes oficiais nesta leitura)."
+    },
+    {
+      "id": "mte-pat-piloto",
+      "data": "2026-12-22",
+      "fonte": "Ministério do Trabalho e Emprego",
+      "tipo": "oficial",
+      "tema": "Trabalhista e eSocial",
+      "segmentos": [
+        "Todos"
+      ],
+      "areas": [
+        "Departamento pessoal"
+      ],
+      "titulo": "MTE abre inscrições para teste piloto do Portal do Programa de Alimentação do Trabalhador",
+      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/mte-abre-inscricoes-para-teste-piloto-do-portal-do-programa-de-alimentacao-do-trabalhador",
+      "resumo": "O MTE abriu inscrições para até seis empresas participarem de um teste piloto do novo portal do PAT. As inscrições vão até 4 de janeiro de 2027.",
+      "quem": "Empresas inscritas no PAT interessadas em testar o novo portal.",
+      "acao": "Avisar clientes do PAT; só vale a pena para quem quiser testar o portal antes da abertura geral.",
+      "prazo": "2027-01-04",
+      "prazo_txt": "Fim das inscrições do piloto",
+      "nota": 2
     }
   ],
   "fontes": [
@@ -928,133 +925,133 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo no filtro (PNCT, papel imune e apreensões ficam fora)."
+      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo no filtro (itens da PGFN já lançados)."
+      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
       "status": "ok",
-      "como": "Lida às 6h52: só nota institucional (Comissão de Ética)."
+      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Simples Nacional (CGSN)",
       "tipo": "oficial",
       "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "PGFN",
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo além das notas de 22 e 23/12 já lançadas."
+      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 6h52: só PAT piloto, abono e concurso de fotografia, fora do filtro."
+      "como": "Lida às 16h52: um item novo (piloto do portal do PAT)."
     },
     {
       "nome": "eSocial",
       "tipo": "oficial",
       "url": "https://www.gov.br/esocial/pt-br/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: sem notícia nova (última de 27/11)."
+      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Banco Central",
       "tipo": "oficial",
       "url": "https://www.bcb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "IBGE",
       "tipo": "oficial",
       "url": "https://agenciadenoticias.ibge.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Senado Federal",
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 6h52: nada novo no filtro."
+      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Diário Oficial da União",
       "tipo": "oficial",
       "url": "https://www.in.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Confaz",
       "tipo": "oficial",
       "url": "https://www.confaz.fazenda.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "SEFAZ-PB",
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Prefeitura de João Pessoa",
       "tipo": "oficial",
       "url": "https://www.joaopessoa.pb.gov.br",
       "status": "fora",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "CFC",
       "tipo": "oficial",
       "url": "https://cfc.org.br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "ANS",
       "tipo": "oficial",
       "url": "https://www.gov.br/ans/pt-br",
       "status": "parcial",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Ministério do Empreendedorismo (MEMP)",
       "tipo": "oficial",
       "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
       "status": "fora",
-      "como": "Não relida às 6h52; itens anteriores mantidos."
+      "como": "Não relida às 16h52; itens anteriores mantidos."
     },
     {
       "nome": "Portal Contábeis",
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "ok",
-      "como": "Lida às 6h52: duas matérias novas lançadas (salário mínimo e Beta da CBS)."
+      "como": "Lida às 16h52: matérias novas já lançadas (beta da CBS, Simples, salário mínimo)."
     }
   ]
 }
