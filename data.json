@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-25T16:52:00-03:00",
-  "janela": "04/12 a 24/12/2026",
-  "proxima": "7h",
+  "atualizado_em": "2026-12-26T06:52:00-03:00",
+  "janela": "27/11 a 24/12/2026",
+  "proxima": "17h",
   "titulo": "Salário mínimo de 2027 fixado em R$ 1.743; Beta da CBS reabre em 4/01",
   "destaques": [
     {
@@ -925,133 +925,133 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+      "como": "Lida às 6h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+      "como": "Lida às 6h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+      "como": "Lida às 6h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Simples Nacional (CGSN)",
       "tipo": "oficial",
       "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "PGFN",
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+      "como": "Lida às 6h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 16h52: um item novo (piloto do portal do PAT)."
+      "como": "Lida às 6h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "eSocial",
       "tipo": "oficial",
       "url": "https://www.gov.br/esocial/pt-br/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+      "como": "Lida às 6h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Banco Central",
       "tipo": "oficial",
       "url": "https://www.bcb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "IBGE",
       "tipo": "oficial",
       "url": "https://agenciadenoticias.ibge.gov.br",
       "status": "parcial",
-      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Senado Federal",
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+      "como": "Lida às 6h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
       "status": "parcial",
-      "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+      "como": "Lida às 6h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     },
     {
       "nome": "Diário Oficial da União",
       "tipo": "oficial",
       "url": "https://www.in.gov.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Confaz",
       "tipo": "oficial",
       "url": "https://www.confaz.fazenda.gov.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "SEFAZ-PB",
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Prefeitura de João Pessoa",
       "tipo": "oficial",
       "url": "https://www.joaopessoa.pb.gov.br",
       "status": "fora",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "CFC",
       "tipo": "oficial",
       "url": "https://cfc.org.br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "ANS",
       "tipo": "oficial",
       "url": "https://www.gov.br/ans/pt-br",
       "status": "parcial",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Ministério do Empreendedorismo (MEMP)",
       "tipo": "oficial",
       "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
       "status": "fora",
-      "como": "Não relida às 16h52; itens anteriores mantidos."
+      "como": "Não relida às 6h52; itens anteriores mantidos."
     },
     {
       "nome": "Portal Contábeis",
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "ok",
-      "como": "Lida às 16h52: matérias novas já lançadas (beta da CBS, Simples, salário mínimo)."
+      "como": "Lida às 6h52: nada novo no filtro (itens já lançados ou fora do escopo)."
     }
   ]
 }
