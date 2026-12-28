@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-27T16:52:00-03:00",
- "janela": "27/11 a 24/12/2026",
+ "atualizado_em": "2026-12-28T16:58:00-03:00",
+ "janela": "27/11 a 28/12/2026",
  "proxima": "7h",
- "titulo": "IPCA-15 de dezembro sobe 0,67% e 2026 fecha em 5,08%; Receita abre canal sobre a CBS",
+ "titulo": "PGFN alerta: guias vencem 30/12 e não há parcelamento em 31/12",
  "destaques": [
   {
    "id": "rf-comunicado-cbs",
@@ -36,6 +36,28 @@
   }
  ],
  "itens": [
+  {
+   "id": "pgfn-boletos-fimano",
+   "data": "2026-12-28",
+   "fonte": "PGFN",
+   "tipo": "oficial",
+   "tema": "Dívidas e negociação",
+   "segmentos": [
+    "Todos"
+   ],
+   "areas": [
+    "Fiscal",
+    "Financeiro e BPO"
+   ],
+   "titulo": "Atenção ao vencimento dos boletos na última semana do ano",
+   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/atencao-ao-vencimento-dos-boletos-na-ultima-semana-do-ano",
+   "resumo": "A PGFN lembra que guias como DARF, DAS, DAE e GPS vencem em 30/12 (quarta-feira), último dia de atendimento e de operações bancárias do ano. Em 31/12 as unidades funcionam só até 13h e não há adesão a editais, formalização de parcelamentos nem emissão de novas guias.",
+   "quem": "Clientes com guias a pagar no fim de dezembro e quem pretende aderir a edital ou parcelamento.",
+   "acao": "Emitir as guias com antecedência e pagar até 30/12; quem precisa formalizar parcelamento ou adesão deve fazê-lo antes de 31/12.",
+   "prazo": "2026-12-30",
+   "prazo_txt": "Guias e último dia de operações bancárias do ano",
+   "nota": 4
+  },
   {
    "id": "salmin-2027",
    "data": "2026-12-24",
@@ -898,26 +920,6 @@
    "acao": "Usar o número como referência provisória em reajustes e no planejamento de caixa; esperar o IPCA e o INPC cheios de 12/01 para índices oficiais.",
    "nota": 3,
    "obs": "Página do IBGE não abriu (403); dados lidos em reportagens que citam o IBGE."
-  },
-  {
-   "id": "rf-pnct-cbs",
-   "data": "2026-12-24",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal",
-    "Contábil"
-   ],
-   "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
-   "resumo": "A Receita abriu formulário para dúvidas relevantes na interpretação da legislação da CBS. Podem enviar entidades representativas de categorias econômicas e o Conselho Federal de Contabilidade (CFC). As manifestações podem embasar normas e orientações. A notícia não fixa prazo.",
-   "quem": "Entidades de classe e o CFC; clientes só de forma indireta.",
-   "acao": "Anotar dúvidas recorrentes sobre a CBS e, se for o caso, levá-las ao CRC ou ao CFC para encaminhamento.",
-   "nota": 2
   }
  ],
  "fontes": [
@@ -926,133 +928,133 @@
    "tipo": "oficial",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
    "status": "ok",
-   "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+   "como": "Lida às 16h52 de 28/12. Sem item novo no filtro."
   },
   {
    "nome": "Ministério da Fazenda",
    "tipo": "oficial",
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "status": "ok",
-   "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+   "como": "Lida às 16h52 de 28/12. Sem item novo no filtro."
   },
   {
    "nome": "Comitê Gestor do IBS",
    "tipo": "oficial",
    "url": "https://www.cgibs.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "Simples Nacional (CGSN)",
    "tipo": "oficial",
    "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
    "status": "parcial",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "PGFN",
    "tipo": "oficial",
    "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
    "status": "ok",
-   "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+   "como": "Lida às 16h52 de 28/12. 1 item novo."
   },
   {
    "nome": "Ministério do Trabalho e Emprego",
    "tipo": "oficial",
    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
    "status": "ok",
-   "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "eSocial",
    "tipo": "oficial",
    "url": "https://www.gov.br/esocial/pt-br/noticias",
    "status": "ok",
-   "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+   "como": "Lida às 16h52 de 28/12. Sem item novo no filtro."
   },
   {
    "nome": "Banco Central",
    "tipo": "oficial",
    "url": "https://www.bcb.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "IBGE",
    "tipo": "oficial",
    "url": "https://agenciadenoticias.ibge.gov.br",
    "status": "parcial",
-   "como": "Lida às 16h52: página não abriu (403); itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "Senado Federal",
    "tipo": "oficial",
    "url": "https://www12.senado.leg.br/noticias",
    "status": "ok",
-   "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+   "como": "Lida às 16h52 de 28/12. Sem item novo no filtro."
   },
   {
    "nome": "Câmara dos Deputados",
    "tipo": "oficial",
    "url": "https://www.camara.leg.br/noticias/ultimas",
    "status": "parcial",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "Diário Oficial da União",
    "tipo": "oficial",
    "url": "https://www.in.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "Confaz",
    "tipo": "oficial",
    "url": "https://www.confaz.fazenda.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "SEFAZ-PB",
    "tipo": "oficial",
    "url": "https://www.sefaz.pb.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "Prefeitura de João Pessoa",
    "tipo": "oficial",
    "url": "https://www.joaopessoa.pb.gov.br",
    "status": "fora",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "CFC",
    "tipo": "oficial",
    "url": "https://cfc.org.br",
    "status": "parcial",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "ANS",
    "tipo": "oficial",
    "url": "https://www.gov.br/ans/pt-br",
    "status": "parcial",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "Ministério do Empreendedorismo (MEMP)",
    "tipo": "oficial",
    "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
    "status": "fora",
-   "como": "Não relida às 16h52; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
   },
   {
    "nome": "Portal Contábeis",
    "tipo": "portal",
    "url": "https://www.contabeis.com.br",
    "status": "ok",
-   "como": "Lida às 16h52: nada novo no filtro (itens já lançados ou fora do escopo)."
+   "como": "Lida às 16h52 de 28/12. Sem item novo no filtro."
   }
  ]
 }
