@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-28T16:58:00-03:00",
+ "atualizado_em": "2026-12-29T06:58:00-03:00",
  "janela": "27/11 a 28/12/2026",
- "proxima": "7h",
- "titulo": "PGFN alerta: guias vencem 30/12 e não há parcelamento em 31/12",
+ "proxima": "17h",
+ "titulo": "Sem novidade desde ontem: CBS e IBS em 1º/03 e boletos da PGFN vencem 30/12",
  "destaques": [
   {
    "id": "rf-comunicado-cbs",
@@ -435,29 +435,6 @@
    "acao": "Usar 10,4% nas simulações de preço e margem de 2027 dos clientes fora do Simples, e revisar contratos de longo prazo com cláusula de tributos.",
    "nota": 5,
    "obs": "Notícia lida no Portal Contábeis (10/12); tramitação e promulgação conferidas na página da matéria no Senado."
-  },
-  {
-   "id": "rf-nfse",
-   "data": "2026-12-07",
-   "fonte": "Receita Federal",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Serviços",
-    "Saúde",
-    "Construção",
-    "Transporte"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
-   "resumo": "Desde 7/12 a NFS-e segue o modelo com IBS e CBS. Nota sem esses dados não é rejeitada, mas já conta como desconformidade sujeita a sanções. A parte do Simples funciona plenamente em janeiro de 2027.",
-   "quem": "Toda empresa que emite NFS-e pelo padrão nacional.",
-   "acao": "Confirmar com cada cliente, ou com o fornecedor do emissor, que as notas já saem com os campos de IBS e CBS.",
-   "nota": 5,
-   "carrossel": "Carrossel 4 (nota fiscal)"
   },
   {
    "id": "rf-atodfe",
@@ -928,133 +905,133 @@
    "tipo": "oficial",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
    "status": "ok",
-   "como": "Lida às 16h52 de 28/12. Sem item novo no filtro."
+   "como": "Lida às 6h52 de 29/12. Sem item novo no filtro."
   },
   {
    "nome": "Ministério da Fazenda",
    "tipo": "oficial",
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "status": "ok",
-   "como": "Lida às 16h52 de 28/12. Sem item novo no filtro."
+   "como": "Lida às 6h52 de 29/12. Sem item novo no filtro."
   },
   {
    "nome": "Comitê Gestor do IBS",
    "tipo": "oficial",
    "url": "https://www.cgibs.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Página lida às 6h52 de 29/12; sem datas explícitas, sem item novo no filtro."
   },
   {
    "nome": "Simples Nacional (CGSN)",
    "tipo": "oficial",
    "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 29/12; itens anteriores mantidos."
   },
   {
    "nome": "PGFN",
    "tipo": "oficial",
    "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
    "status": "ok",
-   "como": "Lida às 16h52 de 28/12. 1 item novo."
+   "como": "Lida às 6h52 de 29/12. Sem item novo desde 28/12."
   },
   {
    "nome": "Ministério do Trabalho e Emprego",
    "tipo": "oficial",
    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
    "status": "ok",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Lida às 6h52 de 29/12. Sem item novo no filtro."
   },
   {
    "nome": "eSocial",
    "tipo": "oficial",
    "url": "https://www.gov.br/esocial/pt-br/noticias",
    "status": "ok",
-   "como": "Lida às 16h52 de 28/12. Sem item novo no filtro."
+   "como": "Lida às 6h52 de 29/12. Sem item novo desde 27/11."
   },
   {
    "nome": "Banco Central",
    "tipo": "oficial",
    "url": "https://www.bcb.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 29/12; itens anteriores mantidos."
   },
   {
    "nome": "IBGE",
    "tipo": "oficial",
    "url": "https://agenciadenoticias.ibge.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não abriu às 6h52 de 29/12 (erro 403); itens anteriores mantidos."
   },
   {
    "nome": "Senado Federal",
    "tipo": "oficial",
    "url": "https://www12.senado.leg.br/noticias",
    "status": "ok",
-   "como": "Lida às 16h52 de 28/12. Sem item novo no filtro."
+   "como": "Lida às 6h52 de 29/12. Sem item novo no filtro."
   },
   {
    "nome": "Câmara dos Deputados",
    "tipo": "oficial",
    "url": "https://www.camara.leg.br/noticias/ultimas",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 29/12; itens anteriores mantidos."
   },
   {
    "nome": "Diário Oficial da União",
    "tipo": "oficial",
    "url": "https://www.in.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 29/12; itens anteriores mantidos."
   },
   {
    "nome": "Confaz",
    "tipo": "oficial",
    "url": "https://www.confaz.fazenda.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 29/12; itens anteriores mantidos."
   },
   {
    "nome": "SEFAZ-PB",
    "tipo": "oficial",
    "url": "https://www.sefaz.pb.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 29/12; itens anteriores mantidos."
   },
   {
    "nome": "Prefeitura de João Pessoa",
    "tipo": "oficial",
    "url": "https://www.joaopessoa.pb.gov.br",
    "status": "fora",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 29/12; itens anteriores mantidos."
   },
   {
    "nome": "CFC",
    "tipo": "oficial",
    "url": "https://cfc.org.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 29/12; itens anteriores mantidos."
   },
   {
    "nome": "ANS",
    "tipo": "oficial",
    "url": "https://www.gov.br/ans/pt-br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 29/12; itens anteriores mantidos."
   },
   {
    "nome": "Ministério do Empreendedorismo (MEMP)",
    "tipo": "oficial",
    "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
    "status": "fora",
-   "como": "Não relida às 16h52 de 28/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 29/12; itens anteriores mantidos."
   },
   {
    "nome": "Portal Contábeis",
    "tipo": "portal",
    "url": "https://www.contabeis.com.br",
    "status": "ok",
-   "como": "Lida às 16h52 de 28/12. Sem item novo no filtro."
+   "como": "Lida às 6h52 de 29/12. Sem item novo no filtro."
   }
  ]
 }
