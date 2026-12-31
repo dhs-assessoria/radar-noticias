@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-31T06:52:00-03:00",
- "janela": "27/11 a 30/12/2026",
- "proxima": "17h",
- "titulo": "Simples adia IBS e CBS para março; Receitanet para 1º a 4/01",
+ "atualizado_em": "2026-12-31T16:52:00-03:00",
+ "janela": "27/11 a 31/12/2026",
+ "proxima": "7h",
+ "titulo": "Receita extingue fator de ajuste de obras; gasolina até 31/01",
  "destaques": [
   {
    "id": "rf-comunicado-cbs",
@@ -36,6 +36,93 @@
   }
  ],
  "itens": [
+  {
+   "id": "pgfn-cadastro-positivo",
+   "data": "2026-12-31",
+   "fonte": "PGFN",
+   "tipo": "oficial",
+   "tema": "Dívidas e negociação",
+   "segmentos": [
+    "Todos"
+   ],
+   "areas": [
+    "Fiscal",
+    "Financeiro e BPO"
+   ],
+   "titulo": "PGFN abre consulta pública para ouvir cidadãos sobre Cadastro Positivo Fiscal",
+   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-abre-consulta-publica-para-ouvir-cidadaos-sobre-cadastro-positivo-fiscal",
+   "resumo": "Consulta pública sobre a regulamentação do Cadastro Fiscal Positivo, com a certificação Regularize+ em três níveis (prata, ouro e rubi), com benefícios como prazos maiores de pagamento e agendamento prioritário.",
+   "quem": "Contribuintes com dívida ativa e profissionais da contabilidade.",
+   "acao": "Avaliar a minuta e enviar sugestões pelo formulário, se o escritório quiser participar.",
+   "prazo": "2027-03-31",
+   "prazo_txt": "Fim da consulta pública",
+   "nota": 2
+  },
+  {
+   "id": "fazenda-gasolina",
+   "data": "2026-12-31",
+   "fonte": "Ministério da Fazenda",
+   "tipo": "oficial",
+   "tema": "Tributos federais",
+   "segmentos": [
+    "Comércio",
+    "Transporte"
+   ],
+   "areas": [
+    "Fiscal"
+   ],
+   "titulo": "Desoneração da gasolina será prorrogada até 31 de janeiro, com novo valor",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/desoneracao-da-gasolina-sera-prorrogada-ate-31-de-janeiro-com-novo-valor",
+   "resumo": "A desoneração federal de PIS/Cofins e Cide sobre a gasolina vai até 31/01/2027, com desconto de R$ 0,79 por litro. O etanol hidratado segue com PIS/Cofins zerado, e a subvenção do diesel (R$ 2,12/litro) foi renovada por 30 dias a partir de 27/12.",
+   "quem": "Postos, distribuidoras e empresas de transporte e frota.",
+   "acao": "Atualizar a tributação de combustíveis a partir de janeiro conforme o novo valor.",
+   "prazo": "2027-01-31",
+   "prazo_txt": "Fim da desoneração prorrogada da gasolina",
+   "nota": 2,
+   "obs": "Texto do decreto de prorrogação não foi conferido; resumo baseado na notícia da Fazenda."
+  },
+  {
+   "id": "rf-perguntas-cbs",
+   "data": "2026-12-31",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "tema": "Reforma tributária",
+   "segmentos": [
+    "Todos"
+   ],
+   "areas": [
+    "Fiscal",
+    "Contábil"
+   ],
+   "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
+   "resumo": "Nova edição com nove perguntas sobre a transição de PIS/Cofins para a CBS: crédito presumido sobre estoques, mercadorias em trânsito, créditos anteriores, receitas não recebidas no fim do regime de caixa do Simples e confirmação de que a CBS não entra na receita bruta do lucro presumido para IRPJ e CSLL.",
+   "quem": "Escritórios e clientes que se preparam para a CBS, em especial Simples e lucro presumido.",
+   "acao": "Ler as respostas e usar nas orientações de janeiro e fevereiro; conferir o texto oficial antes de aplicar em caso concreto.",
+   "nota": 3
+  },
+  {
+   "id": "rf-in2349-obras",
+   "data": "2026-12-31",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "tema": "Tributos federais",
+   "segmentos": [
+    "Construção"
+   ],
+   "areas": [
+    "Fiscal",
+    "Departamento pessoal"
+   ],
+   "titulo": "Receita Federal extingue fator de ajuste para regularização de obras de construção civil",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil",
+   "resumo": "A IN RFB 2.349/2026 revoga os dispositivos da IN RFB 2.021/2021 que criaram o fator de ajuste, que dispensava o recolhimento complementar de contribuição previdenciária na regularização de obras. A isenção para obra de pessoa física de até 70 m² continua. Vale a partir de 1º/01/2027.",
+   "quem": "Quem regulariza obra de construção civil de pessoa física e construtoras que a acompanham.",
+   "acao": "Quem tem obra a regularizar em 2027 deve calcular a contribuição sem o fator de ajuste; vale conferir obras em andamento antes de 1º/01.",
+   "prazo": "2027-01-01",
+   "prazo_txt": "Fim do fator de ajuste (vigência da IN 2.349)",
+   "nota": 3
+  },
   {
    "id": "rf-simples-cgsn200",
    "tema": "Simples e MEI",
@@ -611,46 +698,6 @@
    "nota": 4
   },
   {
-   "id": "bc-copom",
-   "data": "2026-12-09",
-   "fonte": "Banco Central",
-   "via": "Agência Brasil",
-   "tipo": "oficial",
-   "tema": "Economia e juros",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Financeiro e BPO"
-   ],
-   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-   "resumo": "Decisão unânime na última reunião do ano. O comitê fala em cenário que pede \"serenidade e cautela\" e não sinaliza o próximo passo.",
-   "quem": "Empresas que dependem de capital de giro ou antecipação de recebíveis.",
-   "acao": "Rever com os clientes do BPO o custo de antecipar recebíveis e de manter dívida cara. Planejar o caixa sai mais barato que o crédito.",
-   "nota": 4
-  },
-  {
-   "id": "ibge-inpc",
-   "data": "2026-12-11",
-   "fonte": "IBGE",
-   "via": "Agência Brasil",
-   "tipo": "oficial",
-   "tema": "Economia e juros",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Departamento pessoal"
-   ],
-   "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
-   "resumo": "O INPC de novembro foi 0,41% e acumula 4,89% em 12 meses. O índice entra no cálculo do salário mínimo, hoje de R$ 1.621, e serve de referência em negociações salariais.",
-   "quem": "Folhas com dissídio ou piso ligado ao salário mínimo.",
-   "acao": "Usar 4,89% como referência nas conversas de reajuste. O novo mínimo de 2027 ainda depende de decreto, que não apareceu nas fontes lidas.",
-   "nota": 4
-  },
-  {
    "id": "rf-cnpj-tecnico",
    "data": "2026-12-15",
    "fonte": "Receita Federal",
@@ -718,50 +765,6 @@
    "prazo_txt": "Regime transitório vale para apurações de jan a out/2027",
    "nota": 4,
    "obs": "Notícia datada de 16/12/2026; o texto diz que o ato foi publicado em edição extra do DOU na terça (15/12). Texto do ato no DOU não conferido. Em 21/12 o STF homologou adiamento do início da CBS para 1º/03/2027; conferir se os prazos deste ato serão reajustados. Comunicado conjunto de 24/12 diz que os atos publicados serão ajustados nos próximos dias."
-  },
-  {
-   "id": "sen-desenrola",
-   "data": "2026-12-16",
-   "fonte": "Senado Federal",
-   "tipo": "oficial",
-   "tema": "Dívidas e negociação",
-   "segmentos": [
-    "Todos",
-    "Comércio",
-    "Serviços"
-   ],
-   "areas": [
-    "Financeiro e BPO"
-   ],
-   "titulo": "Desenrola 3.0 é aprovado e inclui MEIs na renegociação de dívidas",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/desenrola-3-0-e-aprovado-com-inclusao-de-meis-na-renegociacao-de-dividas",
-   "resumo": "O Senado aprovou em 16/12 a MP 1.393/2026 (Desenrola Brasil 3.0): a União poderá destinar até R$ 15 bilhões à compra de dívidas em atraso de pessoas físicas e MEIs, em regra de até R$ 10 mil, em atraso entre 720 e 1.645 dias em 25/09/2026. O texto volta à Câmara, porque o Senado retirou dispositivos sobre penalidades no mercado de combustíveis.",
-   "quem": "Pessoas físicas e MEIs com dívidas antigas em atraso; credores (bancos, comércio e prestadores).",
-   "acao": "Avisar clientes MEI e sócios com dívidas antigas que o programa ainda depende de nova votação na Câmara e de sanção; as condições do parcelamento serão definidas pelo CMN.",
-   "nota": 3,
-   "obs": "Ainda não é lei: a matéria volta à Câmara; a notícia não informa data de sanção. Programa valeria até 30/06/2028."
-  },
-  {
-   "id": "sen-plp342",
-   "data": "2026-12-17",
-   "fonte": "Senado Federal",
-   "tipo": "oficial",
-   "tema": "Reforma tributária",
-   "segmentos": [
-    "Agro e cooperativas",
-    "Comércio",
-    "Indústria"
-   ],
-   "areas": [
-    "Fiscal"
-   ],
-   "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
-   "resumo": "O Senado aprovou na quarta (16/12), por 48 votos a 8, o PLP 342/2026, que permite ao produtor rural adiar o IBS e a CBS na venda de produtos in natura para empresas. O comprador recolhe o imposto na etapa seguinte, o vendedor mantém os créditos, e a opção é feita em cada operação e indicada na nota fiscal. O projeto segue para a Câmara.",
-   "quem": "Produtores rurais, empresas compradoras de produtos in natura e cooperativas agrícolas.",
-   "acao": "Acompanhar a tramitação na Câmara; por ora, nada muda nas regras vigentes. Conversar com clientes do agro sobre o impacto no caixa e no fluxo de créditos.",
-   "nota": 3,
-   "obs": "Projeto em tramitação, ainda não é lei."
   },
   {
    "id": "ato17-drawback",
@@ -926,133 +929,133 @@
    "tipo": "oficial",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
    "status": "ok",
-   "como": "Lida às 6h52 de 31/12. Sem item novo no filtro (últimas notícias são de 30/12, já lançadas; resto é apreensão)."
+   "como": "Lida às 16h52 de 31/12. Entraram o fim do fator de ajuste de obras e o novo Perguntas e Respostas."
   },
   {
    "nome": "Ministério da Fazenda",
    "tipo": "oficial",
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "status": "ok",
+   "como": "Lida às 16h52 de 31/12. Entrou a prorrogação da desoneração da gasolina."
   },
   {
    "nome": "Comitê Gestor do IBS",
    "tipo": "oficial",
    "url": "https://www.cgibs.gov.br",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "Simples Nacional (CGSN)",
    "tipo": "oficial",
    "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "PGFN",
    "tipo": "oficial",
    "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
    "status": "ok",
-   "como": "Lida às 6h52 de 31/12. Sem item novo no filtro (transação com varejista ficou de fora)."
+   "como": "Lida às 16h52 de 31/12. Entrou a consulta pública do Cadastro Positivo Fiscal."
   },
   {
    "nome": "Ministério do Trabalho e Emprego",
    "tipo": "oficial",
    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "eSocial",
    "tipo": "oficial",
    "url": "https://www.gov.br/esocial/pt-br/noticias",
    "status": "ok",
-   "como": "Lida às 6h52 de 31/12. Sem notícia nova desde 27/11."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "Banco Central",
    "tipo": "oficial",
    "url": "https://www.bcb.gov.br",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "IBGE",
    "tipo": "oficial",
    "url": "https://agenciadenoticias.ibge.gov.br",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "Senado Federal",
    "tipo": "oficial",
    "url": "https://www12.senado.leg.br/noticias",
    "status": "ok",
-   "como": "Lida às 6h52 de 31/12 (manchetes de 30/12). Sem item novo no filtro."
+   "como": "Lida às 16h52 de 31/12. Sem item novo no filtro."
   },
   {
    "nome": "Câmara dos Deputados",
    "tipo": "oficial",
    "url": "https://www.camara.leg.br/noticias/ultimas",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "Diário Oficial da União",
    "tipo": "oficial",
    "url": "https://www.in.gov.br",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "Confaz",
    "tipo": "oficial",
    "url": "https://www.confaz.fazenda.gov.br",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "SEFAZ-PB",
    "tipo": "oficial",
    "url": "https://www.sefaz.pb.gov.br",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "Prefeitura de João Pessoa",
    "tipo": "oficial",
    "url": "https://www.joaopessoa.pb.gov.br",
    "status": "fora",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "CFC",
    "tipo": "oficial",
    "url": "https://cfc.org.br",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "ANS",
    "tipo": "oficial",
    "url": "https://www.gov.br/ans/pt-br",
    "status": "parcial",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "Ministério do Empreendedorismo (MEMP)",
    "tipo": "oficial",
    "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
    "status": "fora",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
   },
   {
    "nome": "Portal Contábeis",
    "tipo": "portal",
    "url": "https://www.contabeis.com.br",
-   "status": "ok",
-   "como": "Não relida às 6h52 de 31/12; itens anteriores mantidos."
+   "status": "parcial",
+   "como": "Só a página inicial lida às 16h52 de 31/12; sem matéria nova com ato ou prazo."
   }
  ]
 }
