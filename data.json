@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-31T16:52:00-03:00",
+ "atualizado_em": "2027-01-01T06:52:00-03:00",
  "janela": "27/11 a 31/12/2026",
- "proxima": "7h",
- "titulo": "Receita extingue fator de ajuste de obras; gasolina até 31/01",
+ "proxima": "17h",
+ "titulo": "Comitê CHAT unifica interpretação de IBS e CBS; Receita e CFC lançam Q&A",
  "destaques": [
   {
    "id": "rf-comunicado-cbs",
@@ -253,28 +253,6 @@
    "acao": "Verificar quais clientes exportadores têm certificação OEA (a RFB recomenda OEA-Conformidade, nível Essencial, de menos requisitos) e preparar o requerimento de habilitação, que pode ser feito desde 1º/01/2027, antes do fim da habilitação automática em 31/03.",
    "prazo": "2026-12-31",
    "prazo_txt": "Certificação OEA até 31/12/2026 para habilitação automática até 31/03/2027",
-   "nota": 4
-  },
-  {
-   "id": "pgfn-boletos-fimano",
-   "data": "2026-12-28",
-   "fonte": "PGFN",
-   "tipo": "oficial",
-   "tema": "Dívidas e negociação",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Fiscal",
-    "Financeiro e BPO"
-   ],
-   "titulo": "Atenção ao vencimento dos boletos na última semana do ano",
-   "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/atencao-ao-vencimento-dos-boletos-na-ultima-semana-do-ano",
-   "resumo": "A PGFN lembra que guias como DARF, DAS, DAE e GPS vencem em 30/12 (quarta-feira), último dia de atendimento e de operações bancárias do ano. Em 31/12 as unidades funcionam só até 13h e não há adesão a editais, formalização de parcelamentos nem emissão de novas guias.",
-   "quem": "Clientes com guias a pagar no fim de dezembro e quem pretende aderir a edital ou parcelamento.",
-   "acao": "Emitir as guias com antecedência e pagar até 30/12; quem precisa formalizar parcelamento ou adesão deve fazê-lo antes de 31/12.",
-   "prazo": "2026-12-30",
-   "prazo_txt": "Guias e último dia de operações bancárias do ano (30/12; vence hoje)",
    "nota": 4
   },
   {
@@ -880,27 +858,6 @@
    "obs": "Texto oficial da Resolução CGSN 199 não foi conferido (não localizado nas fontes oficiais nesta leitura). Em 30/12 a Receita informou que a Resolução CGSN 200 adiou para 1º/03/2027 a cobrança de IBS e CBS no Simples: confira antes de aplicar."
   },
   {
-   "id": "mte-pat-piloto",
-   "data": "2026-12-22",
-   "fonte": "Ministério do Trabalho e Emprego",
-   "tipo": "oficial",
-   "tema": "Trabalhista e eSocial",
-   "segmentos": [
-    "Todos"
-   ],
-   "areas": [
-    "Departamento pessoal"
-   ],
-   "titulo": "MTE abre inscrições para teste piloto do Portal do Programa de Alimentação do Trabalhador",
-   "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/mte-abre-inscricoes-para-teste-piloto-do-portal-do-programa-de-alimentacao-do-trabalhador",
-   "resumo": "O MTE abriu inscrições para até seis empresas participarem de um teste piloto do novo portal do PAT. As inscrições vão até 4 de janeiro de 2027.",
-   "quem": "Empresas inscritas no PAT interessadas em testar o novo portal.",
-   "acao": "Avisar clientes do PAT; só vale a pena para quem quiser testar o portal antes da abertura geral.",
-   "prazo": "2027-01-04",
-   "prazo_txt": "Fim das inscrições do piloto",
-   "nota": 2
-  },
-  {
    "id": "ipca15-dez",
    "data": "2026-12-23",
    "fonte": "IBGE",
@@ -921,6 +878,47 @@
    "acao": "Usar o número como referência provisória em reajustes e no planejamento de caixa; esperar o IPCA e o INPC cheios de 12/01 para índices oficiais.",
    "nota": 3,
    "obs": "Página do IBGE não abriu (403); dados lidos em reportagens que citam o IBGE."
+  },
+  {
+   "id": "rf-chat",
+   "data": "2026-12-31",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "tema": "Reforma tributária",
+   "segmentos": [
+    "Todos"
+   ],
+   "areas": [
+    "Fiscal",
+    "Contábil"
+   ],
+   "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais",
+   "resumo": "O Comitê de Harmonização das Administrações Tributárias (CHAT) foi instalado em 28/12 e a Resolução CHAT nº 1/2026 saiu no DOU em 30/12. Tem 8 titulares (4 da Receita, 2 de fiscos estaduais/DF e 2 de municipais/DF), decide por unanimidade e uniformiza a interpretação das normas comuns a IBS e CBS e as respostas a consultas. As resoluções vinculam União, estados, DF e municípios.",
+   "quem": "Todos os contribuintes de IBS e CBS e os escritórios que respondem consultas e obrigações acessórias.",
+   "acao": "Acompanhar as resoluções do CHAT como referência de interpretação. O contribuinte não leva dúvida direto ao comitê; a fonte não traz prazo.",
+   "nota": 3,
+   "obs": "Fonte não define prazos para contribuintes."
+  },
+  {
+   "id": "rf-cfc-rtc-ia",
+   "data": "2026-12-30",
+   "fonte": "Receita Federal",
+   "tipo": "oficial",
+   "tema": "Reforma tributária",
+   "segmentos": [
+    "Todos"
+   ],
+   "areas": [
+    "Fiscal",
+    "Contábil"
+   ],
+   "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
+   "resumo": "Plataforma de perguntas e respostas sobre a reforma do consumo, feita por Receita, CFC, Fenacon e Sebrae no portal Conexão RTC (rtc.cfc.org.br). Base na 5ª versão, com 152 normas e documentos; respostas com apoio de IA e curadoria de especialistas do CFC e da Receita.",
+   "quem": "Profissionais da contabilidade.",
+   "acao": "Usar como apoio de consulta e enviar dúvidas pelo portal. A própria fonte diz que o conteúdo não substitui a legislação nem os entendimentos oficiais da Receita.",
+   "nota": 2
   }
  ],
  "fontes": [
@@ -929,133 +927,133 @@
    "tipo": "oficial",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
    "status": "ok",
-   "como": "Lida às 16h52 de 31/12. Entraram o fim do fator de ajuste de obras e o novo Perguntas e Respostas."
+   "como": "Lida às 6h52 de 01/01. Entraram o comitê CHAT e o Perguntas e Respostas Receita/CFC."
   },
   {
    "nome": "Ministério da Fazenda",
    "tipo": "oficial",
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "status": "ok",
-   "como": "Lida às 16h52 de 31/12. Entrou a prorrogação da desoneração da gasolina."
+   "como": "Lida às 6h52 de 01/01. Sem item novo além dos já lançados."
   },
   {
    "nome": "Comitê Gestor do IBS",
    "tipo": "oficial",
    "url": "https://www.cgibs.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "Simples Nacional (CGSN)",
    "tipo": "oficial",
    "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "PGFN",
    "tipo": "oficial",
    "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
    "status": "ok",
-   "como": "Lida às 16h52 de 31/12. Entrou a consulta pública do Cadastro Positivo Fiscal."
+   "como": "Lida às 6h52 de 01/01. Sem item novo no filtro."
   },
   {
    "nome": "Ministério do Trabalho e Emprego",
    "tipo": "oficial",
    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
-   "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "status": "ok",
+   "como": "Lida às 6h52 de 01/01. Sem item novo no filtro (só dados do Caged)."
   },
   {
    "nome": "eSocial",
    "tipo": "oficial",
    "url": "https://www.gov.br/esocial/pt-br/noticias",
    "status": "ok",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Lida às 6h52 de 01/01. Sem item novo."
   },
   {
    "nome": "Banco Central",
    "tipo": "oficial",
    "url": "https://www.bcb.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "IBGE",
    "tipo": "oficial",
    "url": "https://agenciadenoticias.ibge.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "Senado Federal",
    "tipo": "oficial",
    "url": "https://www12.senado.leg.br/noticias",
    "status": "ok",
-   "como": "Lida às 16h52 de 31/12. Sem item novo no filtro."
+   "como": "Lida às 6h52 de 01/01. Sem item novo no filtro."
   },
   {
    "nome": "Câmara dos Deputados",
    "tipo": "oficial",
    "url": "https://www.camara.leg.br/noticias/ultimas",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "Diário Oficial da União",
    "tipo": "oficial",
    "url": "https://www.in.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "Confaz",
    "tipo": "oficial",
    "url": "https://www.confaz.fazenda.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "SEFAZ-PB",
    "tipo": "oficial",
    "url": "https://www.sefaz.pb.gov.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "Prefeitura de João Pessoa",
    "tipo": "oficial",
    "url": "https://www.joaopessoa.pb.gov.br",
    "status": "fora",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "CFC",
    "tipo": "oficial",
    "url": "https://cfc.org.br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "ANS",
    "tipo": "oficial",
    "url": "https://www.gov.br/ans/pt-br",
    "status": "parcial",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "Ministério do Empreendedorismo (MEMP)",
    "tipo": "oficial",
    "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
    "status": "fora",
-   "como": "Não relida às 16h52 de 31/12; itens anteriores mantidos."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   },
   {
    "nome": "Portal Contábeis",
    "tipo": "portal",
    "url": "https://www.contabeis.com.br",
    "status": "parcial",
-   "como": "Só a página inicial lida às 16h52 de 31/12; sem matéria nova com ato ou prazo."
+   "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
   }
  ]
 }
