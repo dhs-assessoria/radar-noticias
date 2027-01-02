@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2027-01-01T16:52:00-03:00",
+  "atualizado_em": "2027-01-02T06:52:00-03:00",
   "janela": "27/11 a 31/12/2026",
-  "proxima": "7h",
-  "titulo": "DeRE passa a receber eventos transacionais em 1º/01; prazos já em janeiro",
+  "proxima": "17h",
+  "titulo": "Sem novidade desde 31/12; CBS/IBS em 1º/03 e eSocial 6x1 até 15/01 seguem",
   "destaques": [
     {
       "id": "rf-comunicado-cbs",
@@ -526,27 +526,6 @@
       "obs": "A jornada nova vale desde 16/12/2026. O prazo de 15/01 é só para informar ao eSocial."
     },
     {
-      "id": "sen-cbs",
-      "data": "2026-12-11",
-      "fonte": "Senado Federal",
-      "tipo": "oficial",
-      "tema": "Reforma tributária",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Fiscal",
-        "Financeiro e BPO"
-      ],
-      "titulo": "Resolução do Senado 61/2026 fixa a alíquota de referência da CBS para 2027",
-      "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176876",
-      "resumo": "O Senado aprovou em 9/12 e promulgou a alíquota de referência de 10,5% para a CBS em 2027, publicada no DOU de 11/12. Com o redutor de 0,1 ponto para o teste do IBS, a alíquota-padrão efetiva fica em 10,4% em 2027 e 2028.",
-      "quem": "Empresas do Lucro Presumido e do Lucro Real, que trocam PIS e Cofins pela CBS em 2027, e quem compra delas.",
-      "acao": "Usar 10,4% nas simulações de preço e margem de 2027 dos clientes fora do Simples, e revisar contratos de longo prazo com cláusula de tributos.",
-      "nota": 5,
-      "obs": "Notícia lida no Portal Contábeis (10/12); tramitação e promulgação conferidas na página da matéria no Senado."
-    },
-    {
       "id": "rf-atodfe",
       "data": "2026-12-14",
       "fonte": "Receita Federal",
@@ -564,47 +543,6 @@
       "quem": "Todo contribuinte que emite documento fiscal eletrônico, cada um só nas partes que tocam suas operações.",
       "acao": "Usar o ato como referência única ao revisar a emissão de notas dos clientes para 2027.",
       "nota": 4
-    },
-    {
-      "id": "ajuste41",
-      "data": "2026-12-11",
-      "fonte": "Portal Contábeis",
-      "tipo": "portal",
-      "tema": "Estadual (ICMS)",
-      "segmentos": [
-        "Comércio"
-      ],
-      "areas": [
-        "Fiscal"
-      ],
-      "titulo": "Confaz limita a R$ 200 mil uso de NF-e no lugar da NFC-e com DANFE Simplificado Tipo 2",
-      "link": "https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
-      "resumo": "Segundo o portal, o Ajuste SINIEF 41/2026, publicado no DOU de 10/12, permite emitir NF-e modelo 55 com DANFE Simplificado Tipo 2 no lugar da NFC-e em operações de até R$ 200 mil, desde 10/12. O cancelamento por substituição de nota em contingência vale a partir de 5/05/2027.",
-      "quem": "Varejistas que vendem ao consumidor e querem trocar a NFC-e pela NF-e simplificada.",
-      "acao": "Ler junto com o comunicado da SEFAZ-PB sobre o fim do CFOP 5.929 e orientar os clientes do varejo sobre o novo jeito de emitir.",
-      "nota": 4,
-      "obs": "O site do Confaz não abriu nesta rodada, então o texto do ajuste não foi conferido na fonte oficial."
-    },
-    {
-      "id": "dou-in2355",
-      "data": "2026-12-11",
-      "fonte": "Diário Oficial da União",
-      "tipo": "oficial",
-      "tema": "Reforma tributária",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Fiscal",
-        "Contábil"
-      ],
-      "titulo": "IN RFB 2.355 cria pedido para usar créditos de PIS e Cofins contra débitos da CBS",
-      "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=612&pagina=1",
-      "resumo": "Edição extra de 11/12. Cria o PUC, para compensar com CBS os créditos de PIS e Cofins não cumulativos existentes em 31/12/2026, depois de transmitida a EFD-Contribuições de dezembro.",
-      "quem": "Empresas do Lucro Real com crédito de PIS e Cofins acumulado.",
-      "acao": "Levantar o saldo de créditos desses clientes no fechamento de dezembro; o pedido só pode ser feito depois da EFD-Contribuições de dezembro.",
-      "nota": 4,
-      "obs": "Em 14/12 a Receita publicou notícia própria confirmando o PUC para saldo válido em 31/12/2026, que cobre todo o saldo de cada trimestre: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs . A notícia não traz prazo final para o pedido."
     },
     {
       "id": "rf-dere",
@@ -651,29 +589,6 @@
       "obs": "Antes lançado via Portal Contábeis; agora conferido na notícia da Receita (a notícia não diz qual ato a IN substitui).",
       "prazo": "2027-03-20",
       "prazo_txt": "Dirbi de janeiro de 2027"
-    },
-    {
-      "id": "paternidade",
-      "data": "2026-12-10",
-      "fonte": "Portal Contábeis",
-      "tipo": "portal",
-      "tema": "Trabalhista e eSocial",
-      "segmentos": [
-        "Todos"
-      ],
-      "areas": [
-        "Departamento pessoal"
-      ],
-      "titulo": "Licença-paternidade terá ampliação gradual a partir de 2027",
-      "link": "https://www.contabeis.com.br/noticias/81679/licenca-paternidade-empresas-devem-se-preparar/",
-      "link_oficial": "https://www.gov.br/previdencia/pt-br/noticias/2026/marco/governo-sanciona-lei-que-amplia-licenca-paternidade-para-20-dias-e-cria-salario-paternidade",
-      "fonte_oficial": "Ministério da Previdência Social",
-      "resumo": "A lei sancionada em 31/03/2026 leva a licença-paternidade de 5 para 10 dias em 2027, 15 em 2028 e 20 em 2029, e cria o salário-paternidade, que pode ser pago pelo INSS ou pela empresa com compensação. O portal informa que o decreto de regulamentação ainda não saiu.",
-      "quem": "Todo empregador com empregados que forem pais a partir de 2027.",
-      "acao": "Ajustar a política interna e a folha dos clientes para 10 dias a partir de janeiro e acompanhar o decreto, que vai dizer como funciona a compensação.",
-      "prazo": "2027-01-01",
-      "prazo_txt": "Licença-paternidade passa a 10 dias",
-      "nota": 4
     },
     {
       "id": "rf-cnpj-tecnico",
@@ -931,133 +846,133 @@
       "tipo": "oficial",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
       "status": "ok",
-      "como": "Lida às 16h52 de 01/01. Sem item novo no filtro."
+      "como": "Lida às 6h52 de 02/01. Sem item novo no filtro."
     },
     {
       "nome": "Ministério da Fazenda",
       "tipo": "oficial",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52 de 01/01. Sem item novo no filtro."
+      "como": "Lida às 6h52 de 02/01. Sem item novo no filtro."
     },
     {
       "nome": "Comitê Gestor do IBS",
       "tipo": "oficial",
       "url": "https://www.cgibs.gov.br",
       "status": "ok",
-      "como": "Lida às 16h52 de 01/01. Entrou a DeRE transacional."
+      "como": "Lida às 6h52 de 02/01. Sem item novo no filtro."
     },
     {
       "nome": "Simples Nacional (CGSN)",
       "tipo": "oficial",
       "url": "https://www8.receita.fazenda.gov.br/simplesnacional/",
       "status": "parcial",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "PGFN",
       "tipo": "oficial",
       "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias",
       "status": "ok",
-      "como": "Lida às 16h52 de 01/01. Sem item novo no filtro."
+      "como": "Lida às 6h52 de 02/01. Sem item novo no filtro."
     },
     {
       "nome": "Ministério do Trabalho e Emprego",
       "tipo": "oficial",
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo",
       "status": "ok",
-      "como": "Lida às 16h52 de 01/01. Sem item novo no filtro."
+      "como": "Lida às 6h52 de 02/01. Sem item novo no filtro."
     },
     {
       "nome": "eSocial",
       "tipo": "oficial",
       "url": "https://www.gov.br/esocial/pt-br/noticias",
       "status": "ok",
-      "como": "Lida às 16h52 de 01/01. Sem item novo no filtro."
+      "como": "Lida às 6h52 de 02/01. Sem item novo no filtro."
     },
     {
       "nome": "Banco Central",
       "tipo": "oficial",
       "url": "https://www.bcb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "IBGE",
       "tipo": "oficial",
       "url": "https://agenciadenoticias.ibge.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "Senado Federal",
       "tipo": "oficial",
       "url": "https://www12.senado.leg.br/noticias",
       "status": "ok",
-      "como": "Lida às 16h52 de 01/01. Sem item novo no filtro."
+      "como": "Lida às 6h52 de 02/01. Sem item novo no filtro."
     },
     {
       "nome": "Câmara dos Deputados",
       "tipo": "oficial",
       "url": "https://www.camara.leg.br/noticias/ultimas",
       "status": "parcial",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "Diário Oficial da União",
       "tipo": "oficial",
       "url": "https://www.in.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "Confaz",
       "tipo": "oficial",
       "url": "https://www.confaz.fazenda.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "SEFAZ-PB",
       "tipo": "oficial",
       "url": "https://www.sefaz.pb.gov.br",
       "status": "parcial",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "Prefeitura de João Pessoa",
       "tipo": "oficial",
       "url": "https://www.joaopessoa.pb.gov.br",
       "status": "fora",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "CFC",
       "tipo": "oficial",
       "url": "https://cfc.org.br",
       "status": "parcial",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "ANS",
       "tipo": "oficial",
       "url": "https://www.gov.br/ans/pt-br",
       "status": "parcial",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "Ministério do Empreendedorismo (MEMP)",
       "tipo": "oficial",
       "url": "https://www.gov.br/memp/pt-br/assuntos/noticias",
       "status": "fora",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Não relida às 6h52 de 02/01; itens anteriores mantidos."
     },
     {
       "nome": "Portal Contábeis",
       "tipo": "portal",
       "url": "https://www.contabeis.com.br",
       "status": "parcial",
-      "como": "Não relida às 6h52 de 01/01; itens anteriores mantidos."
+      "como": "Lida às 6h52 de 02/01 (página sem datas). Nada novo além dos itens já lançados."
     }
   ]
 }
